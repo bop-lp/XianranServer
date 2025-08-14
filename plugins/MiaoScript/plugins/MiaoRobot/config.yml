@@ -1,0 +1,11 @@
+version: 1
+address: wss://yumc-robot-task-6678-107-1715461945-ws.orzc.cc
+token: 8e3ff0b9-ba3b-2b81-972f-4ca1a8e837e6
+group_id: '466783350'
+admin_id: '2504676240'
+message:
+  connect: 机器人已上线 将会同步群和服务器的聊天...
+  join: '玩家: %player_name% 加入了服务器!'
+  quit: '玩家: %player_name% 退出了服务器!'
+  chat: '[服务器] %player_name%: '
+  group: '&6[&c服务器群&6] &b%sender_nickname%&6(&a%sender_user_id%&6)&r: '

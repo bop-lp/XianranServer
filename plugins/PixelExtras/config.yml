@@ -1,0 +1,49 @@
+# 授权码
+key: "pip_2056699293_1"
+# 提示文本
+message:
+  prefix: "&b拓展命令 &f"
+  wrong_pokeballs: "&c请输入正确的精灵球类型."
+  set: "&a精灵操作成功！"
+  player_offline: "&c玩家不在线！"
+  wrong_parameter:
+    player: "&c请输入玩家名！"
+    star: "&c请输入精灵星级！"
+    number: "&c请输入一个正确的数字！"
+    player_and_pokemon: "&c请输入玩家名及精灵昵称！"
+    card: "&c请输入卷轴类型！"
+  empty_star: "&c该星级不存在或没有精灵."
+  gotten_egg: "&a成功获得 &f%star% &a蛋"
+  gotten_pokemon: "&a成功获得 &f%pokemon%"
+  gotten_card: "&a成功获得 &f%card% &fx%amount%"
+  limit:
+    bind: "&c绑定精灵不能这样子做!"
+    time: "&c限时精灵不能这样子做!"
+  pokemon_not_exists: "精灵不存在."
+  trade_deny: "&c系统提示 &c您的精灵 §f宝可梦 &c已到期或为绑定, 如需查看请重新租借."
+  fuse_deny: "&c系统提示 &f该精灵为禁止合体的精灵, 取消合体!"
+  breed_deny: "&c系统提示 &f该精灵为禁止繁殖的精灵, 取消选择!"
+  interact_deny: "&c系统提示 &f背包有时限/绑定精灵, 无法操作, 请把对应精灵放入PC再操作!"
+  expires: "§c您的精灵 §f%pokemon% §c已到期, 如需查看请输入 §f/xufei §c打开仓库."
+  no_perms: "&c你没有权限这样子做！"
+  wrong_card: "&c请输入一个正确的卷轴类型！"
+  reload: "&a插件配置重载完成!"
+# 改名卡设定
+nick_name:
+  length:
+    min: 1
+    max: 5
+  price:
+    type: "钻石"
+    amount: 1000
+# 精灵蛋设定
+pokemon_egg:
+  type: MONSTER_EGG
+  lore:
+    - "&d"
+    - "&f 右键使用获取一只精灵 "
+    - "&b"
+# 额外属性
+extras-option:
+  # 额外捕捉概率
+  capture: 5

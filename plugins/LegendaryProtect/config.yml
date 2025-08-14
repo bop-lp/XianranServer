@@ -1,0 +1,22 @@
+ProtectRange: 50 #神兽附近多远的玩家会被保护
+Permission:
+  normal: 10 #普通玩家的神兽保护时长（分钟单位） 不可缺少！！！！
+  vip: 20 #有权限 legendaryprotect.vip 玩家的神兽保护时长（分钟单位）
+  svip: 30 #有权限 legendaryprotect.svip 玩家的神兽保护时长（分钟单位）
+  #可以自定义不同权限不同时长
+Trust:
+  normal: 1 #普通玩家可以添加的同伴 不可缺少！！！！
+  vip: 2 #有权限 legendaryprotect.vip 玩家可以添加的同伴
+  svip: 3 #有权限 legendaryprotect.svip 玩家可以添加的同伴
+  #可以自定义不同权限不同同伴数量
+Msg:
+  protectBroadcast: §6ル提示 §f>>  §b%player% §f蹲出了 §e神兽 %pokemon% §f，他的保护时长：§f%time%§f分钟
+  non: §6ル提示 §f>>  §e神兽 %pokemon% §f刷新了，现无保护者，大家快去抢呀！
+  ending: §6ル提示 §f>>  §b%player%§f对§e%pokemon%§f的保护已结束，大家可以去抢了！
+  protect: §6ル提示 §f>>  §f你别动这只神兽，水很深，你把握不住！
+  checkTrust: §6ル提示 §f>>  §f你信任的玩家有：§b%list%
+  addTrust: §6ル提示 §f>>  §f你将 §b%player% §f加入了信任名单
+  addTrustError: §6ル提示 §f>>  §f添加失败，你的信任同伴数量达到上限！
+  deleteTrust: §6ル提示 §f>>  §f你将 §b%player% §f从信任名单中删除
+  deleteError: §6ル提示 §f>>  §f删除失败，此玩家不在你的信任名单中
+  TrustBattle: §6ル提示 §f>>  §f你的信任玩家 §b%player% §f已经与精灵发起战斗/发起捕捉

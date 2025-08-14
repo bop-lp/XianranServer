@@ -1,0 +1,10 @@
+BattleEndHealthMessage: 战斗结束！已成功为你治疗你心爱的精灵了！！
+HealthMessage: 成功治疗精灵
+
+CD_Time: 5 #冷却五分钟，无视冷却权限：PokeHeal.CD
+CD: 处于冷却中，请稍后！冷却剩余：%time%秒
+
+Close: 关闭成功，如需开启请到菜单开启
+Open: 开启成功，如需关闭请到菜单关闭
+NoClose: 你没关闭战斗后自动治疗
+NoPer: 你没权开关战斗后自动治疗

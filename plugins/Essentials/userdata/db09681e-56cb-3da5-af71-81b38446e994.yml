@@ -1,0 +1,21 @@
+lastAccountName: 78ya
+timestamps:
+  login: 1755166382273
+  logout: 1755169145049
+  lastteleport: 1755106495452
+ipAddress: 127.0.0.1
+lastlocation:
+  world: DIM1
+  x: 7205.0
+  y: -199.13210457594298
+  z: 7221.0
+  yaw: 130.50014
+  pitch: 41.549984
+logoutlocation:
+  world: world
+  x: -10759.388229382123
+  y: 71.0
+  z: -11497.558233486645
+  yaw: -116.247375
+  pitch: 20.249937
+money: '11960.0'

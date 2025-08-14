@@ -1,0 +1,120 @@
+recall_state: true #回忆功能是否开启
+teach_state: true #教学功能是否开启
+teach_eco_state: true #经济功能是否开启,开启之后回忆技能或教学技能需要相应的货币,当使用技能卡打开的时候,经济系统自动关闭
+teach_eco_plugin: 'Vault' #支持Vault,PlayerPoints,NyEconomy
+NyEconomy_type: 'test' #当启用NyEconomy时,需要设置经济类型
+teach_eco_attacks: true #价格是否支持attaks配置文件里面的价格,如果attaks没有价格将启用下面的价格,关闭将永久使用下面的价格
+teach_eco_amount: 2000 #需要的货币数量
+teach_eco_lore: '§b学习此技能需要%eco%金币' #启用经济以后添加的描述,不启用将不添加
+party:
+  #标题
+  title: '§c请选择要回忆的精灵'
+  #布局
+  layout: [
+    'D','D','D','D','D','D','D','D','D',
+    'D','A','A','A','D','A','A','A','D',
+    'D','D','D','D','F','D','D','D','D',
+  ]
+  A:
+    shiny: true #图标是否闪光
+    lore:
+      - '§d§n左键 §f§l点击回忆 | §c§n右键 §f§l点击教学'
+  D: #装饰物品
+    item-type: 'minecraft:stained_glass_pane'
+    quantity: 1
+    damage: 5
+    name: ' '
+    lore: [ ]
+  F: #返回按钮,如果不需要,在布局里面删除就不会出现
+    item-type: 'minecraft:ender_pearl'
+    quantity: 1
+    damage: 0
+    name: '§7关闭'
+    lore: [ ]
+recall:
+  title: '§c请选择你要回忆的技能'
+  layout: [
+    'D','D','D','D','D','D','D','D','D',
+    'P','D','A','A','A','A','A','D','N',
+    'D','D','D','D','F','D','D','D','D',
+  ]
+  A:
+    item-type: 'minecraft:book'
+    quantity: 1
+    damage: 0
+    lore:
+      - '§d点击回忆'
+  D:
+    item-type: 'minecraft:stained_glass_pane'
+    quantity: 1
+    damage: 5
+    name: ' '
+    lore: [ ]
+  P:
+    item-type: 'minecraft:arrow'
+    quantity: 1
+    damage: 0
+    name: '§7上一页'
+    lore: [ ]
+  N:
+    item-type: 'minecraft:arrow'
+    quantity: 1
+    damage: 0
+    name: '§7下一页'
+    lore: [ ]
+  F:
+    item-type: 'minecraft:ender_pearl'
+    quantity: 1
+    damage: 0
+    name: '§7返回'
+    lore: [ ]
+teach:
+  title: '§2请选择你要学习的技能'
+  layout: [
+    'D','D','D','D','D','D','D','D','D',
+    'D','A','A','A','A','A','A','A','D',
+    'D','A','A','A','A','A','A','A','D',
+    'D','A','A','A','A','A','A','A','D',
+    'D','A','A','A','A','A','A','A','D',
+    'D','P','D','D','F','D','D','N','D',
+  ]
+  A:
+    item-type: 'minecraft:book'
+    quantity: 1
+    damage: 0
+    lore:
+      - '§d点击学习'
+  D:
+    item-type: 'minecraft:stained_glass_pane'
+    quantity: 1
+    damage: 5
+    name: ' '
+    lore: [ ]
+  P:
+    item-type: 'minecraft:arrow'
+    quantity: 1
+    damage: 0
+    name: '§7上一页'
+    lore: [ ]
+  N:
+    item-type: 'minecraft:arrow'
+    quantity: 1
+    damage: 0
+    name: '§7下一页'
+    lore: [ ]
+  F:
+    item-type: 'minecraft:ender_pearl'
+    quantity: 1
+    damage: 0
+    name: '§7返回'
+    lore: [ ]
+item:
+  item-type: 'minecraft:paper'
+  quantity: 1
+  damage: 0
+  name: '§5技能卡'
+  lore: [ '§7§o右键使用' ]
+#命令提示
+commandmessage1: '§2你给予了玩家%player%技能卡'
+commandmessage2: '§2你获得了技能卡'
+commandmessage3: '§2指定的玩家不存在或不在线'

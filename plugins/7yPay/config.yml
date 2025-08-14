@@ -1,0 +1,50 @@
+# 本插件为 7yPay MINECRAFT 对接支付营收插件
+
+# 第一次使用请前往下方地址 创建服务器 接入微信和支付宝商户 ，接入前建议请先加入用户交流群
+# 7yPay 商户入驻网址: https://pay.7ycloud.cn
+# 7yPay 用户交流QQ群: 496592516
+
+# 前往 7yPay 网站登录后在 服务器管理中创建服务器 获取服务器编号 (SID)
+sid: ''
+# 同上 将密钥 KEY 填入到 ' ' 内即可 ｜ 请妥善保管密钥 勿对外泄漏 KEY 密钥
+key: ''
+
+
+# 是否开启进服查询玩家是否有未发货的订单，有没发货的订单就发货
+joinCheck: false
+
+
+# 语言文件
+message:
+  # 消息前缀
+  prefix: '§7[§c!§7]§f '
+
+  startCheck: '开始查询订单.'
+  checkError: '系统接口异常，暂时无法发起收货，请联系管理员查看控制台输出。'
+  checkNotFound: '没有可以收货的订单'
+
+  startPay: '请打开扫描二维码付款，付款成功后可输入/paypay ck 命令在游戏中收货'
+
+  # 等待扫码时长 ｜ 再发起扫码后 多长时间后收货二维码图
+  wait: 8
+
+  commandNotFount: '商品发货命令不存在,无法对订单进行发货.'
+  confirmShipError: '系统异常,终止收货操作.'
+  confirmShipPayWebSystemError: '系统异常 [ %code% - %msg% ]'
+  confirmShipSuccess: '订单 %order% 收货成功! 请前往付款小程序将订单确认收货'
+
+  idMustBeNumber: '商品ID 只能为整数'
+  closePreviousOrder: '请先结束上一个支付后再发起新支付'
+  amountMustBeNumber: '商品数量请输入整数'
+  createOrderError: '系统异常无法生成订单,请联系管理员查看控制台输出内容.'
+
+  quit: '退出扫码充值.'
+
+  actionBar-Loading: '&b正在请求二维码'
+  actionBar-Paying: '&f请打开对应软件扫码 | 退出请按 空格键 跳动进行收货'
+
+  notInit: '系统未初始化，请管理员填写对应SID 与 KEY'
+  reload: '重新载入配置文件语言文本完成'
+
+
+

@@ -1,0 +1,10 @@
+#限制哪些世界骑乘宝可梦
+limitRidePoke:
+  message: "&4对不起这个世界不可以骑宝可梦哦！"
+  world:
+    - "zc"
+#限制哪些世界限制释放宝可梦
+limitSendOutWorld:
+  message: "&4对不起不可以在这个世界放出宝可梦哦！"
+  world:
+    - "zc"

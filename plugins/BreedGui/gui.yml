@@ -1,0 +1,77 @@
+title: '网 上 饲 育 屋 - 选择精灵繁殖'
+EggTitle: '网 上 饲 育 屋 - 选择蛋孵化'
+getTitle: '网 上 饲 育 屋 - 繁殖室'
+GetEggTitle: "网 上 饲 育 屋 - 孵化室"
+
+#上面三个不能同名！！！！！！！！！
+
+# “网 上 饲 育 屋 - 选择蛋孵化” 配置
+EggID: double_plant
+EggName: '§4确认孵化'
+EggLore:
+  - '§8▪ §a点击将蛋送到孵化室'
+  - ''
+  - '§8▪ §a在里面有闪光之神！'
+  - '§8▪ §4祝你的蛋蛋被他抚摸♂.'
+
+# “网 上 饲 育 屋 - 选择精灵繁殖” 配置
+nopokemon: '§4空空如也'
+ok: '§4确认繁殖'
+okID: double_plant
+okLore:
+  - '§8▪ §a请确认您点击了两只精灵且是符合繁殖要求的！'
+  - ''
+  - '§8▪ §a您需要有合适的繁殖环境才可以哟！！'
+  - '§8▪ §4繁殖环境 请在 服务器商店 购买.'
+lore:
+  - ' §f◈ §3精灵信息:'
+  - '  §8▪ §b闪光: §e%Shiny% §b性格: §e%Nature%'
+  - '  §8▪ §b性别: §e%Gender% §b特性: §e%Ability%'
+  - ' §f◈ §3精灵个体: '
+  - '  §8▪ §a生命: §e%ivs_hp% §a防御: §e%ivs_defence%'
+  - '  §8▪ §a攻击: §e%ivs_attack% §a速度: §e%ivs_speed%'
+  - '  §8▪ §a特攻: §e%ivs_specialAttack% §a特防: §e%ivs_specialDefence%'
+  - ' §f◈ §3精灵努力: '
+  - '  §8▪ §a生命: §e%evs_hp% §a防御: §e%evs_defence%'
+  - '  §8▪ §a攻击: §e%evs_attack% §a速度: §e%evs_speed%'
+  - '  §8▪ §a特攻: §e%evs_specialAttack% §a特防: §e%evs_specialDefence%'
+  - ' §f◈ §3所属蛋组: §e%eggGroups% '
+choose: ' §4◈ 点击确认选择！ '
+
+#繁殖室的GUI配置
+GC:
+  takeID: double_plant
+  takeName: '§4确认收回'
+  takeLore:
+    - '  §8▪ §b点击即可收走精灵和蛋'
+    - '  §8▪ §b如果没蛋的话就只能带走精灵哟！'
+    - '  §8▪ §b带走后重新繁殖时间将重置！'
+    - ' §4◈ 还需繁殖时长： %ltime% 分钟'
+  AccelerateID: double_plant
+  AccelerateName: '§4确认加速'
+  AccelerateLore:
+    - '  §8▪ §b点击即使用加速道具'
+    - '  §8▪ §b加速道具需放在两个精灵之中的空槽！'
+    - ' §4◈ 金色沙漏：加速10分钟'
+    - ' §4◈ 银色沙漏：加速5分钟'
+
+#孵化室的GUI配置
+FH:
+  BookID: book
+  BookName: '§4孵化规则'
+  BookLore:
+    - '  §8▪ §b这里是更方便的孵化中心！'
+    - '  §8▪ §b普通玩家：'
+    - '        §a可放数量：5'
+    - '        §a所需时长：360 分钟'
+    - '  §8▪ §bVIP：'
+    - '        §a可放数量：20'
+    - '        §a所需时长：120 分钟'
+  EggID: egg
+  EggName: '§a精灵蛋'
+  EggLore:
+    - '  §8▪ §b已孵时长：§4 %time% §b分钟'
+    - '  §8▪ §b还需孵化：§4 %ltime% §b分钟'
+    - '  §4点击取回精灵蛋'
+  FinishLore: '  §4孵化完啦！点击取回精灵！'
+

@@ -1,0 +1,20 @@
+lastAccountName: LJXXX
+timestamps:
+  login: 1738386929149
+  logout: 1738387157259
+  lastteleport: 1737372819649
+ipAddress: 127.0.0.1
+lastlocation:
+  world: Plotsquard
+  x: -181.88326557437605
+  y: 66.0
+  z: 69.3172990697071
+  yaw: 17.849775
+  pitch: 7.050033
+logoutlocation:
+  world: Plotsquard
+  x: -203.30331697179574
+  y: 70.18156548181767
+  z: 42.61009748872263
+  yaw: 203.74734
+  pitch: 37.662495

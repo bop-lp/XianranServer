@@ -1,0 +1,11 @@
+viewDistance: '30'
+viewCondition: 'null'
+location: spawn,316.536,66.7,113.772
+contents:
+- '&a提示:'
+- '&m                    '
+- '&b请 &f<&c右击&f> &a艾伦'
+- '&m                    '
+- '&b随后跟随新手导航 &f<&d若没有就多点几下&f>'
+- '&m                    '
+- '&f<&eL&f>键 &b查看剧情详细内容 '

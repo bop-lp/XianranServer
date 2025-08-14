@@ -1,0 +1,32 @@
+#玩家数据保存类型
+#支持: MySQL YAML
+SaveType: YAML
+
+MySQL:
+  url: jdbc:mysql://localhost/minecraft
+  #MySQL的URL，例如jdbc:mysql://127.0.0.1/minecraft 格式：jdbc:mysql://MySQL地址/数据库名
+  user: "root"
+  #数据库用户名
+  password: "root"
+  #数据库密码
+#
+#语言支持: [en, zh]
+#支持拓展语言, 将改好的语言文件名放进lang中
+#例如文件名为: zh.yml 下面的Lang改成: zh
+Lang: zh
+
+#昵称长度
+#英文一个字母算一个字符
+#中文一个汉字算两个字符
+Length:
+  Max: 10
+  Min: 1
+##############
+#改名后的前缀#
+##############
+Prefix: "&b"
+
+#彩色字符开关
+RenameColor:
+  Enable: true
+  Default: true

@@ -1,0 +1,21 @@
+lastAccountName: SHTXD
+timestamps:
+  login: 1737440450003
+  lastteleport: 1737440986762
+  logout: 1737444044679
+ipAddress: 127.0.0.1
+lastlocation:
+  world: t3
+  x: 5345.079437764408
+  y: 62.9375
+  z: 2887.066931120618
+  yaw: 244.19727
+  pitch: 22.949953
+money: '102000.0'
+logoutlocation:
+  world: spawn
+  x: 107.72080818594652
+  y: 70.0
+  z: 320.010032450984
+  yaw: 172.90195
+  pitch: 34.34996

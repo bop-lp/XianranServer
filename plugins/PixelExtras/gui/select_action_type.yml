@@ -1,0 +1,85 @@
+# 界面标题
+title: "&8请选择要操作的类型"
+# 界面大小
+size: 45
+# 界面物品
+items:
+  fg:
+    type: STAINED_GLASS_PANE
+    amount: 1
+    data: 15
+    name: "&f"
+    lore: [ ]
+    slot: 0-10,12,14,16-28,30,32,34-44
+  HP:
+    type: PIXELMON_RUBY
+    amount: 1
+    data: 0
+    name: "&a%lang% &b[+31]"
+    lore:
+      - "&b"
+      - "&7 &k||&f 当前: %now% "
+      - "&7 &k||&f 使用后: %used% "
+      - "&b"
+    action: HP
+    slot: 11
+  Attack:
+    type: PIXELMON_RUBY
+    amount: 1
+    data: 0
+    name: "&a%lang% &b[+31]"
+    lore:
+      - "&b"
+      - "&7 &k||&f 当前: %now% "
+      - "&7 &k||&f 使用后: %used% "
+      - "&b"
+    action: Attack
+    slot: 13
+  Defence:
+    type: PIXELMON_RUBY
+    amount: 1
+    data: 0
+    name: "&a%lang% &b[+31]"
+    lore:
+      - "&b"
+      - "&7 &k||&f 当前: %now% "
+      - "&7 &k||&f 使用后: %used% "
+      - "&b"
+    action: Defence
+    slot: 15
+  SpecialAttack:
+    type: PIXELMON_RUBY
+    amount: 1
+    data: 0
+    name: "&a%lang% &b[+31]"
+    lore:
+      - "&b"
+      - "&7 &k||&f 当前: %now% "
+      - "&7 &k||&f 使用后: %used% "
+      - "&b"
+    action: SpecialAttack
+    slot: 29
+  SpecialDefence:
+    type: PIXELMON_RUBY
+    amount: 1
+    data: 0
+    name: "&a%lang% &b[+31]"
+    lore:
+      - "&b"
+      - "&7 &k||&f 当前: %now% "
+      - "&7 &k||&f 使用后: %used% "
+      - "&b"
+    action: SpecialDefence
+    slot: 31
+  Speed:
+    type: PIXELMON_RUBY
+    amount: 1
+    data: 0
+    name: "&a%lang% &b[+31]"
+    lore:
+      - "&b"
+      - "&7 &k||&f 当前: %now% "
+      - "&7 &k||&f 使用后: %used% "
+      - "&b"
+    action: Speed
+    slot: 33

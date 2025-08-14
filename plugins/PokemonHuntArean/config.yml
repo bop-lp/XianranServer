@@ -1,0 +1,33 @@
+Version: 1.6.0
+messages:
+  prefix: "§6ル提示 §f>> "
+  spawnInfo: "&a试炼场: &6%arean% &a达到击杀次数,刷新了神兽: &6%pokemon%"
+#狩猎场配置
+areans:
+  融岩试炼场:
+    #狩猎场所在世界
+    world: spawn
+    #狩猎场坐标A,格式[x,y,z]
+    loc-a: [155,179,-36]
+    #狩猎场坐标B,格式[x,y,z]
+    loc-b: [349,250,-187]
+    #达到击杀值后需,刷新的神兽
+    spawn-pokemon: "固拉多"
+    #刷新神兽所需的击杀值
+    spawn-amount: 2000
+    #刷新神兽后击杀值计算延迟,单位分钟
+    count-delay: 5
+  海洋试炼场:
+    #狩猎场所在世界
+    world: f1
+    #狩猎场坐标A,格式[x,y,z]
+    loc-a: [183,145,-75]
+    #狩猎场坐标B,格式[x,y,z]
+    loc-b: [-9,28,81]
+    #达到击杀值后需,刷新的神兽
+    spawn-pokemon: "盖欧卡"
+    #刷新神兽所需的击杀值
+    spawn-amount: 2000
+    #刷新神兽后击杀值计算延迟,单位分钟
+    count-delay: 5
+

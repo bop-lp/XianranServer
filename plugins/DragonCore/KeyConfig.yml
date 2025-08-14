@@ -1,0 +1,60 @@
+排行榜:
+  - "[op]core opengui %player% 排行榜/战力榜"
+音乐:
+  - "[op]core opengui %player% 音乐"
+充值:
+  - "[op]trmenu open 充值系统"
+签到:
+  - "[op]signin gui"
+公会:
+  - "[op]jguild gui main"
+神兽:
+  - "[op]trmenu open 神兽商城"
+市场:
+  - "ah"
+ESCAPE:
+  - "[op]pi"
+菜单:
+  - "[op]pi"
+T:
+  - "[op]pi"
+时装1:
+  - "[op]cshop open 时装1"
+时装2:
+  - "[op]cshop open 时装2"
+时装3:
+  - "[op]cshop open 时装3"
+建筑方块:
+  - "[op]cshop open 建筑方块"
+地图:
+  - "[op]core opengui %player% 地图系统/地图"
+道具:
+  - "[op]trmenu open 道具商城"
+战令:
+  - "[op]txz open"
+装饰:
+  - "[op]cshop open 装饰"
+精灵世界:
+  - "[op]mv tp world"
+  - "[op]tpr"
+地狱:
+  - "[op]warp DIM-1"
+  - "[op]tpr"
+下届:
+  - "[op]warp DIM1"
+  - "[op]tpr"
+虫洞:
+  - "[op]warp DIM72"
+锻炼岛:
+  - "[op]warp Train"
+家园:
+  - "[op]trmenu open 家园"
+累计充值:
+  - "[op] 7ypr open 累计充值"
+功能菜单:
+  - "[op]trmenu open 功能菜单 %player%"
+排位菜单:
+  - "[op]trmenu open 排位菜单 %player%"
+Y:
+  - "[op]trmenu open 充值系统"
+

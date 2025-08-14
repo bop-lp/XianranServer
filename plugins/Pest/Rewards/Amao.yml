@@ -1,0 +1,7 @@
+UID23:
+  commands:
+  - pokegive %player% Butterfree s
+  - eco give %player% 5000
+  use: false
+  GetTime: 1641009780347
+  UseTime: 0

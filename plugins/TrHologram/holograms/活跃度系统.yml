@@ -1,0 +1,6 @@
+viewDistance: '30'
+viewCondition: 'null'
+location: spawn,75.5,73.3,233.6
+contents:
+- 煜
+- '&f< &b活跃度商店 &f>'

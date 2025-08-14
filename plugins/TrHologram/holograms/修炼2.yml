@@ -1,0 +1,10 @@
+viewDistance: '30'
+viewCondition: 'null'
+location: t2,10.432,111.7,25.466
+contents:
+- '&a2层'
+- '&m               '
+- '&c空格键上升'
+- '&cshift键下降'
+- '&m               '
+- '&d20级-40级'

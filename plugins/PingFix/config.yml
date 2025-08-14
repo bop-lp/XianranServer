@@ -1,0 +1,6 @@
+# Should players with pingfix.verbose see fix results?
+verbose: true
+# Messages
+verbose-message: "&8(&7PingFix&8) &a正在重新修复 &e%player% &a的ping: &d%from%ms &e> &d%to%ms"
+noperm-message: "&c你没有权限!"
+ping-message: "&a你的延迟现在是 &e%ping%ms"

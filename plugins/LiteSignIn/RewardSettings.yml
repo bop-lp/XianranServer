@@ -1,0 +1,79 @@
+#奖励设置
+Reward-Settings:
+    #权限组优先级，顺序从上到下
+    Groups-Priority:
+    - Builder
+    - Default
+    #权限组设置
+    Permission-Groups:
+        #这个是默认组，不可删除也无法添加权限
+        Default:
+            #正常签到时触发
+            Normal-Time:
+                #在签到时发送信息
+                #支持PlaceholderAPI变量
+                Messages: []
+                # - '{prefix}&a今日签到已达标,继续保持~!.'
+                #在签到时发送广播信息
+                #在此选项中的信息将会被所有人看见
+                Broadcast-Messages: []
+                #在签到时播放声音
+                #格式： [声音]-[音量]-[音调]-[是否所有人都能听见]
+                Play-Sounds: 
+                - 'ENTITY_EXPERIENCE_ORB_PICKUP-1-1-FALSE'
+                Commands:
+                - 'server:give {player} 5260 20'
+                - 'server:give {player} 5262 5'
+                - 'server:give {player} 4421 10'
+                - 'server:give {player} 4437 5'
+                - 'server:give {player} 4429 5'
+                - 'server:give {player} 4443 5'
+            #当玩家使用补签卡进行补签时触发
+            Retroactive-Time:
+                #禁止玩家通过补签获得以下模块的奖励
+                Disabled-Modules:
+                    #建议开启， 以防止玩家直接获得某些特殊日期的专属奖励
+                    Special-Dates: true
+                    Special-Weeks: true
+                    Special-Times: false
+                    Statistics-Times: false
+                Play-Sounds: 
+                - 'ENTITY_EXPERIENCE_ORB_PICKUP-1-1-FALSE'
+                Commands:
+                - 'server:give {player} 5260 20'
+                - 'server:give {player} 5262 5'
+                - 'server:give {player} 4421 10'
+                - 'server:give {player} 4437 5'
+                - 'server:give {player} 4429 5'
+                - 'server:give {player} 4443 5'
+            #连续签到一定次数时触发
+            Special-Times:
+                #三次
+                3:
+                    #是否覆盖正常签到下的奖励
+                    Override-default-rewards: true
+                    Messages: 
+                    - '{prefix}&a您已连续签到 &e3日&a,今日签到奖励获得双倍'
+                    Play-Sounds: 
+                    - 'ENTITY_PLAYER_LEVELUP-1-0-TRUE'
+                    Commands:
+                    - 'server:give {player} 5260 30'
+                    - 'server:give {player} 5262 5'
+                    - 'server:give {player} 4420 10'
+                    - 'server:give {player} 4423 30'
+                    - 'server:give {player} 4432 30'
+                    - 'server:give {player} 4443 10'
+                #七次
+                7:
+                    Override-default-rewards: false
+                    Messages: 
+                    - '{prefix}&a您已连续签到 &e7日&a,七日签到奖励已发放'
+                    Play-Sounds: 
+                    - 'ENTITY_PLAYER_LEVELUP-1-0-TRUE'
+                    Reward-Items: []
+                    Commands:
+                    - 'server:signin retroactivecard give 1 {player}'
+                    - 'server:points give {player} 50'
+                    - 'server:eco give {player} 2000'
+                    - 'server:give {player} 5506 1'
+          

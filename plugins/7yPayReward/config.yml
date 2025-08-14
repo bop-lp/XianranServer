@@ -1,0 +1,77 @@
+# 命令:
+# 手动添加充值记录 /7ypr add 玩家名 金额
+
+# 手动减少特定礼包玩家充值记录 /7ypr remove 礼包名 玩家名 金额
+# 删除玩家特定礼包的累充记录 /7ypr remove 礼包名 玩家名
+# 删除玩家的所有礼包累充记录  /7ypr removeall 玩家名字
+# 删除礼包所有玩家充值的记录 /7ypr removeallp 礼包名
+# 设置玩家特定礼包充值金额 /7ypr setp 礼包名 玩家名 金额
+
+# 删除玩家礼包领取记录 /7ypr del 礼包名 玩家名 礼包金额
+# 重置玩家礼包领取记录 /7ypr reset 礼包名 玩家名
+
+
+# 设置玩家已经领取了某个礼包的特定金额: /7ypr addlog 礼包名 金额 玩家
+#   可使用该方法制作 一个礼包里面 只能领取一个金额的奖励
+#   就比如 3个金额的 领取了其中一个金额就把其他的设置为已领取
+
+# 删除玩家所有礼包领取记录 /7ypr delall 玩家名
+# 删除礼包所有玩家领取记录 /7ypr delallp 礼包名
+# 删除礼包所有玩家特定金额领取记录 /7ypr delallp 礼包名 金额
+
+# 查询玩家所有礼包的累充金额: /7ypr look 玩家
+# 查询玩家特定礼包的累充金额: /7ypr look 玩家 礼包
+
+# 重载配置语言文件: /7ypr reload
+
+# 创建一个新的 独立的 累计充值礼包 /7ypr create 礼包名字
+# 每个礼包都是独立的存在 累充数据等完全独立存储 ， 可创建多个礼包作为 每日礼包 每周礼包 每月礼包等
+# 使用命令以模板创建一个新的礼包 创建以后前往配置文件自行修改
+
+
+# 玩家命令:
+# /7ypr open 礼包名字     ->   打开一个礼包的GUI页面
+# 7ypr get 礼包名 金额    -> 用命令领取一个礼包的特定金额的奖励
+
+
+
+# 其他变量
+# 获取玩家特定礼包的累充金额： %7ypay_me_礼包名%
+# 获取玩家所有礼包总共的累充金额： %7ypay_me%
+
+
+# 使用MYSQL 存储 请填入 MYSQL
+# 本地存储填入 SQLLITE
+# 若切换存储方式 请修改后重启插件 ｜ 若使用命令重载配置文件不会修改生效
+STORAGE: SQLLITE
+
+# "jdbc:mysql://localhost:3306/database?user=root&password=123456&useSSL=false"
+MYSQL:
+  LOCALHOST: 'localhost:3306'
+  DATABASE: 'mc'
+  USER: 'root'
+  PASSWORD: '123456'
+  OPTIONS: 'useSSL=false'
+
+# 是否自动对接 7yPay 充值插件，在发货后添加每个礼包的累充数据
+7YPAY: true
+
+# 语言部分
+MSG:
+  PREFIX: '§7[§c!§7]§f'
+  NOTFOUND: '礼包不存在'
+  REPEAT: '该礼包已经领取过了'
+  NOT_MEET: '未满足领取条件'
+  SUCCESS: '领取成功'
+LANG:
+  GUI_RECEIVED: '已领取'
+  GUI_UNRECEIVED: '未领取'
+  GUI_NOT_MEET: '未满足'
+
+# PAPI 排行 变量的显示格式
+# %7ypr_礼包名称_名次%
+# 例: 名为 累计充值 礼包的 第一名   %7ypr_累计充值_1%
+# 排行最多支持前100名
+PLACEHOLDER: "%player% - %money%"
+
+

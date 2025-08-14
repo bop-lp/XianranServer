@@ -1,0 +1,25 @@
+#金银冠聊天栏选择器
+gold:
+  message: "&6金色王冠\n&d概率公布:\n&f1.当使用付费内容时候,成功率为:&c100%\n&f2.当使用免费豪赌时,成功率为:&c%chance%"
+  money: "游戏币支付"
+  points: "点券支付"
+  free: "无付出豪赌"
+#银色王冠选择器
+silver:
+  message: "&8银色王冠\n&d概率公布:\n&f1.当使用付费内容时候,成功率为:&c100%\n&f2.当使用免费豪赌时,成功率为:&c%chance%"
+  money: "游戏币支付"
+  points: "点券支付"
+  free: "无付出豪赌"
+#选择时的鼠标悬停信息
+select:
+  points: "&a点击选择使用点券支付方式,需要支付 &c%points% &a点券"
+  money: "&a点击选择使用游戏币支付方式,需要支付 &c%money% &a游戏币"
+  free: "&c点击取消所有支付方式,但是概率会特训失败"
+#是否选择启用点券支付或者是游戏币支付
+enable:
+  gold: #金色王冠
+   points: true #是否启用点券支付方式
+   money: true #是否启用游戏币支付方式
+  silver: #银色王冠
+    points: true #是否启用点券支付方式
+    money: true #是否启用游戏币支付方式

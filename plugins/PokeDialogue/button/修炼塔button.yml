@@ -1,0 +1,5 @@
+name: 修炼塔button
+text: 打开
+commands:
+- chat:/warp 修炼塔
+permission: ''

@@ -1,0 +1,49 @@
+#当检测到有人非法OP时，先取消OP，再在后台执行的指令
+#[player]自动替换为这个玩家的名字
+IllegalOP: 
+  - 'deop [player] '
+  - 'kick [player] 你的数据异常，请重新登陆游戏！'
+
+#当检测到有人非法创造时，先设置回生存，再在后台执行的指令
+#[player]自动替换为这个玩家的名字
+IllegalCreative: 
+  - 'deop [player] '
+  - 'kick [player] 你的数据异常，请重新登陆游戏！'
+  
+ 
+#当检测到有人非法获得物品时，先防止扔出（如果是），再在后台执行的指令
+#[player]自动替换为这个玩家的名字
+IllegalItem: 
+  - 'deop [player] '
+  - 'kick [player] 你的数据异常，请重新登陆游戏！'
+
+#金币异常检测
+#超过等于这个值的玩家会被执行以下指令
+#异常值（设置0则不启用）
+AbnormalMoney: 0
+#执行的命令
+#[player]自动替换为这个玩家的名字
+IllegalMoney: 
+  - 'deop [player] '
+  - 'kick [player] 你的数据异常，请重新登陆游戏！'
+
+
+#异常附魔检测
+#拥有超过等于这个值的附魔物品将会被执行以下指令
+#异常值（设置0则不启用）
+LimitEnchat: 200
+#执行的命令
+#[player]自动替换为这个玩家的名字
+IllegalEnchat:
+  - 'deop [player] '
+  - 'kick [player] 你的数据异常，请重新登陆游戏！'
+
+
+#是否封禁本插件的指令
+#想要再修改就只能重启服务器
+BanCommand: true
+
+
+#默认OP拥有ssm.*权限，无视所有黑名单物品（包括无视金币异常检测）
+#想要给予玩家单个物品权限可 ssm.物品主id.物品子id
+#或给予这个主id下所有物品权限，ssm.物品主id

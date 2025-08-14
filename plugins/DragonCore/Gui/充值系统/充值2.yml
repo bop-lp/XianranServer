@@ -1,0 +1,247 @@
+match: ""
+allowEscClose: false
+Functions:
+  keyPress: "(方法.取当前按下键=='E' || 方法.取当前按下键=='ESCAPE')?{方法.异步执行方法('关闭界面');}:10"
+  open: |-
+    方法.异步执行方法('每秒重新计算绘制起始点和更新变量');
+
+  关闭界面: |-
+    界面变量.关闭时间=方法.取当前时间;
+    方法.延时(100);
+    方法.关闭界面;
+    
+
+  每秒重新计算绘制起始点和更新变量: |-
+    界面变量.x=(方法.取屏幕宽度-方法.取组件值('背景_texture','width'))/2;
+    界面变量.y=(方法.取屏幕高度-方法.取组件值('背景_texture','height'))/2;
+    方法.更新变量值('vault_eco_balance_fixed');
+    方法.更新变量值('playerpoints_points');
+    方法.更新变量值('localtime_time');
+    方法.更新变量值('pokepapi_ndexfindpercent','vault_prefix','renamecard_name','vault_suffix','combatpower_me','combatpower_玩家排名','UserPrefix_prefix','deluxetags_tag','localtime','doomsdayverify_verified_是_不','ap_frozen:max','ap_frozen_intensity:max','7ypay_me_累计充值','ap_lightning_damage','ap_sunder_armor:max','ap_see_through:max','ap_break_shield:max','ap_armor:max','ap_defense','ap_pvp_defense','ap_pve_defense','ap_crit_resist:max','ap_vampire_resist:max','ap_reflection:max','ap_reflection_rate:max','ap_dodge:max','ap_shield_block:max','ap_remote_immune:max','ap_health:max','ap_restore','ap_restore_ratio:max','ap_accumulate_addition:max','ap_accumulate_disturb:max','ap_moving:max','ap_exp_addition:max','ap_summon_intensity:max','ap_shoot_speed:max','ap_shoot_spread:max','ap_shoot_through:max','ap_combatpower','player_name');
+    方法.延时(1000);
+    方法.异步执行方法('每秒重新计算绘制起始点和更新变量');
+
+
+背景_texture:
+  x: "界面变量.x-1"
+  y: "界面变量.y-1"
+  alpha: "方法.取界面存活时间/00"
+  width: "500"
+  height: "265"
+  texture: "商城/ui_14.png"
+  actions:
+    preRender: "(界面变量.关闭时间>0) ? {界面变量.y = 界面变量.x+方法.取当前时间-界面变量.关闭时间;}:0;"
+    
+钻石_label:
+  x: "界面变量.x+400"
+  y: "界面变量.y+22"
+  texts: "方法.合并文本('§f',方法.取变量('playerpoints_points'))"
+  alpha: "方法.取界面存活时间/700"
+  tip:
+    - "钻石"
+  scale: 1.2
+
+金币_label:
+  x: "界面变量.x+290"
+  y: "界面变量.y+22"
+  texts: "方法.合并文本('§f',方法.取变量('vault_eco_balance_fixed'))"
+  alpha: "方法.取界面存活时间/700"
+  tip:
+    - "金币"
+  scale: 1.2
+    
+
+充值条_label:
+  x: "界面变量.x+175.5"
+  y: "界面变量.y+46"
+  texts: "%7ypay_me_累计充值%/10000"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.0  
+
+玩家名字头像_texture:
+  x: "界面变量.x+20.5"
+  y: "界面变量.y+85"
+  width: "60"
+  height: "60"
+  texture: "方法.取玩家头像"
+
+
+玩家名字_label:
+  x: "界面变量.x+143"
+  y: "界面变量.y+85.5"
+  texts: "方法.合并文本('§e&l',方法.取变量('player_name'))"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.0  
+
+累计充值_label:
+  x: "界面变量.x+143"
+  y: "界面变量.y+110"
+  texts: "%7ypay_me_累计充值%"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.0  
+
+会员等级_label:
+  x: "界面变量.x+143"
+  y: "界面变量.y+130"
+  texts: "方法.合并文本('§f',方法.取变量('vault_suffix'))"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.0  
+
+返回按钮_texture:
+  x: "界面变量.x+466"
+  y: "界面变量.y+16"
+  texture: "商城/fh.png"
+  textureHovered: "商城/fhc.png"
+  width: "20"
+  height: "20"
+  tip:
+    - "&7返回菜单"
+  actions:
+    click_left: "方法.执行按键指令('菜单')"
+
+贵族奖励_texture:
+  x: "界面变量.x+420"
+  y: "界面变量.y+38"
+  texture: "商城/15.png"
+  textureHovered: "商城/15c.png"
+  width: "50"
+  height: "20"
+  tip:
+    - "§b▣ &c&l会员礼包 §b▣"
+  scale: 1.3
+  actions:
+    click_left: "方法.执行按键指令('累计充值')"
+
+
+1_texture:
+  x: "界面变量.x+300"
+  y: "界面变量.y+80"
+  texture: "商城/1x.png"
+  textureHovered: "商城/1xc.png"
+  width: "50"
+  height: "50"
+  tip:
+    - "§b▣ &c&l会员特权 §b▣"
+    - ""
+    - "§b▣ &a&l远程治疗 &eVIP1 §b▣"
+    - ""
+    - "§b▣ &d&l自动治疗 &eVIP2 §b▣"
+  scale: 0.6
+
+2_texture:
+  x: "界面变量.x+340"
+  y: "界面变量.y+80"
+  texture: "商城/2x.png"
+  textureHovered: "商城/2xc.png"
+  width: "50"
+  height: "50"
+  tip:
+    - "§b▣ &c&l会员特权 §b▣"
+    - ""
+    - "§b▣ &a&l远程电脑 &eVIP1 §b▣"
+  scale: 0.6
+
+
+3_texture:
+  x: "界面变量.x+380"
+  y: "界面变量.y+80"
+  texture: "商城/9x.png"
+  textureHovered: "商城/9xc.png"
+  width: "50"
+  height: "50"
+  tip:
+    - "§b▣ &c&l会员特权 §b▣"
+    - ""
+    - "§b▣ &a&l超级孵化中心 &eVIP3 §b▣"
+  scale: 0.6
+
+4_texture:
+  x: "界面变量.x+420"
+  y: "界面变量.y+80"
+  texture: "商城/5x.png"
+  textureHovered: "商城/5xc.png"
+  width: "50"
+  height: "50"
+  tip:
+    - "§b▣ &c&l会员特权 §b▣"
+    - ""
+    - "§b▣ &a&l飞行权限 &eVIP4 §b▣"
+  scale: 0.6
+
+5_texture:
+  x: "界面变量.x+300"
+  y: "界面变量.y+120"
+  texture: "商城/5x.png"
+  textureHovered: "商城/5xc.png"
+  width: "50"
+  height: "50"
+  tip:
+    - "§b▣ &c&l会员特权 §b▣"
+    - ""
+    - "§b▣ &a&l标记领地 &eVIP4 §b▣"
+  scale: 0.6
+
+6_texture:
+  x: "界面变量.x+300"
+  y: "界面变量.y+120"
+  texture: "商城/4x.png"
+  textureHovered: "商城/4xc.png"
+  width: "50"
+  height: "50"
+  tip:
+    - "§b▣ &c&l会员特权 §b▣"
+    - ""
+    - "§b▣ &a&l更多地皮 &eVIP6 §b▣"
+  scale: 0.6
+
+7_texture:
+  x: "界面变量.x+300"
+  y: "界面变量.y+120"
+  texture: "商城/6x.png"
+  textureHovered: "商城/6xc.png"
+  width: "50"
+  height: "50"
+  tip:
+    - "§b▣ &c&l会员特权 §b▣"
+    - ""
+    - "§b▣ &a&l强制传送 &eVIP7 §b▣"
+  scale: 0.6
+
+8_texture:
+  x: "界面变量.x+340"
+  y: "界面变量.y+120"
+  texture: "商城/10x.png"
+  textureHovered: "商城/10xc.png"
+  width: "50"
+  height: "50"
+  tip:
+    - "§b▣ &c&l会员特权 §b▣"
+    - ""
+    - "§b▣ &a&l饱和权限 &eVIP8 §b▣"
+  scale: 0.6
+
+9_texture:
+  x: "界面变量.x+380"
+  y: "界面变量.y+120"
+  texture: "商城/7x.png"
+  textureHovered: "商城/7xc.png"
+  width: "50"
+  height: "50"
+  tip:
+    - "§b▣ &c&l会员特权 §b▣"
+    - ""
+    - "§b▣ &a&l倍速飞行 &eVIP9 §b▣"
+  scale: 0.6
+
+10_texture:
+  x: "界面变量.x+420"
+  y: "界面变量.y+120"
+  texture: "商城/11x.png"
+  textureHovered: "商城/11xc.png"
+  width: "50"
+  height: "50"
+  tip:
+    - "§b▣ &c&l会员特权 §b▣"
+    - ""
+    - "§b▣ &a&l超级用户 &eVIP9 §b▣"
+  scale: 0.6

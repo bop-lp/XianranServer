@@ -1,0 +1,8 @@
+#数据存储设置支持mysql,sqlite
+storagetype: 'sqlite'
+mysql:
+  jdbc: 'jdbc:mysql://localhost:3306/minecraft?useSSL=false'
+  username: 'root'
+  password: '123455'
+#精灵保护时间单位秒
+Protection_time: 500

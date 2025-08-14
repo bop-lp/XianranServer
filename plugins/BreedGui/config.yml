@@ -1,0 +1,313 @@
+Breed: #繁殖设置（精灵+精灵=蛋）
+  #不同权限对应不同时长、数量
+  #权限格式：breedgui.XXXXXXX
+  time: #繁殖时长
+    Default: 360 #普通玩家，禁止删掉此项
+    Vip: 120
+  num: #同时繁殖数量
+    Default: 2 #普通玩家，禁止删掉此项
+    Vip: 5
+
+Hatch: #孵化设置（蛋→精灵）
+  #不同权限对应不同时长、数量
+  #权限格式：breedgui.XXXXXXX
+  online: false #孵化精灵蛋是否玩家在线 （更改此项需重启才生效）
+  time: #繁殖时长
+    Default: 360 #普通玩家，禁止删掉此项
+    Vip: 120
+  num: #同时孵蛋数量   ！！！！！！最大只能27！！！！！！！！！！！
+    Default: 5 #普通玩家，禁止删掉此项
+    Vip: 20
+  broadcast: #蛋孵为精灵后领取公告
+    enable: true
+    Msg: §6饲育屋老爷爷 §f➪ §a玩家 %player% 在饲育屋孵化出了 %pokemonName%
+
+IVSLimit: #限制精灵繁殖个体值
+  enable: false #此功能开关
+  ivs: 3 #大于/等于 3v 的精灵不能繁殖
+  whiteList: #白名单(中文精灵名)，以下精灵将不受此功能限制
+    - 百变怪
+
+HatchShiny: #孵蛋概率闪光
+  #不同权限玩家 孵化 出的精灵闪光概率 权限格式：breedgui.XXXXXXX
+  Default: 5.0 #普通玩家，禁止删掉此项
+  Vip: 20.0
+
+DayLimit: #是否开启每日限制？
+  enable: true
+  breed:
+    Default: 5
+    Vip: 20
+  hatch:
+    Default: 5
+    Vip: 20
+
+PixelExtras: #是否开启限制 白灯PixelExtras插件的绑定、限时精灵
+  enable: true
+
+ItemIvs: #道具锁个体 , 如果开启mmo繁殖规则这里将可能失效！！
+  enable: false #此功能开关
+  pixelmon_power_band: HP
+  pixelmon_destiny_knot: Attack
+  pixelmon_power_bracer: Defence
+  pixelmon_power_lens: SpecialAttack
+  pixelmon_power_anklet: SpecialDefence
+  pixelmon_power_weight: Speed
+
+ParentsLimit: #繁殖后父母的设置
+  ivs: false #如果开启此选项：繁殖后父母个体全部归零！保护权限：breedgui.parents.ivs
+  unBreed: false #如果开启此选项：繁殖后父母将绝育！保护权限：breedgui.parents.unBreed
+  die: false #如果开启此选项，繁殖后父母将消失！保护权限：breedgui.parents.die
+
+BreedTakeItem: #繁殖扣道具
+  enable: true #此功能开关
+  takeItems: # 物品英文ID的 : 用 _ 替代！！！
+    - pixelmon_destiny_knot
+    - pixelmon_power_bracer
+    - pixelmon_power_belt
+    - pixelmon_power_lens
+    - pixelmon_power_band
+    - pixelmon_power_anklet
+    - pixelmon_power_weight
+
+Accelerate: #物品加速孵化
+  # 物品英文ID的 : 请用 _ 替代！！！
+  pixelmon_hourglass_gold: 10 #物品英文名为此的道具（这个设置的是金色沙漏）可以加速繁殖 20 分钟
+  pixelmon_hourglass_silver: 5 #物品英文名为此的道具（这个设置的是银色沙漏）可以加速繁殖 10 分钟
+
+ParentsIvs: #繁殖后父母的个体掉落
+  #保护权限：breedgui.parents.ivsProtect
+  enable: false #此功能开关
+  max: 2 #最多扣多少个体值？
+  min: 1 #最少扣多少个体值？
+  takeIvsList: #哪些个体值可能会掉落？
+    - Speed
+    - SpecialDefence
+    - SpecialAttack
+    - Defence
+    - HP
+    - Attack
+
+AppointedPokemon: #指定精灵繁殖后个体掉落
+  #保护权限：breedgui.parents.ivsProtect
+    enable: false #此功能开关
+    max: 2 #最多扣多少个体值？
+    min: 1 #最少扣多少个体值？
+    list: #哪些精灵？
+      - 百变怪
+    takeIvsList: #哪些个体值可能会掉落？
+      - Speed
+      - SpecialDefence
+      - SpecialAttack
+      - Defence
+      - HP
+      - Attack
+
+MMoBrred: false #是否开启mmo繁殖规则（规则介绍：繁殖出的蛋个体在父母亲个体范围中）
+Form: true #是否开启繁殖出的精灵形态遗传母亲形态？
+MT: false #是否开启禁止繁殖梦特（隐藏特性）精灵
+
+BreedBlackList: #繁殖黑名单，将禁止繁殖出下列精灵(比如两个百变怪随机出蛋) 如果繁殖出将会被随机替换并且发送在控制台
+  enable: false
+  list:
+    - Rayquaza
+    - Arceus
+    - Articuno
+    - Zapdos
+    - Moltres
+    - Mewtwo
+    - Mew
+    - Suicune
+    - Raikou
+    - Entei
+    - Suicune
+    - Lugia
+    - Ho-Oh
+    - Celebi
+    - Regirock
+    - Regice
+    - Registeel
+    - Latias
+    - Latios
+    - Kyogre
+    - Groudon
+    - Jirachi
+    - Deoxys
+    - Uxie
+    - Mesprit
+    - Azelf
+    - Dialga
+    - Palkia
+    - Heatran
+    - Regigigas
+    - Giratina
+    - Cresselia
+    - Phione
+    - Manaphy
+    - Darkrai
+    - Shaymin
+    - Victini
+    - Cobalion
+    - Terrakion
+    - Virizion
+    - Tornadus
+    - Thundurus
+    - Reshiram
+    - Zekrom
+    - Landorus
+    - Kyurem
+    - Keldeo
+    - Meloetta
+    - Genesect
+    - Xerneas
+    - Yveltal
+    - Zygarde
+    - Diancie
+    - Hoopa
+    - Volcanion
+    - TapuKoko
+    - TapuLele
+    - TapuBulu
+    - TapuFini
+    - Cosmog
+    - Cosmoem
+    - Solgaleo
+    - Lunala
+    - Nihilego
+    - Buzzwole
+    - Xurkitree
+    - Celesteela
+    - Kartana
+    - Guzzlord
+    - Necrozma
+    - Magearna
+    - Marshadow
+    - Poipole
+    - Naganadel
+    - Stakataka
+    - Blacephalon
+    - Zeraora
+    - Meltan
+    - Melmetal
+    - Zacian
+    - Zamazenta
+    - Kubfu
+    - Urshifu
+    - Zarude
+    - Regieleki
+    - Regidrago
+    - Glastrier
+    - Spectrier
+    - Calyrex
+    - Volcanion
+    - TypeNull
+    - Silvally
+    - Zarude
+    - Ditto
+    - Wo-Chien
+    - Chien-Pao
+    - Ting-Lu
+    - Chi-Yu
+    - Koraidon
+    - Miraidon
+    - WalkingWake
+    - IronLeaves
+
+BreedCmd:
+  enable: false  #是否开启繁殖取蛋出来后执行命令？
+  #支持papi变量判断后执行命令，格式：if-<变量>-<判断内容>-<执行内容>
+  #举个例子： if-%PokeOccupation_occupation%-培育家-po give %player% 10
+  #上面这个例子就是，如果 %PokeOccupation_occupation% 是 培育家 那就执行命令 po give %player% 10
+  
+  #注意，如果使用 papi变量判断后执行命令 请确保你服务器安装了papi！
+  #注意，papi变量返回的颜色符号我会删除，所以不用写颜色信息！
+
+  #如果命令有|的话，|后面这个数字就是执行命令概率
+  cmd:
+    - 'say %player% 成功繁殖出一个小蛋蛋！|50.0'
+HatchCmd:
+  enable: false  #是否开启孵蛋取出来后执行命令？
+  #支持papi变量判断后执行命令，格式：if-<变量>-<判断内容>-<执行内容>
+  #举个例子： if-%PokeOccupation_occupation%-培育家-po give %player% 10-40
+  #上面这个例子就是，如果 %PokeOccupation_occupation% 是 培育家 那就执行命令 po give %player% 10
+
+  #注意，如果使用 papi变量判断后执行命令 请确保你服务器安装了papi！
+  #注意，papi变量返回的颜色符号我会删除，所以不用写颜色信息！
+
+  #如果命令有|的话，|后面这个数字就是执行命令概率
+  cmd:
+    - 'say %player% 成功孵蛋出一个小精灵！|50.0'
+
+Msg: #语言配置
+  Gui:
+    first: §6饲育屋老爷爷 §f➪ §a这是第一页啦！！
+    last: §6饲育屋老爷爷 §f➪ §a这是最后一页啦！！
+  Breed:
+    notEnough: §6饲育屋老爷爷 §f➪ §a请选择足够的精灵再点击确认
+    enough: §6饲育屋老爷爷 §f➪ §a宁不可以选择超过两只精灵
+    notAble: §6饲育屋老爷爷 §f➪ §a抱歉. 宁选择的精灵是无法进行繁殖的
+    noe: §6饲育屋老爷爷 §f➪ §a抱歉. 宁没有这两只精灵需要的繁殖环境哟
+    tipe: §6饲育屋老爷爷 §f➪ §a您至少需要购买环境为：%e%
+    add: §6饲育屋老爷爷 §f➪ §a您的精灵已经前往繁殖（耗时%时长%分钟）！繁殖完后需要您自行领取哟！
+    nothing: §6饲育屋老爷爷 §f➪ §a暂时无精灵正在繁殖！
+    get: §6饲育屋老爷爷 §f➪ §a成功将精灵领回~（如果繁殖时间已到，蛋也会领回哦！）
+    limit: §6饲育屋老爷爷 §f➪ §a你不能再放更多精灵去繁殖啦！已达同时繁殖数量上限！
+    dayLimit: §6饲育屋老爷爷 §f➪ §a今日繁殖数量已达上限！明天再来吧！
+    accelerate: §6饲育屋老爷爷 §f➪ §a成功加速：%time% 分钟！
+    ivsLimit: §6饲育屋老爷爷 §f➪ §a您选择的精灵：超过了服务器限制的个体V！
+    addError:  §6饲育屋老爷爷 §f➪ §a设置繁殖失败，请重试！
+    isBindLimit: §6饲育屋老爷爷 §f➪ §a这只精灵是绑定精灵，无法繁殖！
+    isTimeLimit: §6饲育屋老爷爷 §f➪ §a这只精灵是限时精灵，无法繁殖！
+    mtLimit: §6饲育屋老爷爷 §f➪ §a隐藏特性的精灵无法繁殖！
+  Hatch:
+    limit: §6饲育屋老爷爷 §f➪ §a你不能再放更多蛋去孵化啦！已达同时孵化数量上限！
+    dayLimit: §6饲育屋老爷爷 §f➪ §a今日繁殖数量已达上限！明天再来吧！
+    end: §6饲育屋老爷爷 §f➪ §a孵化结束啦！你取回了精灵！
+    endAdvance: §6饲育屋老爷爷 §f➪ §a孵化还没结束哟，但是你已经取回精灵蛋了~
+    add: §6饲育屋老爷爷 §f➪ §a您已经将蛋放到托管中心了哟~
+    shinyBroadcast: §6饲育屋老爷爷 §f➪ §a恭喜玩家 %player% 的 %pokemon% 蛋在托管中心被闪光之神抚摸了！
+    nothing: §6饲育屋老爷爷 §f➪ §a你还没选择蛋哦！
+    addError:  §6饲育屋老爷爷 §f➪ §a设置孵化失败，请重试！
+
+Ec: #孵化环境汉化配置，非必要请勿修改
+  Bug: 虫系环境
+  Ice: 冰系环境
+  Grass: 草系环境
+  Psychic: 超能力系环境
+  Electric: 电系环境
+  Poison: 毒系环境
+  Dark: 恶系环境
+  Flying: 飞行系环境
+  Steel: 钢系环境
+  Fire: 火系环境
+  Fighting: 格斗系环境
+  Dragon: 龙系环境
+  Normal: 普通系环境
+  Rock: 岩石系环境
+  Water: 水系环境
+  Ghost: 幽灵系环境
+  Ground: 地面系环境
+  Fairy: 妖精系环境
+######## 繁殖权限节点 ########
+#   虫系环境: BreedingEnvironment.Bug
+#   冰系环境: BreedingEnvironment.Ice
+#   地面系环境: BreedingEnvironment.Ground
+#   超能力系环境: BreedingEnvironment.Psychic
+#   电系环境: BreedingEnvironment.Electric
+#   毒系环境: BreedingEnvironment.Poison
+#   恶系环境: BreedingEnvironment.Dark
+#   飞行系环境: BreedingEnvironment.Flying
+#   钢系环境: BreedingEnvironment.Steel
+#   火系环境: BreedingEnvironment.Fire
+#   格斗系环境: BreedingEnvironment.Fighting
+#   龙系环境: BreedingEnvironment.Dragon
+#   普通系环境: BreedingEnvironment.Normal
+#   岩石系环境: BreedingEnvironment.Rock
+#   水系环境: BreedingEnvironment.Water
+#   幽灵系环境: BreedingEnvironment.Ghost
+#   草系环境：BreedingEnvironment.Grass
+#   妖精系环境：BreedingEnvironment.Fairy
+################################################
+#   以上所有环境权限：BreedingEnvironment.all
+#  冲冲冲，卖权限，赚钱啦！（混蛋！
+################################################

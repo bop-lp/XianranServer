@@ -1,0 +1,258 @@
+mainChest:
+  title: '&2宝可梦皮肤'
+  layout: [
+    'D','D','D','D','D','D','D','D','D',
+    'D','A','A','A','A','A','A','A','D',
+    'D','A','A','A','A','A','A','A','D',
+    'D','A','A','A','A','A','A','A','D',
+    'D','D','D','D','D','D','D','D','D',
+    'E','P','E','E','F','E','E','N','E'
+  ]
+  D:
+    itemtype: 'minecraft:stained_glass_pane'
+    quantity: 1
+    damage: 12
+    name: ' '
+    lore: [ ]
+  #    nbt:
+  #      CustomTexture: 'abyss'
+  #      ndex: 484
+  P:
+    itemtype: 'minecraft:arrow'
+    quantity: 1
+    damage: 0
+    name: '&7上一页'
+    lore: [ ]
+  N:
+    itemtype: 'minecraft:arrow'
+    quantity: 1
+    damage: 0
+    name: '&7下一页'
+    lore: [ ]
+  F:
+    itemtype: 'minecraft:ender_pearl'
+    quantity: 1
+    damage: 0
+    name: '&7返回'
+    lore: [ ]
+PrevievChest:
+  title: '&2宝可梦皮肤预览'
+  layout: [
+    'D','D','D','D','D','D','D','D','D',
+    'D','A','A','A','A','A','A','A','D',
+    'D','A','A','A','A','A','A','A','D',
+    'D','A','A','A','A','A','A','A','D',
+    'D','D','D','D','D','D','D','D','D',
+    'E','P','E','E','F','E','E','N','E'
+  ]
+  D:
+    itemtype: 'minecraft:stained_glass_pane'
+    quantity: 1
+    damage: 5
+    name: ' '
+    lore: [ ]
+  P:
+    itemtype: 'minecraft:arrow'
+    quantity: 1
+    damage: 0
+    name: '&7上一页'
+    lore: [ ]
+  N:
+    itemtype: 'minecraft:arrow'
+    quantity: 1
+    damage: 0
+    name: '&7下一页'
+    lore: [ ]
+  F:
+    itemtype: 'minecraft:ender_pearl'
+    quantity: 1
+    damage: 0
+    name: '&7返回'
+    lore: [ ]
+buyChest:
+  title: '&2宝可梦皮肤精灵购买'
+  layout: [
+    'D','D','D','D','D','D','D','D','D',
+    'D','A','A','A','A','A','A','A','D',
+    'D','A','A','A','A','A','A','A','D',
+    'D','A','A','A','A','A','A','A','D',
+    'D','D','D','D','D','D','D','D','D',
+    'E','P','E','E','F','E','E','N','E'
+  ]
+  D:
+    itemtype: 'minecraft:stained_glass_pane'
+    quantity: 1
+    damage: 5
+    name: ' '
+    lore: [ ]
+  P:
+    itemtype: 'minecraft:arrow'
+    quantity: 1
+    damage: 0
+    name: '&7上一页'
+    lore: [ ]
+  N:
+    itemtype: 'minecraft:arrow'
+    quantity: 1
+    damage: 0
+    name: '&7下一页'
+    lore: [ ]
+  F:
+    itemtype: 'minecraft:ender_pearl'
+    quantity: 1
+    damage: 0
+    name: '&7返回'
+    lore: [ ]
+formChest:
+  title: '&2请选择宝可梦的形态'
+  layout: [
+    'D','D','D','D','D','D','D','D','D',
+    'P','D','A','A','A','A','A','D','N',
+    'D','D','D','D','F','D','D','D','D',
+  ]
+  D:
+    itemtype: 'minecraft:stained_glass_pane'
+    quantity: 1
+    damage: 12
+    name: ' '
+    lore: [ ]
+  P:
+    itemtype: 'minecraft:arrow'
+    quantity: 1
+    damage: 0
+    name: '&7上一页'
+    lore: [ ]
+  N:
+    itemtype: 'minecraft:arrow'
+    quantity: 1
+    damage: 0
+    name: '&7下一页'
+    lore: [ ]
+  F:
+    itemtype: 'minecraft:ender_pearl'
+    quantity: 1
+    damage: 0
+    name: '&7返回'
+    lore: [ ]
+partyChest:
+  title: '&2请选择你要修改的宝可梦'
+  layout: [
+    'D','D','D','D','D','D','D','D','D',
+    'D','A','A','A','D','A','A','A','D',
+    'D','D','D','D','F','D','D','D','D',
+  ]
+  D:
+    itemtype: 'minecraft:stained_glass_pane'
+    quantity: 1
+    damage: 5
+    name: ' '
+    lore: [ ]
+  F:
+    itemtype: 'minecraft:ender_pearl'
+    quantity: 1
+    damage: 0
+    name: '&7返回'
+    lore: [ ]
+editChest:
+  title: '&2请选择你要修改的皮肤'
+  layout: [
+    'D','D','D','D','D','D','D','D','D',
+    'P','A','A','A','D','A','A','A','N',
+    'D','D','D','D','F','D','D','D','D',
+  ]
+  D:
+    itemtype: 'minecraft:stained_glass_pane'
+    quantity: 1
+    damage: 5
+    name: ' '
+    lore: [ ]
+  P:
+    itemtype: 'minecraft:arrow'
+    quantity: 1
+    damage: 0
+    name: '&7上一页'
+    lore: [ ]
+  N:
+    itemtype: 'minecraft:arrow'
+    quantity: 1
+    damage: 0
+    name: '&7下一页'
+    lore: [ ]
+  F:
+    itemtype: 'minecraft:ender_pearl'
+    quantity: 1
+    damage: 0
+    name: '&7返回'
+    lore: [ ]
+serchPokemonChest:
+  title: '&2请选择你要预览的皮肤'
+  layout: [
+    'D','D','D','D','D','D','D','D','D',
+    'P','A','A','A','A','A','A','A','N',
+    'D','D','D','D','F','D','D','D','D',
+  ]
+  D:
+    itemtype: 'minecraft:stained_glass_pane'
+    quantity: 1
+    damage: 5
+    name: ' '
+    lore: [ ]
+  P:
+    itemtype: 'minecraft:arrow'
+    quantity: 1
+    damage: 0
+    name: '&7上一页'
+    lore: [ ]
+  N:
+    itemtype: 'minecraft:arrow'
+    quantity: 1
+    damage: 0
+    name: '&7下一页'
+    lore: [ ]
+  F:
+    itemtype: 'minecraft:ender_pearl'
+    quantity: 1
+    damage: 0
+    name: '&7返回'
+    lore: [ ]
+#雕像实体标签,用于右键打开ui,包括对话
+Statue:
+  name: '宝可梦皮肤'
+  text: '§f§l购买皮肤选择修改队伍精灵皮肤'
+  chose:
+    1:
+      text: '§2预览精灵皮肤'
+      action: openPreviewChest
+      state: true
+    2:
+      text: '§2购买皮肤精灵'
+      action: MainTitle
+      state: false
+    3:
+      text: '§2修改队伍精灵皮肤'
+      action: openEditChest
+      state: true
+    4:
+      text: '§4随便看看'
+      action: close
+      state: true
+#雕像预览提示
+title: '正在预览宝可梦皮肤'
+subTitle: '注意查看面前的雕像'
+#经济插件提示
+vault: '§e金币'
+playerpoint: '§2点券'
+#出售精灵界面
+sellMoney: '§b出售价格: '
+noMoney: '§4你的%a不足,购买%b需要%c%a'
+noSell: '§4此皮肤精灵暂时不出售'
+buySuccess: '§2你成功购买了%s'
+#皮肤修改界面
+itemSkinEditName: '§4此位置没有精灵'
+partyLore: '§5点击查找可供修改的皮肤'
+editLore: '§3修改价格%s'
+editSuccess: '§2你成功修改了%s的皮肤'
+noSkinEdit: '§4此皮肤不支持修改'
+noSkin: '§4此精灵没有可用的皮肤'
+#设置主界面宝可梦照片是否发光
+photoshiny: true

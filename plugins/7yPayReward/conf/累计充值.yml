@@ -1,0 +1,460 @@
+# 配置文件
+
+
+
+# 请勿修改 ==: 开头的字段
+
+
+
+# 配置介绍: 
+
+# name: 累计充值礼包的名字
+
+# guiRow: GUI界面的行数
+
+# guiTitle: GUI界面的标题
+
+
+
+# resetCron: 该礼包的累计充值记录 和 领取记录重置规则 使用 cron表达式
+
+# 若有学习能力可自行百度 cron表达式 自行学习填入设置 ｜ 若不填入则不重置
+
+# 常用cron表达式: 
+
+# 每月最后一天 23点59分59秒执行：  '59 59 23 L * ?'
+
+# 每天 0点0分01秒 执行执行：  '1 0 0 * * ?'
+
+# 每周日 23点59分59秒 执行执行：  '59 59 23 ? * L'
+
+
+
+# 例如设置每月最后一天最后一个时刻则将 resetCron 设置为如下
+
+# resetCron: '59 59 23 L * ?'
+
+# 每天重置则这样设置 resetCron: '1 0 0 * * ?'
+
+# 在 guiItems 下 每个 ==: 为一个GUI中的物品
+
+# - ==: cn._7ycloud.pay.reward.GuiSlot 下每个选项为
+
+
+
+# commands: 玩家满足充值条件后的点击其领取执行的后台命令 ｜ 类型为数组 支持多行写入
+
+# money: 为需要累计充值的金额
+
+# slot: 为物品所在GUI中的格子位置
+
+# type: 为商品在GUI中 显示的物品类型
+
+# lores: 为商品在GUI中 显示的物品lore介绍文本 ｜ 类型为数组 支持多行写入
+
+# display: 为商品在GUI中 显示的物品标题
+
+# durability: 为商品在GUI中 副ID 或 耐久
+
+conf:
+  ==: cn._7ycloud.pay.reward.RewardConf
+  guiItems:
+  - ==: cn._7ycloud.pay.reward.GuiSlot
+    commands: []
+    display:  §3§l充值查看
+    durability: 0
+    lores:
+    - ''
+    - '§b▣ §c已累计充值 §F§L%monetary% RMB §b▣'
+    - ''
+    money: 0
+    slot:
+    - 49
+    type: NETHER_STAR
+  - ==: cn._7ycloud.pay.reward.GuiSlot
+    commands: []
+    display: §7Minecraft
+    durability: 0
+    lores: []
+    money: 0
+    slot:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 17
+    - 18
+    - 26
+    - 27
+    - 35
+    - 36
+    - 44
+    - 45
+    - 46
+    - 47
+    - 48
+    - 50
+    - 51
+    - 52
+    - 53
+    type: STAINED_GLASS_PANE
+  - ==: cn._7ycloud.pay.reward.GuiSlot
+    commands:
+    - 'msg %player% &c恭喜 &b升级为 狝 '
+    - 'manuaddv %player% suffix 狝 '
+    - 'give %player% 5263 1 '
+    - 'give %player% 4423 64 '
+    - 'give %player% 4432 64 '
+    - 'give %player% 4443 64 '
+    - 'give %player% 4415 10 '
+    - 'givepoke %player% ChienPao 绑定:true 等级:1 '
+    - 'manuaddp %player% PokeHeal.Use'
+    - 'manuaddp %player% pixelextras.pc'
+    display: §e[VIP]§c§l1§b§l礼包
+    durability: 0
+    lores:
+    - ''
+    - '§b▣ §a§l奖励内容 §b▣'
+    - ''
+    - '§b▣ §6物品内容 §b▣'
+    - '§b#§e大师球x1'
+    - '§b#§f奇异甜食x10'
+    - '§b#§d古剑豹x1'
+    - '§b#§ePP恢复药剂x64'
+    - '§b#§f战斗恢复药剂x64'
+    - '§b#§d万灵药x64'
+    - ''
+    - '§b▣ §6权限内容 §b▣'
+    - '§b#§e远程治疗'
+    - '§b#§f远程精灵仓库'
+    - ''
+    - '§6[累计充值] §c§l50 RMB '
+    - ''
+    - ' §f§l领取状态: §3%status%'
+    money: 50
+    slot:
+    - 11
+    type: DRAGONS_BREATH
+  - ==: cn._7ycloud.pay.reward.GuiSlot
+    commands:
+    - 'msg %player% &c恭喜 &b升级为 獯  '
+    - 'manuaddv %player% suffix 獯 '
+    - 'lucky give %player% lucky1 20'
+    - 'give %player% 4423 64 '
+    - 'give %player% 4432 64 '
+    - 'give %player% 4443 64 '
+    - 'give %player% 4415 10 '
+    - 'pe %player% 5 1 '
+    - 'sx give VIP星尘时装兑换卷 %player% 2 '
+    - 'manuaddp %player% PixelmonBattleEndHealth.heal'
+    display: §e[VIP]§c§l2§b§l礼包
+    durability: 0
+    lores:
+    - ''
+    - '§b▣ §a§l奖励内容 §b▣'
+    - ''
+    - '§b▣ §6物品内容 §b▣'
+    - '§b#§eVIP星辰时装兑换卡x2'
+    - '§b#§f幸运方块x20'
+    - '§b#§d五星精灵蛋x1'
+    - '§b#§ePP恢复药剂x64'
+    - '§b#§f战斗恢复药剂x64'
+    - '§b#§d万灵药x64'
+    - ''
+    - '§b▣ §6权限内容 §b▣'
+    - '§b#§e自动治疗'
+    - ''
+    - '§6[累计充值] §c§l150 RMB '
+    - ''
+    - ' §f§l领取状态: §3%status%'
+    money: 150
+    slot:
+    - 13
+    type: DRAGONS_BREATH
+  - ==: cn._7ycloud.pay.reward.GuiSlot
+    commands:
+    - 'msg %player% &c恭喜 &b升级为 獱 '
+    - 'manuaddv %player% suffix 獱 '
+    - 'lucky give %player% lucky1 20'
+    - 'give %player% 4423 64 '
+    - 'give %player% 4432 64 '
+    - 'give %player% 4443 64 '
+    - 'givepoke %player% Necrozma 绑定:true 等级:1 '
+    - 'sx give VIP星空时装兑换卷 %player% 2 '
+    - 'manuaddp %player% BreedingEnvironment.all'
+    - 'manuaddp %player% breedgui.Vip'
+    display: §e[VIP]§c§l3§b§l礼包
+    durability: 0
+    lores:
+    - ''
+    - '§b▣ §a§l奖励内容 §b▣'
+    - ''
+    - '§b▣ §6物品内容 §b▣'
+    - '§b#§eVIP星空时装兑换卡x1'
+    - '§b#§f幸运方块x30'
+    - '§b#§d奈克洛兹玛x1'
+    - '§b#§ePP恢复药剂x64'
+    - '§b#§f战斗恢复药剂x64'
+    - '§b#§d万灵药x64'
+    - ''
+    - '§b▣ §6权限内容 §b▣'
+    - '§b#§e超级孵化中心'
+    - ''
+    - '§6[累计充值] §c§l300 RMB '
+    - ''
+    - ' §f§l领取状态: §3%status%'
+    money: 300
+    slot:
+    - 15
+    type: DRAGONS_BREATH
+  - ==: cn._7ycloud.pay.reward.GuiSlot
+    commands:
+    - 'msg %player% &c恭喜 &b升级为 獳 '
+    - 'manuaddv %player% suffix 獳 '
+    - 'lucky give %player% lucky1 30'
+    - 'give %player% 4423 64 '
+    - 'give %player% 4432 64 '
+    - 'give %player% 4443 64 '
+    - 'give %player% 5472 1 '
+    - 'sx give 万幻Mega进化石 %player% 2'
+    - 'sx give 神器兑换卷 %player% 2 '
+    - 'manuaddp %player% essentials.fly'
+    - 'manuaddp %player% essentials.sethome.multiple.vip'
+    display: §e[VIP]§c§l4§b§l礼包
+    durability: 0
+    lores:
+    - ''
+    - '§b▣ §a§l奖励内容 §b▣'
+    - ''
+    - '§b▣ §6物品内容 §b▣'
+    - '§b#§e神器兑换券x2'
+    - '§b#§f幸运方块x30'
+    - '§b#§d万幻Mega进化石x2'
+    - '§b#§ePP恢复药剂x64'
+    - '§b#§f战斗恢复药剂x64'
+    - '§b#§d万灵药x64'
+    - '§b#§e闪耀许愿星块x1'
+    - ''
+    - '§b▣ §6权限内容 §b▣'
+    - '§b#§e飞行权限'
+    - '§b#§f更多传送点权限'
+    - ''
+    - '§6[累计充值] §c§l500 RMB '
+    - ''
+    money: 500
+    slot:
+    - 20
+    type: DRAGONS_BREATH
+  - ==: cn._7ycloud.pay.reward.GuiSlot
+    commands:
+    - 'msg %player% &c恭喜 &b升级为 獶'
+    - 'manuaddv %player% suffix 獶 '
+    - 'lucky give %player% lucky1 30'
+    - 'give %player% 4423 64 '
+    - 'give %player% 4432 64 '
+    - 'give %player% 4443 64 '
+    - 'tpl %player% L 3'
+    - 'sx give VIP星河时装兑换卷 %player% 3 '
+    display: §e[VIP]§c§l5§b§l礼包
+    durability: 0
+    lores:
+    - ''
+    - '§b▣ §a§l奖励内容 §b▣'
+    - ''
+    - '§b▣ §6物品内容 §b▣'
+    - '§b#§e幸运方块x30'
+    - '§b#§fPP恢复药剂x64'
+    - '§b#§d战斗恢复药剂x64'
+    - '§b#§e万灵药x64'
+    - '§b#§f神兽盲盒x3'
+    - '§b#§dVIP星河时装兑换券x3'
+    - ''
+    - '§b▣ §6权限内容 §b▣'
+    - '§b#§e暂无'
+    - ''
+    - '§6[累计充值] §c§l1000 RMB '
+    - ''
+    money: 1000
+    slot:
+    - 22
+    type: DRAGONS_BREATH
+  - ==: cn._7ycloud.pay.reward.GuiSlot
+    commands:
+    - 'msg %player% &c恭喜 &b升级为 獹 '
+    - 'manuaddv %player% suffix 獹 '
+    - 'lucky give %player% lucky1 30'
+    - 'give %player% 4423 64 '
+    - 'give %player% 4432 64 '
+    - 'give %player% 4443 64 '
+    - 'give %player% 5472 1 '
+    - 'tpl %player% L 3 '
+    - 'sx give 万幻Mega进化石 %player% 5'
+    - 'sx give 神器兑换卷 %player% 5 '
+    - 'manuaddp %player% plots.plot.10'
+    display: §e[VIP]§c§l6§b§l礼包
+    durability: 0
+    lores:
+    - ''
+    - '§b▣ §a§l奖励内容 §b▣'
+    - ''
+    - '§b▣ §6物品内容 §b▣'
+    - '§b#§e神器兑换券x5'
+    - '§b#§f幸运方块x30'
+    - '§b#§d万幻Mega进化石x5'
+    - '§b#§ePP恢复药剂x64'
+    - '§b#§f战斗恢复药剂x64'
+    - '§b#§d万灵药x64'
+    - '§b#§e闪耀许愿星块x1'
+    - '§b#§f神兽盲盒x3'
+    - '§b#§dVIP星河时装兑换券x2'
+    - ''
+    - '§b▣ §6权限内容 §b▣'
+    - '§b#§e地皮上限x20'
+    - ''
+    - '§6[累计充值] §c§l2000 RMB '
+    - ''
+    money: 2000
+    slot:
+    - 24
+    type: DRAGONS_BREATH
+  - ==: cn._7ycloud.pay.reward.GuiSlot
+    commands:
+    - 'msg %player% &c恭喜 &b升级为 獽 '
+    - 'manuaddv %player% suffix 獽 '
+    - 'lucky give %player% lucky1 30'
+    - 'give %player% 4423 64 '
+    - 'give %player% 4432 64 '
+    - 'give %player% 4443 64 '
+    - 'give %player% 5472 10 '
+    - 'tpl %player% L 5 '
+    - 'sx give Z晶石 %player% 5'
+    - 'sx give 夺宝卷 %player% 30 '
+    - 'sx give VIP星空时装兑换卷 %player% 5 '
+    - 'manuaddp %player% essentials.tp'
+    display: §e[VIP]§c§l7§b§l礼包
+    durability: 0
+    lores:
+    - ''
+    - '§b▣ §a§l奖励内容 §b▣'
+    - ''
+    - '§b▣ §6物品内容 §b▣'
+    - '§b#§e夺宝卷x30'
+    - '§b#§f幸运方块x30'
+    - '§b#§d万幻Z晶石x5'
+    - '§b#§ePP恢复药剂x64'
+    - '§b#§f战斗恢复药剂x64'
+    - '§b#§d万灵药x64'
+    - '§b#§e闪耀许愿星块x10'
+    - '§b#§f神兽盲盒x5'
+    - '§b#§dVIP星空时装兑换券x5'
+    - ''
+    - '§b▣ §6权限内容 §b▣'
+    - '§b#§e强制传送'
+    - ''
+    - '§6[累计充值] §c§l4000 RMB '
+    - ''
+    money: 4000
+    slot:
+    - 29
+    type: DRAGONS_BREATH
+  - ==: cn._7ycloud.pay.reward.GuiSlot
+    commands:
+    - 'msg %player% &c恭喜 &b升级为 獿 '
+    - 'manuaddv %player% suffix 獿 '
+    - 'lucky give %player% lucky1 300'
+    - 'give %player% 4423 64 '
+    - 'give %player% 4432 64 '
+    - 'give %player% 4443 64 '
+    - 'give %player% 5472 10 '
+    - 'tpl %player% L 20 '
+    - 'sx give Z晶石 %player% 15'
+    - 'sx give 夺宝卷 %player% 30 '
+    - 'sx give VIP星尘时装兑换卷 %player% 5 '
+    - 'sx give VIP星空时装兑换卷 %player% 5 '
+    - 'sx give VIP星河时装兑换卷 %player% 5 '
+    - 'manuaddp %player% essentials.feed'
+    display: §e[VIP]§c§l8§b§l礼包
+    durability: 0
+    lores:
+    - ''
+    - '§b▣ §a§l奖励内容 §b▣'
+    - ''
+    - '§b▣ §6物品内容 §b▣'
+    - '§b#§e夺宝卷x30'
+    - '§b#§f幸运方块x300'
+    - '§b#§d万幻Z晶石x15'
+    - '§b#§ePP恢复药剂x64'
+    - '§b#§f战斗恢复药剂x64'
+    - '§b#§d万灵药x64'
+    - '§b#§e闪耀许愿星块x10'
+    - '§b#§f神兽盲盒x20'
+    - '§b#§dVIP星尘时装兑换券x5'
+    - '§b#§eVIP星空时装兑换券x5'
+    - '§b#§fVIP星河时装兑换券x5'
+    - ''
+    - '§b▣ §6权限内容 §b▣'
+    - '§b#§e饱和权限'
+    - ''
+    - '§6[累计充值] §c§l8000 RMB '
+    - ''
+    money: 8000
+    slot:
+    - 31
+    type: DRAGONS_BREATH
+  - ==: cn._7ycloud.pay.reward.GuiSlot
+    commands:
+    - 'msg %player% &c恭喜 &b升级为 玁 '
+    - 'manuaddv %player% suffix 玁 '
+    - 'lucky give %player% lucky1 300'
+    - 'give %player% 4423 64 '
+    - 'give %player% 4432 64 '
+    - 'give %player% 4443 64 '
+    - 'give %player% 5472 30 '
+    - 'tpl %player% L 20 '
+    - 'sx give Z晶石 %player% 15'
+    - 'sx give 夺宝卷 %player% 30 '
+    - 'sx give 神器兑换卷%player% 30 '  
+    - 'sx give VIP星尘时装兑换卷 %player% 5 '
+    - 'sx give VIP星空时装兑换卷 %player% 5 '
+    - 'sx give VIP星河时装兑换卷 %player% 5 '
+    - 'manuaddp %player% essentials.speed'
+    - 'manuaddp %player% essentials.speed.fly'
+    display: §e[VIP]§c§l9§b§l礼包
+    durability: 0
+    lores:
+    - ''
+    - '§b▣ §a§l奖励内容 §b▣'
+    - ''
+    - '§b▣ §6物品内容 §b▣'
+    - '§b#§e夺宝卷x30'
+    - '§b#§f幸运方块x300'
+    - '§b#§d万幻Z晶石x15'
+    - '§b#§ePP恢复药剂x64'
+    - '§b#§f战斗恢复药剂x64'
+    - '§b#§d万灵药x64'
+    - '§b#§e闪耀许愿星块x30'
+    - '§b#§f神兽盲盒x20'
+    - '§b#§dVIP星尘时装兑换券x5'
+    - '§b#§eVIP星空时装兑换券x5'
+    - '§b#§fVIP星河时装兑换券x5'
+    - '§b#§d神奇兑换卷x30'
+    - ''
+    - '§b▣ §6权限内容 §b▣'
+    - '§b#§e超级用户'
+    - ''
+    - '§6[累计充值] §c§l10000 RMB '
+    - ''
+    money: 10000
+    slot:
+    - 33
+    type: DRAGONS_BREATH
+  guiRow: 6
+  guiTitle: §c§lVIP§e§l礼包
+  name: 累计充值
+  resetCron: ''

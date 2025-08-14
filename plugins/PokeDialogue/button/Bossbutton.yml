@@ -1,0 +1,5 @@
+name: Bossbutton
+text: 打开
+commands:
+- op:psb
+permission: ''

@@ -1,0 +1,1120 @@
+Title:
+  - '神兽商城2'
+
+
+Layout:
+    - '1A2345678'
+    - '9abcdefgh'
+    - 'ijklmnopq'
+    - 'RSTUVWXZB'
+    - 'YCDEFGHIJ'
+    - '   - +   '
+
+
+Icons:
+#出售内容----------------------------------
+  1:
+    update: 1
+    display:
+      mats:
+      - '{"type":"PIXELMON_PIXELMON_SPRITE","meta":{"ndex":{"type":"SHORT","data":244},"form":{"type":"SHORT","data":0}}}'
+      name:
+      - '&c◆ &b炎帝&c◆'
+      lore:
+      - ''
+      - '&7● 吼叫之时火山便会喷发，据说是因为无法完全抑制涨满的力量而在路上来回奔跑。'
+      - ''
+      - '&a生命 &7&o115 &a&l■■■■■■  &a攻击 &7&o115 &e&l■■■■■■'
+      - '&6物防 &7&o85 &6&l■■■■■ &b特攻 &7&o90  &b&l■■■■■'
+      - '&3特防 &7&o75  &3&l■■■■  &d速度 &7&o100  &d&l■■■■■'
+      - '' 
+      - '&b■ &f价格: &e&n5000&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *5000'
+        actions:
+          - 'take-points: 5000'
+          - 'console: givepoke %player_name% Entei 绑定:true 等级:1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  A:
+    update: 1
+    display:
+      mats:
+      - '{"type":"PIXELMON_PIXELMON_SPRITE","meta":{"ndex":{"type":"SHORT","data":245},"form":{"type":"SHORT","data":0}}}'
+      name:
+      - '&c◆ &b水君&c◆'
+      lore:
+      - ''
+      - '&7● 拥有瞬间净化肮脏浑水的力量。据说是北风的化身。'
+      - ''
+      - '&a生命 &7&o100 &a&l■■■■■  &a攻击 &7&o75 &e&l■■■■'
+      - '&6物防 &7&o115 &6&l■■■■■■ &b特攻 &7&o90  &b&l■■■■■'
+      - '&3特防 &7&o115  &3&l■■■■■■  &d速度 &7&o85  &d&l■■■■'
+      - '' 
+      - '&b■ &f价格: &e&n5000&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *5000'
+        actions:
+          - 'take-points: 5000'
+          - 'console: givepoke %player_name% Suicune 绑定:true 等级:1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  2:
+    update: 1
+    display:
+      mats:
+      - '{"type":"PIXELMON_PIXELMON_SPRITE","meta":{"ndex":{"type":"SHORT","data":719},"form":{"type":"SHORT","data":0}}}'
+      name:
+      - '&c◆ &b蒂安希&c◆'
+      lore:
+      - ''
+      - '&7● 无论是说话还是吃饭都体现着身为公主的好教养'
+      - ''
+      - '&a生命 &7&o50  &a&l■■■      &a攻击 &7&o100 &e&l■■■■■'
+      - '&6物防 &7&o150 &6&l■■■■■■■■ &b特攻 &7&o100 &b&l■■■■■'
+      - '&3特防 &7&o150 &3&l■■■■■■■■ &d速度 &7&o50  &d&l■■■'
+      - '' 
+      - '&b■ &f价格: &e&n4000&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *4000'
+        actions:
+          - 'take-points: 4000'
+          - 'console: givepoke %player_name% Diancie 绑定:true 等级:1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+
+  3:
+    update: 1
+    display:
+      mats:
+      - '{"type":"PIXELMON_PIXELMON_SPRITE","meta":{"ndex":{"type":"SHORT","data":720},"form":{"type":"SHORT","data":1}}}'
+      name:
+      - '&c◆ &b胡帕&c◆'
+      lore:
+      - ''
+      - '&7● 胡帕会用扭转空间的光环将物体送往其它地方'
+      - ''
+      - '&a生命 &7&o80  &a&l■■■■    &a攻击 &7&o110 &e&l■■■■■■'
+      - '&6物防 &7&o60  &6&l■■■     &b特攻 &7&o150 &b&l■■■■■■■■'
+      - '&3特防 &7&o130 &3&l■■■■■■■ &d速度 &7&o70  &d&l■■■■'
+      - '' 
+      - '&b■ &f价格: &e&n4000&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *4000'
+        actions:
+          - 'take-points: 4000'
+          - 'console: givepoke %player_name% Hoopa 绑定:true 等级:1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+
+  4:
+    update: 1
+    display:
+      mats:
+      - '{"type":"PIXELMON_PIXELMON_SPRITE","meta":{"ndex":{"type":"SHORT","data":721},"form":{"type":"SHORT","data":1}}}'
+      name:
+      - '&c◆ &b波尔凯尼恩&c◆'
+      lore:
+      - ''
+      - '&7● 能利用背上的两双手臂喷出的蒸汽形成反动力來“飞行”'
+      - ''
+      - '&a生命 &7&o80  &a&l■■■■   &a攻击 &7&o110 &e&l■■■■■■'
+      - '&6物防 &7&o120 &6&l■■■■■■ &b特攻 &7&o130 &b&l■■■■■■■'
+      - '&3特防 &7&o90  &3&l■■■■■  &d速度 &7&o70  &d&l■■■■'
+      - '' 
+      - '&b■ &f价格: &e&n8000&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *8000'
+        actions:
+          - 'take-points: 8000'
+          - 'console: givepoke %player_name% Volcanion 绑定:true 等级:1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+
+  5:
+    update: 1
+    display:
+      mats:
+      - '{"type":"PIXELMON_PIXELMON_SPRITE","meta":{"ndex":{"type":"SHORT","data":785},"form":{"type":"SHORT","data":0}}}'
+      name:
+      - '&c◆ &b卡璞・鸣鸣&c◆'
+      lore:
+      - ''
+      - '&7● 通过合闭双手背上的壳来储存电力'
+      - ''
+      - '&a生命 &7&o70 &a&l■■■■ &a攻击 &7&o115 &e&l■■■■■■'
+      - '&6物防 &7&o85 &6&l■■■■ &b特攻 &7&o95  &b&l■■■■■'
+      - '&3特防 &7&o75 &3&l■■■■ &d速度 &7&o130 &d&l■■■■■■■'
+      - '' 
+      - '&b■ &f价格: &e&n3000&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *3000'
+        actions:
+          - 'take-points: 3000'
+          - 'console: givepoke %player_name% Tapu_Koko 绑定:true 等级:1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+
+  6:
+    update: 1
+    display:
+      mats:
+      - '{"type":"PIXELMON_PIXELMON_SPRITE","meta":{"ndex":{"type":"SHORT","data":786},"form":{"type":"SHORT","data":0}}}'
+      name:
+      - '&c◆ &b卡璞・蝶蝶&c◆'
+      lore:
+      - ''
+      - '&7● 身体散布的发光帶有治疗伤愈或疾病的功効'
+      - ''
+      - '&a生命 &7&o70  &a&l■■■■   &a攻击 &7&o85  &e&l■■■■'
+      - '&6物防 &7&o75  &6&l■■■■   &b特攻 &7&o130 &b&l■■■■■■■'
+      - '&3特防 &7&o115 &3&l■■■■■■ &d速度 &7&o95  &d&l■■■■■'
+      - '' 
+      - '&b■ &f价格: &e&n3000&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *3000'
+        actions:
+          - 'take-points: 3000'
+          - 'console: givepoke %player_name% Tapu_Lele 绑定:true 等级:1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+
+  7:
+    update: 1
+    display:
+      mats:
+      - '{"type":"PIXELMON_PIXELMON_SPRITE","meta":{"ndex":{"type":"SHORT","data":787},"form":{"type":"SHORT","data":0}}}'
+      name:
+      - '&c◆ &b卡璞・哞哞&c◆'
+      lore:
+      - ''
+      - '&7● 拥有操纵草木并让它们成长的力量'
+      - ''
+      - '&a生命 &7&o70  &a&l■■■■   &a攻击 &7&o130 &e&l■■■■■■■'
+      - '&6物防 &7&o115 &6&l■■■■■■ &b特攻 &7&o85  &b&l■■■■'
+      - '&3特防 &7&o95  &3&l■■■■■  &d速度 &7&o75  &d&l■■■■'
+      - '' 
+      - '&b■ &f价格: &e&n3000&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *3000'
+        actions:
+          - 'take-points: 3000'
+          - 'console: givepoke %player_name% Tapu_Bulu 绑定:true 等级:1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+
+  8:
+    update: 1
+    display:
+      mats:
+      - '{"type":"PIXELMON_PIXELMON_SPRITE","meta":{"ndex":{"type":"SHORT","data":788},"form":{"type":"SHORT","data":0}}}'
+      name:
+      - '&c◆ &b卡璞・鳍鳍&c◆'
+      lore:
+      - ''
+      - '&7● 可制造出净化身心的特別之水'
+      - '' 
+      - '&a生命 &7&o75  &a&l■■■■    &a攻击 &7&o75 &e&l■■■■'
+      - '&6物防 &7&o115 &6&l■■■■■■  &b特攻 &7&o95 &b&l■■■■■'
+      - '&3特防 &7&o130 &3&l■■■■■■■ &d速度 &7&o85 &d&l■■■■'
+      - '' 
+      - '&b■ &f价格: &e&n3000&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *3000'
+        actions:
+          - 'take-points: 3000'
+          - 'console: givepoke %player_name% Tapu_Fini 绑定:true 等级:1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+
+  9:
+    update: 1
+    display:
+      mats:
+      - '{"type":"PIXELMON_PIXELMON_SPRITE","meta":{"ndex":{"type":"SHORT","data":789},"form":{"type":"SHORT","data":0}}}'
+      name:
+      - '&c◆ &b科斯莫古&c◆'
+      lore:
+      - ''
+      - '&7● 以太基金会正在研究这只稀有的宝可梦'
+      - '' 
+      - '&a生命 &7&o43 &a&l■■ &a攻击 &7&o29 &e&l■'
+      - '&6物防 &7&o31 &6&l■■ &b特攻 &7&o29 &b&l■'
+      - '&3特防 &7&o31 &3&l■■ &d速度 &7&o37 &d&l■■'
+      - ''
+      - '&b■ &f价格: &e&n15000&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *15000'
+        actions:
+          - 'take-points: 15000'
+          - 'console: pokegive %player_name% Cosmog lvl:1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  a:
+    update: 1
+    display:
+      mats:
+      - '{"type":"PIXELMON_PIXELMON_SPRITE","meta":{"ndex":{"type":"SHORT","data":800},"form":{"type":"SHORT","data":0}}}'
+      name:
+      - '&c◆ &b奈克洛兹玛&c◆'
+      lore:
+      - ''
+      - '&7● 奈克洛兹玛拥有吸收光或究极气场的能力'
+      - '' 
+      - '&a生命 &7&o97  &a&l■■■■■ &a攻击 &7&o107 &e&l■■■■■'
+      - '&6物防 &7&o101 &6&l■■■■■ &b特攻 &7&o127 &b&l■■■■■■'
+      - '&3特防 &7&o89  &3&l■■■■  &d速度 &7&o79  &d&l■■■■'
+      - ''
+      - '&b■ &f价格: &e&n8000&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *8000'
+        actions:
+          - 'take-points: 8000'
+          - 'console: pokegive %player_name% Necrozma lvl:1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  b:
+    update: 1
+    display:
+      mats:
+      - '{"type":"PIXELMON_PIXELMON_SPRITE","meta":{"ndex":{"type":"SHORT","data":801},"form":{"type":"SHORT","data":0}}}'
+      name:
+      - '&c◆ &b玛机雅娜&c◆'
+      lore:
+      - ''
+      - '&7● 玛机雅娜拥有能够感受其他宝可梦的心情'
+      - '' 
+      - '&a生命 &7&o85  &a&l■■■■   &a攻击 &7&o95  &e&l■■■■■'
+      - '&6物防 &7&o115 &6&l■■■■■■ &b特攻 &7&o130 &b&l■■■■■■■'
+      - '&3特防 &7&o115 &3&l■■■■■■ &d速度 &7&o65  &d&l■■■'
+      - '' 
+      - '&b■ &f价格: &e&n3000&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *3000'
+        actions:
+          - 'take-points: 3000'
+          - 'console: givepoke %player_name% Magearna 绑定:true 等级:1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+
+  c:
+    update: 1
+    display:
+      mats:
+      - '{"type":"PIXELMON_PIXELMON_SPRITE","meta":{"ndex":{"type":"SHORT","data":802},"form":{"type":"SHORT","data":0}}}'
+      name:
+      - '&c◆ &b玛夏多&c◆'
+      lore:
+      - ''
+      - '&7● 能潜入影子中隐藏形态'
+      - '' 
+      - '&a生命 &7&o90 &a&l■■■■■ &a攻击 &7&o125 &e&l■■■■■■'
+      - '&6物防 &7&o80 &6&l■■■■  &b特攻 &7&o90  &b&l■■■■■'
+      - '&3特防 &7&o90 &3&l■■■■■ &d速度 &7&o125 &d&l■■■■■■'
+      - '' 
+      - '&b■ &f价格: &e&n8000&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *8000'
+        actions:
+          - 'take-points: 8000'
+          - 'console: givepoke %player_name% Marshadow 绑定:true 等级:1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+
+  d:
+    update: 1
+    display:
+      mats:
+      - '{"type":"PIXELMON_PIXELMON_SPRITE","meta":{"ndex":{"type":"SHORT","data":807},"form":{"type":"SHORT","data":0}}}'
+      name:
+      - '&c◆ &b捷拉奥拉&c◆'
+      lore:
+      - ''
+      - '&7● 据说它的最高移动速度不逊于落雷的速度'
+      - '' 
+      - '&a生命 &7&o88 &a&l■■■■ &a攻击 &7&o112 &e&l■■■■■■'
+      - '&6物防 &7&o75 &6&l■■■■ &b特攻 &7&O102 &b&l■■■■■■'
+      - '&3特防 &7&o80 &3&l■■■■ &d速度 &7&o143 &d&l■■■■■■■'
+      - '' 
+      - '&b■ &f价格: &e&n12000&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *12000'
+        actions:
+          - 'take-points: 12000'
+          - 'console: givepoke %player_name% Zeraora 绑定:true 等级:1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  e:
+    update: 1
+    display:
+      mats:
+      - '{"type":"PIXELMON_PIXELMON_SPRITE","meta":{"ndex":{"type":"SHORT","data":808},"form":{"type":"SHORT","data":0}}}'
+      name:
+      - '&c◆ &b美录梅塔&c◆'
+      lore:
+      - ''
+      - '&7● 身体上可以活动的部位由液状金属构成'
+      - '' 
+      - '&a生命 &7&o135 &a&l■■■■■■  &a攻击 &7&o143 &e&l■■■■■■■'
+      - '&6物防 &7&o143 &6&l■■■■■■■ &b特攻 &7&O80  &b&l■■■'
+      - '&3特防 &7&o65  &3&l■■■     &d速度 &7&o34  &d&l■■'
+      - '' 
+      - '&b■ &f价格: &e&n4000&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *4000'
+        actions:
+          - 'take-points: 4000'
+          - 'console: givepoke %player_name% Melmetal 绑定:true 等级:1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  f:
+    update: 1
+    display:
+      mats:
+      - '{"type":"PIXELMON_PIXELMON_SPRITE","meta":{"ndex":{"type":"SHORT","data":890},"form":{"type":"SHORT","data":0}}}'
+      name:
+      - '&c◆ &b无极汰那&c◆'
+      lore:
+      - ''
+      - '&7● 每只头都覆盖着分节且带刺的深紫色物质，末端则各有一只发光的粉红色眼睛'
+      - ''
+      - '&a生命 &7&o140 &a&l■■■■■■■  &a攻击 &7&o85 &e&l■■■■■ '
+      - '&6物防 &7&o95  &6&l■■■■■   &b特攻 &7&o145  &b&l■■■■■■'
+      - '&3特防 &7&o95  &3&l■■■■■   &d速度 &7&o130 &d&l■■■■■■'
+      - ''
+      - '&b■ &f价格: &e&n15000&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *15000'
+        actions:
+          - 'take-points: 15000'
+          - 'console: givepoke %player_name% Eternatus 绑定:true 等级:1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  g:
+    update: 1
+    display:
+      mats:
+      - '{"type":"PIXELMON_PIXELMON_SPRITE","meta":{"ndex":{"type":"SHORT","data":889},"form":{"type":"SHORT","data":0}}}'
+      name:
+      - '&c◆ &b藏玛然特&c◆'
+      lore:
+      - ''
+      - '&7● 能使用巨兽弹，通过让扇形的装甲巨大化猛撞对手'
+      - ''
+      - '&a生命 &7&o92&a&l■■■■■■ &a攻击 &7&o130 &e&l■■■■■■■ '
+      - '&6物防 &7&o115  &6&l■■■■■■  &b特攻 &7&o80  &b&l■■■■■'
+      - '&3特防 &7&o115  &3&l■■■■■■   &d速度 &7&o138 &d&l■■■■■■■'
+      - ''
+      - '&b■ &f价格: &e&n15000&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *15000'
+        actions:
+          - 'take-points: 15000'
+          - 'console: givepoke %player_name% Zamazenta 绑定:true 等级:1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  h:
+    update: 1
+    display:
+      mats:
+      - '{"type":"PIXELMON_PIXELMON_SPRITE","meta":{"ndex":{"type":"SHORT","data":890},"form":{"type":"SHORT","data":0}}}'
+      name:
+      - '&c◆ &b苍响&c◆'
+      lore:
+      - ''
+      - '&7● 剑之王苍响会像风一样穿梭在战场讨伐敌人。举止华贵美丽'
+      - ''
+      - '&a生命 &7&o92 &a&l■■■■■ &a攻击 &7&o130 &e&l■■■■■■ '
+      - '&6物防 &7&o115  &6&l■■■■■■    &b特攻 &7&o80  &b&l■■■■■'
+      - '&3特防 &7&o115  &3&l■■■■■■    &d速度 &7&o138 &d&l■■■■■■■'
+      - ''
+      - '&b■ &f价格: &e&n15000&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *15000'
+        actions:
+          - 'take-points: 15000'
+          - 'console: givepoke %player_name% Zacian 绑定:true 等级:1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  i:
+    update: 1
+    display:
+      mats:
+      - '{"type":"PIXELMON_PIXELMON_SPRITE","meta":{"ndex":{"type":"SHORT","data":891},"form":{"type":"SHORT","data":0}}}'
+      name:
+      - '&c◆ &b熊徒弟&c◆'
+      lore:
+      - ''
+      - '&7● 会通过独特的呼吸法和集中精神来增强自身的能力，迎接对战'
+      - ''
+      - '&a生命 &7&o60 &a&l■■■ &a攻击 &7&o90 &e&l■■■■ '
+      - '&6物防 &7&o60 &6&l■■■  &b特攻 &7&o53  &b&l■■■'
+      - '&3特防 &7&o50  &3&l■■■  &d速度 &7&o72 &d&l■■■■'
+      - ''
+      - '&b■ &f价格: &e&n4000&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *4000'
+        actions:
+          - 'take-points: 4000'
+          - 'console: givepoke %player_name% Kubfu 绑定:true 等级:1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  j:
+    update: 1
+    display:
+      mats:
+      - '{"type":"PIXELMON_PIXELMON_SPRITE","meta":{"ndex":{"type":"SHORT","data":893},"form":{"type":"SHORT","data":0}}}'
+      name:
+      - '&c◆ &b萨戮德&c◆'
+      lore:
+      - ''
+      - '&7● 有着黑色的毛发，胸背部的部分毛发是灰色的，形成了特殊的图案'
+      - ''
+      - '&a生命 &7&o105 &a&l■■■■■■ &a攻击 &7&o120 &e&l■■■■■■ '
+      - '&6物防 &7&o105  &6&l■■■■■■  &b特攻 &7&o70  &b&l■■■■'
+      - '&3特防 &7&o95  &3&l■■■■■    &d速度 &7&o105 &d&l■■■■■'
+      - ''
+      - '&b■ &f价格: &e&n4000&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *4000'
+        actions:
+          - 'take-points: 4000'
+          - 'console: givepoke %player_name% Zarude 绑定:true 等级:1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  k:
+    update: 1
+    display:
+      mats:
+      - '{"type":"PIXELMON_PIXELMON_SPRITE","meta":{"ndex":{"type":"SHORT","data":894},"form":{"type":"SHORT","data":0}}}'
+      name:
+      - '&c◆ &b雷吉艾勒奇&c◆'
+      lore:
+      - ''
+      - '&7● 雷吉艾勒奇是通体黄色的宝可梦，两肩各有一个蓝色的圆环'
+      - ''
+      - '&a生命 &7&o80 &a&l■■■■■ &a攻击 &7&o100 &e&l■■■■■■ '
+      - '&6物防 &7&o50  &6&l■■■   &b特攻 &7&o10  &b&l■■■■■■'
+      - '&3特防 &7&o50  &3&l■■■  &d速度 &7&o200 &d&l■■■■■■■■■'
+      - ''
+      - '&b■ &f价格: &e&n4000&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *4000'
+        actions:
+          - 'take-points: 4000'
+          - 'console: givepoke %player_name% Regieleki 绑定:true 等级:1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  l:
+    update: 1
+    display:
+      mats:
+      - '{"type":"PIXELMON_PIXELMON_SPRITE","meta":{"ndex":{"type":"SHORT","data":895},"form":{"type":"SHORT","data":0}}}'
+      name:
+      - '&c◆ &b雷吉铎拉戈&c◆'
+      lore:
+      - ''
+      - '&7● 一颗暗红色球，身体上有着锯齿形的纹路，就像尖利的牙齿'
+      - ''
+      - '&a生命 &7&o200 &a&l■■■■■■■■■■ &a攻击 &7&o100 &e&l■■■■■■ '
+      - '&6物防 &7&o50  &6&l■■■■  &b特攻 &7&o100  &b&l■■■■■'
+      - '&3特防 &7&o50  &3&l■■■■   &d速度 &7&o80 &d&l■■■■■'
+      - ''
+      - '&b■ &f价格: &e&n4000&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *4000'
+        actions:
+          - 'take-points: 4000'
+          - 'console: givepoke %player_name% Regidrago 绑定:true 等级:1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  m:
+    update: 1
+    display:
+      mats:
+      - '{"type":"PIXELMON_PIXELMON_SPRITE","meta":{"ndex":{"type":"SHORT","data":896},"form":{"type":"SHORT","data":0}}}'
+      name:
+      - '&c◆ &b雪暴马&c◆'
+      lore:
+      - ''
+      - '&7● 力量与耐力俱佳的宝可梦。拥有十分惊人的怪力'
+      - ''
+      - '&a生命 &7&o100 &a&l■■■■■ &a攻击 &7&o145 &e&l■■■■■■■ '
+      - '&6物防 &7&o130  &6&l■■■■■■  &b特攻 &7&o65  &b&l■■■■'
+      - '&3特防 &7&o110  &3&l■■■■   &d速度 &7&o30 &d&l■■'
+      - ''
+      - '&b■ &f价格: &e&n6000&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *6000'
+        actions:
+          - 'take-points: 6000'
+          - 'console: givepoke %player_name% Glastrier 绑定:true 等级:1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  n:
+    update: 1
+    display:
+      mats:
+      - '{"type":"PIXELMON_PIXELMON_SPRITE","meta":{"ndex":{"type":"SHORT","data":897},"form":{"type":"SHORT","data":0}}}'
+      name:
+      - '&c◆ &b灵幽马&c◆'
+      lore:
+      - ''
+      - '&7● 有着蓝色的鬃毛和浅蓝色的尾巴。四肢附有如灵魂般的飘雾'
+      - ''
+      - '&a生命 &7&o100 &a&l■■■■■ &a攻击 &7&o65 &e&l■■■■ '
+      - '&6物防 &7&o60  &6&l■■■■   &b特攻 &7&o145  &b&l■■■■■■'
+      - '&3特防 &7&o80  &3&l■■■■   &d速度 &7&o130 &d&l■■■■■■'
+      - ''
+      - '&b■ &f价格: &e&n6000&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *6000'
+        actions:
+          - 'take-points: 6000'
+          - 'console: givepoke %player_name% Spectrier 绑定:true 等级:1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  o:
+    update: 1
+    display:
+      mats:
+      - '{"type":"PIXELMON_PIXELMON_SPRITE","meta":{"ndex":{"type":"SHORT","data":898},"form":{"type":"SHORT","data":0}}}'
+      name:
+      - '&c◆ &b蕾冠王&c◆'
+      lore:
+      - ''
+      - '&7● 蕾冠王头顶上有着形似王冠的巨大墨绿色蓓蕾，蓓蕾顶端有着紫色的花纹'
+      - ''
+      - '&a生命 &7&o100 &a&l■■■■■ &a攻击 &7&o80 &e&l■■■■ '
+      - '&6物防 &7&o80  &6&l■■■■   &b特攻 &7&o80  &b&l■■■■'
+      - '&3特防 &7&o80  &3&l■■■■   &d速度 &7&o80 &d&l■■■■'
+      - ''
+      - '&b■ &f价格: &e&n12000&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *12000'
+        actions:
+          - 'take-points: 12000'
+          - 'console: givepoke %player_name% Calyrex 绑定:true 等级:1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  p:
+    update: 1
+    display:
+      mats:
+      - '{"type":"PIXELMON_PIXELMON_SPRITE","meta":{"ndex":{"type":"SHORT","data":905},"form":{"type":"SHORT","data":0}}}'
+      name:
+      - '&c◆ &b眷恋云&c◆'
+      lore:
+      - ''
+      - '&7● 爱憎宝可梦，当它越过大海飞来，便代表严寒的冬季即'
+      - '将终结。传说中其慈爱将使新的生命在洗翠大地上萌芽'
+      - ''
+      - '&a生命 &7&o74 &a&l■■■■ &a攻击 &7&o115 &e&l■■■■■■'
+      - '&6物防 &7&o70  &6&l■■■■  &b特攻 &7&o135  &b&l■■■■■■■'
+      - '&3特防 &7&o80  &3&l■■■■   &d速度 &7&o106 &d&l■■■■■'
+      - ''
+      - '&b■ &f价格: &e&n4000&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *4000'
+        actions:
+          - 'take-points: 4000'
+          - 'console: givepoke %player_name% Enamorus 绑定:true 等级:1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close' 
+  q:
+    update: 1
+    display:
+      mats:
+      - '{"type":"PIXELMON_PIXELMON_SPRITE","meta":{"ndex":{"type":"SHORT","data":1001},"form":{"type":"SHORT","data":0}}}'
+      name:
+      - '&c◆ &b古简蜗 &c◆'
+      lore:
+      - ''
+      - '&7● 灾厄宝可梦，有人曾把王的恶行记于木简，而因此'
+      - '遭到了处罚，其恨意裹上了枯叶，变成了宝可梦。'
+      - ''
+      - '&a生命 &7&o85 &a&l■■■■ &a攻击 &7&o185 &e&l■■■■ '
+      - '&6物防 &7&o100  &6&l■■■■■  &b特攻 &7&o95  &b&l■■■■■'
+      - '&3特防 &7&o135  &3&l■■■■■■■   &d速度 &7&o70 &d&l■■■■'
+      - ''
+      - '&b■ &f价格: &e&n8000&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *8000'
+        actions:
+          - 'take-points: 8000'
+          - 'console: givepoke %player_name% WoChien 绑定:true 等级:1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close' 
+  R:
+    update: 1
+    display:
+      mats:
+      - '{"type":"PIXELMON_PIXELMON_SPRITE","meta":{"ndex":{"type":"SHORT","data":1002},"form":{"type":"SHORT","data":0}}}'
+      name:
+      - '&c◆ &b古剑豹 &c◆'
+      lore:
+      - ''
+      - '&7● 灾厄宝可梦，会操控100吨的积雪。在自己'
+      - '引起的雪崩中自由进出，天真无邪地玩耍'
+      - ''
+      - '&a生命 &7&o80 &a&l■■■■ &a攻击 &7&o120 &e&l■■■■■■'
+      - '&6物防 &7&o80  &6&l■■■■  &b特攻 &7&o90  &b&l■■■■■'
+      - '&3特防 &7&o65  &3&l■■■   &d速度 &7&o135 &d&l■■■■■■■'
+      - ''
+      - '&b■ &f价格: &e&n8000&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *8000'
+        actions:
+          - 'take-points: 8000'
+          - 'console: givepoke %player_name% ChienPao 绑定:true 等级:1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close' 
+  S:
+    update: 1
+    display:
+      mats:
+      - '{"type":"PIXELMON_PIXELMON_SPRITE","meta":{"ndex":{"type":"SHORT","data":1003},"form":{"type":"SHORT","data":0}}}'
+      name:
+      - '&c◆ &b古鼎鹿 &c◆'
+      lore:
+      - ''
+      - '&7● 灾厄宝可梦，注入在古老仪式中使用器皿里的'
+      - '恐惧之心，周围凝聚起土石，变成了宝可梦'
+      - ''
+      - '&a生命 &7&o155 &a&l■■■■■■■■ &a攻击 &7&o110 &e&l■■■■■■'
+      - '&6物防 &7&o125  &6&l■■■■■■  &b特攻 &7&o55  &b&l■■■'
+      - '&3特防 &7&o80  &3&l■■■■   &d速度 &7&o45 &d&l■■'
+      - ''
+      - '&b■ &f价格: &e&n8000&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *8000'
+        actions:
+          - 'take-points: 8000'
+          - 'console: givepoke %player_name% TingLu 绑定:true 等级:1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close' 
+  T:
+    update: 1
+    display:
+      mats:
+      - '{"type":"PIXELMON_PIXELMON_SPRITE","meta":{"ndex":{"type":"SHORT","data":1004},"form":{"type":"SHORT","data":0}}}'
+      name:
+      - '&c◆ &b古玉鱼 &c◆'
+      lore:
+      - ''
+      - '&7● 灾厄宝可梦，会操控3000度的火焰。熔化岩石和沙砾'
+      - '来做成熔岩海，并在里边悠闲自在地游泳'
+      - ''
+      - '&a生命 &7&o55 &a&l■■■ &a攻击 &7&o80 &e&l■■■■'
+      - '&6物防 &7&o80  &6&l■■■■  &b特攻 &7&o135  &b&l■■■■■■■'
+      - '&3特防 &7&o120  &3&l■■■■■■   &d速度 &7&o100 &d&l■■■■■'
+      - ''
+      - '&b■ &f价格: &e&n8000&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *8000'
+        actions:
+          - 'take-points: 8000'
+          - 'console: givepoke %player_name% ChiYu 绑定:true 等级:1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close' 
+  U:
+    update: 1
+    display:
+      mats:
+      - '{"type":"PIXELMON_PIXELMON_SPRITE","meta":{"ndex":{"type":"SHORT","data":1007},"form":{"type":"SHORT","data":0}}}'
+      name:
+      - '&c◆ &b故勒顿 &c◆'
+      lore:
+      - ''
+      - '&7● 悖谬宝可梦，它似乎就是古老的探险记所提到的翼'
+      - '大王本尊。据记载，它曾用拳头击裂大地'
+      - ''
+      - '&a生命 &7&o100 &a&l■■■■■ &a攻击 &7&o135 &e&l■■■■■■■'
+      - '&6物防 &7&o115  &6&l■■■■■■  &b特攻 &7&o85  &b&l■■■■'
+      - '&3特防 &7&o100  &3&l■■■■■   &d速度 &7&o135 &d&l■■■■■■■'
+      - ''
+      - '&b■ &f价格: &e&n15000&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *15000'
+        actions:
+          - 'take-points: 15000'
+          - 'console: givepoke %player_name% Koraidon 绑定:true 等级:1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close' 
+  V:
+    update: 1
+    display:
+      mats:
+      - '{"type":"PIXELMON_PIXELMON_SPRITE","meta":{"ndex":{"type":"SHORT","data":1008},"form":{"type":"SHORT","data":0}}}'
+      name:
+      - '&c◆ &b密勒顿 &c◆'
+      lore:
+      - ''
+      - '&7● 悖谬宝可梦，关于它的详情尚且不明。与摩托蜥有着相似的'
+      - '印象，但强大与冷酷的程度远超摩托蜥'
+      - ''
+      - '&a生命 &7&o100 &a&l■■■■■ &a攻击 &7&o85 &e&l■■■■'
+      - '&6物防 &7&o100  &6&l■■■■■  &b特攻 &7&o135  &b&l■■■■■■■'
+      - '&3特防 &7&o115  &3&l■■■■■■   &d速度 &7&o135 &d&l■■■■■■■'
+      - ''
+      - '&b■ &f价格: &e&n15000&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *15000'
+        actions:
+          - 'take-points: 15000'
+          - 'console: givepoke %player_name% Miraidon 绑定:true 等级:1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close' 
+  W:
+    update: 1
+    display:
+      mats:
+      - '{"type":"PIXELMON_PIXELMON_SPRITE","meta":{"ndex":{"type":"SHORT","data":1009},"form":{"type":"SHORT","data":0}}}'
+      name:
+      - '&c◆ &b波荡水 &c◆'
+      lore:
+      - ''
+      - '&7● 它长着两条修长的尾巴，颈部长有浓密的长毛。'
+      - ''
+      - '&a生命 &7&o99 &a&l■■■■■ &a攻击 &7&o83 &e&l■■■■'
+      - '&6物防 &7&o91  &6&l■■■■  &b特攻 &7&o125  &b&l■■■■■■■'
+      - '&3特防 &7&o83  &3&l■■■■   &d速度 &7&o109 &d&l■■■■■■'
+      - ''
+      - '&b■ &f价格: &e&n5000&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *5000'
+        actions:
+          - 'take-points: 5000'
+          - 'console: givepoke %player_name% WalkingWake 绑定:true 等级:1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close' 
+  X:
+    update: 1
+    display:
+      mats:
+      - '{"type":"PIXELMON_PIXELMON_SPRITE","meta":{"ndex":{"type":"SHORT","data":1010},"form":{"type":"SHORT","data":0}}}'
+      name:
+      - '&c◆ &b铁斑叶 &c◆'
+      lore:
+      - ''
+      - '&7● 它拥有光滑透亮，质感如金属般的身体，额头与颈部发光的部位似乎有时能变形成像长剑一样。。'
+      - ''
+      - '&a生命 &7&o90 &a&l■■■■ &a攻击 &7&o130 &e&l■■■■■■■'
+      - '&6物防 &7&o88 &6&l■■■■  &b特攻 &7&o70  &b&l■■■'
+      - '&3特防 &7&o108  &3&l■■■■■   &d速度 &7&o104 &d&l■■■■■'
+      - ''
+      - '&b■ &f价格: &e&n5000&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *5000'
+        actions:
+          - 'take-points: 5000'
+          - 'console: givepoke %player_name% IronLeaves 绑定:true 等级:1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close' 
+  Z:
+    update: 1
+    display:
+      mats:
+      - '{"type":"PIXELMON_PIXELMON_SPRITE","meta":{"ndex":{"type":"SHORT","data":1017},"form":{"type":"SHORT","data":0}}}'
+      name:
+      - '&c◆ &b厄诡椪 &c◆'
+      lore:
+      - ''
+      - '&7● 它的属性根据身着的面具而改变，会释出蕴藏在面具内的属性的能量战斗。'
+      - ''
+      - '&a生命 &7&o80 &a&l■■■■ &a攻击 &7&o120 &e&l■■■■■■'
+      - '&6物防 &7&o84 &6&l■■■■  &b特攻 &7&o60  &b&l■■■'
+      - '&3特防 &7&o96  &3&l■■■■■   &d速度 &7&o110 &d&l■■■■■'
+      - ''
+      - '&b■ &f价格: &e&n5000&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *5000'
+        actions:
+          - 'take-points: 5000'
+          - 'console: givepoke %player_name% Ogerpon 绑定:true 等级:1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close' 
+  B:
+    update: 1
+    display:
+      mats:
+      - '{"type":"PIXELMON_PIXELMON_SPRITE","meta":{"ndex":{"type":"SHORT","data":1014},"form":{"type":"SHORT","data":0}}}'
+      name:
+      - '&c◆ &b够赞狗 &c◆'
+      lore:
+      - ''
+      - '&7● 据翠绿镇的村民说，敬奉它会让人内心温柔，并提升人际关系。'
+      - ''
+      - '&a生命 &7&o88 &a&l■■■■ &a攻击 &7&o128 &e&l■■■■■■'
+      - '&6物防 &7&o115 &6&l■■■■■  &b特攻 &7&o58  &b&l■■■'
+      - '&3特防 &7&o86  &3&l■■■■   &d速度 &7&o80 &d&l■■■■'
+      - ''
+      - '&b■ &f价格: &e&n5000&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *5000'
+        actions:
+          - 'take-points: 5000'
+          - 'console: givepoke %player_name% Okidogi 绑定:true 等级:1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close' 
+  Y:
+    update: 1
+    display:
+      mats:
+      - '{"type":"PIXELMON_PIXELMON_SPRITE","meta":{"ndex":{"type":"SHORT","data":1015},"form":{"type":"SHORT","data":0}}}'
+      name:
+      - '&c◆ &b愿增猿 &c◆'
+      lore:
+      - ''
+      - '&7● 据翠绿镇的村民说，敬奉它会让人产生才能与财富增加的感觉。'
+      - ''
+      - '&a生命 &7&o88 &a&l■■■■ &a攻击 &7&o75 &e&l■■■■'
+      - '&6物防 &7&o66 &6&l■■■  &b特攻 &7&o130  &b&l■■■■■■■'
+      - '&3特防 &7&o90  &3&l■■■■   &d速度 &7&o106 &d&l■■■■■'
+      - ''
+      - '&b■ &f价格: &e&n5000&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *5000'
+        actions:
+          - 'take-points: 5000'
+          - 'console: givepoke %player_name% Munkidori 绑定:true 等级:1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close' 
+  C:
+    update: 1
+    display:
+      mats:
+      - '{"type":"PIXELMON_PIXELMON_SPRITE","meta":{"ndex":{"type":"SHORT","data":1016},"form":{"type":"SHORT","data":0}}}'
+      name:
+      - '&c◆ &b吉雉鸡 &c◆'
+      lore:
+      - ''
+      - '&7● 据翠绿镇的村民说，敬奉它似乎会运气变旺，诸事顺利。'
+      - ''
+      - '&a生命 &7&o88 &a&l■■■■ &a攻击 &7&o91 &e&l■■■■■'
+      - '&6物防 &7&o82 &6&l■■■■  &b特攻 &7&o70  &b&l■■■■'
+      - '&3特防 &7&o125  &3&l■■■■■■■   &d速度 &7&o99 &d&l■■■■■'
+      - ''
+      - '&b■ &f价格: &e&n5000&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *5000'
+        actions:
+          - 'take-points: 5000'
+          - 'console: givepoke %player_name% Fezandipiti 绑定:true 等级:1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close' 
+
+#出售内容----------------------------------
+          
+          
+          
+          
+          
+          
+          
+#返回菜单----------------------------------
+  '-':
+    display:
+      mats: 'FEAHTER'
+      name: "&b上一页"
+    actions:
+      all: 
+        - 'open: 神兽商城 '
+  '+':
+    display:
+      mats: 'FEATHER'
+      name: "&b下一页"
+    actions:
+      all: 
+        - 'open: 神兽商城3'
+#返回菜单----------------------------------

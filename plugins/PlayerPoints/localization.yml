@@ -1,0 +1,44 @@
+message:
+  noPermission: §6ル提示 §f>> &c缺少权限 &b%extra
+  noConsole: §6ル提示 §f>> &c控制台无法使用该命令
+  notIntenger: §6ル提示 §f>> &6%extra &c不是一个整数
+  reload: §6ル提示 §f>> &6配置重新加载
+  broadcast: §6ル提示 §f>>&9玩家&a%player&9玩家&a%amount&9钻石
+  command:
+    unknown: §6ル提示 §f>> &cUnknown command '%extra'
+    give: §6ル提示 §f>> &9/points give <name> <points>
+    giveall: §6ル提示 §f>> &9/points giveall <points>
+    take: §6ル提示 §f>> &9/points take <name> <points>
+    look: §6ル提示 §f>> &9/points look <name>
+    pay: §6ル提示 §f>> &9/points give <name> <points>
+    set: §6ル提示 §f>> &9/points set <name> <points>
+    reset: §6ル提示 §f>> &9/points reset <name>
+    me: §6ル提示 §f>> &9/points me
+    lead: §6ル提示 §f>> &9/points lead [next|prev|#]
+    broadcast: §6ル提示 §f>> &9/points broadcast <name>
+  points:
+    success: §6ル提示 §f>> &9玩家 &a%player &9目前有 &a%amount &9钻石
+    successall: §6ル提示 §f>> 给 &a%amount &9钻石 &7to %player
+    fail: §6ル提示 §f>> &c交易失败
+    failall: §6ル提示 §f>> &cFailed to give &a%amount &9Points &cto %player players
+    look: §6ル提示 §f>> &9玩家 &a%player &9有 &a%amount &9钻石
+    pay:
+      send: §6ル提示 §f>> &9你发送了 &a%amount &9钻石给 &a%player
+      receive: §6ル提示 §f>> &9你从 &a%player &9那收到了 &a%amount &9钻石
+      invalid: §6ル提示 §f>> &6无法给0点卷或负数钻石
+    lack: §6ル提示 §f>> &6你没有足够的钻石
+    reset: §6ル提示 §f>> &a%player &9的钻石已被重置
+    me: §6ル提示 §f>> &9你有 &a%amount &9钻石
+  help:
+    header: '&9======= §6ル提示 §f>> &9======='
+    me: '&7/points me &6: Show current points'
+    give: '&7/points give <name> <points> &6: Generate points for given player'
+    giveall: '&7/points giveall <points> &6: Generate points for online players'
+    take: '&7/points take <name> <points> &6: Take points from player'
+    look: '&7/points look <name> &6: Lookup player''s points'
+    set: '&7/points set <name> <points> &6: Set player''s points to amount'
+    reset: '&7/points reset <name> &6: Reset player''s points to 0'
+    pay: '&7/points pay <name> <points> &6: Send points to given player'
+    lead: '&7/points lead [prev/next/page] &6: Leader board'
+    broadcast: '&7/points broadcast <name> &6: Broadcast player''s points'
+    reload: '&7/points reload &6: Reload config'

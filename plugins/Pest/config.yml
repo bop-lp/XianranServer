@@ -1,0 +1,277 @@
+# 插件密钥
+Key: "xxx"
+# 提示内容
+Message:
+  Prefix: "&a捕虫大赛 &f// "
+  Help:
+    default:
+      - ""
+      - "&7&l-=-=-=-=-=-< &3&l捕虫大赛&7&l >-=-=-=-=-=-=-"
+      - ""
+      - " &b/pest join &7加入捕虫大赛."
+      - " &b/pest me &7查询个人信息."
+      - " &b/pest top &7查看捕虫排名. "
+      - " &b/pest rewards &7查看自己的礼包列表. "
+      - ""
+      - "&7&l-=-=-=-=-=-< &7---|--- &7&l>-=-=-=-=-=-=-"
+      - ""
+    admin:
+      - ""
+      - "&7&l-=-=-=-=-=-< &3&l捕虫大赛&7&l >-=-=-=-=-=-=-"
+      - ""
+      - " &b/pest join &7 加入捕虫大赛."
+      - " &b/pest me &7 查询个人信息."
+      - " &b/pest top &7 查看捕虫排名. "
+      - " &b/pest rewards &7查看自己的礼包列表. "
+      - " &b/pest addShop <槽位> <售价> &7设置商店物品. "
+      - " &b/pest delShop <槽位> &7删除商店物品. "
+      - " &b/pest give <玩家> <积分> &7给予玩家积分. "
+      - " &b/pest add <玩家> &7给予玩家一次机会. "
+      - " &b/pest giveGift <玩家> <礼包> &7给予玩家礼包. "
+      - " &b/pest addLoc &7增加一个新的坐标"
+      - " &b/pest update &7刷新服务器捕虫排名. "
+      - " &b/pest reset &7重置全服玩家数据. "
+      - " &b/pest restart &7重启捕虫大赛竞技场"
+      - " &b/pest reload &7重载插件配置文件."
+      - ""
+      - "&7&l-=-=-=-=-=-< &7---|--- &7&l>-=-=-=-=-=-=-"
+      - ""
+  # 排行榜物品的 Lore
+  top:
+    - "&b"
+    - " &b本周积分: &f%point% "
+    - " &b本周捕捉数: &f%cpa% "
+    - "&d"
+  # /pest me 查看个人信息的提示
+  me:
+    - "&a✦ &e捕虫大赛个人信息:"
+    - "&f  > &b捕捉数: &f%cpa% "
+    - "&f  > &b当前积分: &f%point% "
+    - "&f  > &b本周积分: &f%wp% "
+  # 奖励仓库物品的 Lore
+  gift:
+    - "&b"
+    - " &e是否已领取: &f%use% "
+    - " &e获得时间: &f%getTime% "
+    - " &e使用时间: &f%useTime% "
+    - "&d"
+  # 离开捕虫大赛的提示
+  leave: "&b已离开捕虫大赛场地, 本场已获得: &f%point%积分"
+  # 玩家离开捕虫大赛竞技场的提示
+  broadcast: "&b玩家 &f%player% &b带着 &f%point%积分 &b离开了捕虫大赛竞技场."
+  # 时间到时的提示
+  time-end: "&a捕捉时间已到, 送回参赛坐标"
+  # 捕虫大赛未开启时的提示
+  game-disabled: "&c捕虫大赛未开启!"
+  # 传送的提示
+  start:
+    title:
+      main: "&e捕虫大赛开始"
+      sub: "&a请在5分钟内捕捉到精灵"
+  # 开始时倒计时的 Title
+  starting:
+    main: "&a请准备好"
+    sub: "&e%time%"
+  # 倒计时提示
+  countdown:
+    # Action 提示
+    action: "&a剩余捕捉时间: &e%delay%秒"
+  # 参赛时次数不足的提示
+  lack-amount: "&c你没有足够的参赛次数!"
+  # 成功购买捕虫次数
+  buy-success: "&e购买成功, &b捕虫次数 +1"
+  # 捕虫次数购买失败
+  buy-deny: "&c你没有足够的点券!"
+  # 错误坐标无法
+  wrong-location: "&c捕虫坐标错误, 无法加入捕虫, 请跟服务器管理员反馈."
+  # 拒绝执行命令
+  deny-perform: "&c捕虫大赛中, 禁止执行命令!"
+  # 禁止传送
+  deny-teleport: "&c该世界你无权前往!"
+  # 购买物品提示
+  buy-commodity: "&a购买 &f%commodity% &a花费了 &f%point%积分"
+  # 积分不足时
+  lack-point: "&c你没有足够的积分!"
+  # 使用礼包
+  use-kit:
+    # 成功
+    success: "&a成功使用礼包该礼包!"
+    # 失败
+    deny: "该礼包已使用过/不存在!"
+  # 重启竞技场
+  restart: "&a成功重启捕虫大赛竞技场!"
+  # 禁止场外战斗
+  deny-battle: "&c禁止和捕虫精灵发起战斗!"
+# Gui 界面的标题
+Title:
+  # 主界面
+  main: "&8 ➣ 捕虫大赛"
+  # 商店界面
+  shop: "&8 ➣ 捕虫商店"
+  # 奖励界面
+  reward: "&8 ➣ 捕虫礼包仓库"
+  # 排行界面
+  top: "&8 ➣ 捕虫排行榜"
+# 奖励列表
+Reward:
+  # 第一名
+  one:
+    - "pokegive %player% Volcarona s"
+    - "give %player% 4875 3" 
+    - "eco give %player% 20000"    
+  # 第二名
+  two:
+    - "pokegive %player% Galvantula s"
+    - "give %player% 4875 2"
+    - "eco give %player% 10000"    
+  # 第三名
+  three:
+    - "pokegive %player% Butterfree s"
+    - "eco give %player% 5000"    
+        
+  # 第四名至第十名
+  ten:
+    - "eco give %player% 2000"
+# 精灵配置, 格式: 精灵英文名//积分数//几率
+Spawns:
+  - "Caterpie//1//50"
+  - "Weedle//1//50"
+  - "Wurmple//1//50"
+  - "Sewaddle//1//50"
+  - "Spinarak//1//50"
+  - "Paras//1//50"
+  - "Silcoon//2//30"
+  - "Metapod//2//30"
+  - "Yanma//2//30"
+  - "Larvesta//2//30"
+  - "Escavalier//2//30"
+  - "Butterfree//3//20"
+  - "Beedrill//3//20"
+  - "Parasect//3//20"
+  - "Scyther//3//20"
+  - "Pinsir//3//20"
+  - "Volcarona//5//10"
+  - "Golisopod//5//10"
+# 世界配置
+# => arena = 捕虫大赛竞技场世界
+# => spawn = 结束时返回的世界
+World:
+  arena: "Pest"
+  spawn: "spawn"
+# 参赛时长, 单位: 秒
+GameTime: 250
+# 精灵刷新设置
+SpawnPokemon:
+  # 多少秒刷新一次
+  delay: 5
+  # 每次刷新多少只
+  amount: 3
+  # 精灵移除延迟, 20 = 1秒
+  # => 该设定请自己设定好, 最好不要太大, 避免可重复捕捉
+  removeDelay: 2
+# 是否开启捕虫大赛
+Enable: true
+# 主界面大小
+MainGuiSize: 45
+# 登上排行最低分数
+min-topPoint: 10
+# 每次刷新默认次数
+default-amount: 1
+# 重置的时间
+reset-time: "12:03"
+# 重置日期
+ResetDay:
+  - "01"
+  - "15"
+# 是否允许在捕虫竞技场战斗 (如果不想玩家战斗捕捉精灵请关闭这个)
+allowBattle: false
+# Gui 物品配置
+Item:
+  join:
+    type: "PIXELMON_SPORT_BALL"
+    name: "&a捕虫大赛"
+    lore:
+      - " "
+      - " &b> &e大赛时间: &f不限制 "
+      - " &b> &e次数: &f每周免费一次 "
+      - " &b> &e玩法说明:"
+      - "    &f捕捉不同精灵可获得不同积分 "
+      - "    &f退出赛场后, 可用积分兑换奖励 "
+      - " &b> &e精灵积分:"
+      - "    &6五分: 火神蛾，具甲武者 "
+      - "    &b三分: 巴大蝴，大针蜂，派拉斯特，飞天螳螂，凯罗斯 "
+      - "    &e二分: 甲壳蛹，铁甲蛹，蜻蜻蜓，燃烧虫，蜗牛骑士 "
+      - "    &f一分: 绿毛虫，独角虫，刺尾虫，虫宝包，圆丝蛛，派拉斯 "
+      - "   "
+      - " &b &e点击参加比赛 &f{剩余次数: %amount%} "
+      - "  "
+    slot: 19
+    action: join
+  buy:
+    type: "END_CRYSTAL"
+    point: 50
+    name: "&b购买机会"
+    lore:
+      - " "
+      - " &e花费 &f%point% &e星币购买一次机会 "
+      - " &e参加捕虫大赛需要消耗进场机会"
+      - "  "
+      - " &f> &a点击购买 "
+      - "   "
+    slot: 21
+    action: buy
+  shop:
+    type: "PIXELMON_TRADE_MACHINE"
+    name: "&d积分商店"
+    lore:
+      - " "
+      - " &e消耗积分兑换丰厚的道具奖励 "
+      - " &e可兑换时装部件, 用于合成炫酷时装 "
+      - " &e捕虫达人专属称号 异兽宝可梦爆肌蚊"
+      - ""
+      - " &f> &b点击打开积分商店 "
+      - " "
+    slot: 23
+    action: shop
+  top:
+    type: "SKULL_ITEM"
+    data: 3
+    name: "&e大赛排行榜"
+    lore:
+      - " "
+      - " &f区服捕虫排行榜, 每周一 00:00 刷新 "
+      - " &b积分必须大于 100 点 才可进入排名 "
+      - " &f排行奖励:"
+      - " &f  第一名: &3闪光火神蛾 x1, &d红线 x3, &a金币 x20000 "
+      - " &f  第二名: &e闪光电蜘蛛 x1, &d红线 x2, &a金币 x10000 "
+      - " &f  第三名: &a闪光巴大蝴 x1, &a金币 x5000 "
+      - " &f  第四名-第十名: &a金币 x2000"
+      - " "
+      - " &f> &a点击打开排行界面 "
+      - " "
+    slot: 25
+    action: top
+  fg:
+    type: "STAINED_GLASS_PANE"
+    data: 0
+    name: "&f"
+    lore: []
+    slots:
+      - 0
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+      - 36
+      - 37
+      - 38
+      - 39
+      - 40
+      - 41
+      - 42
+      - 43
+      - 44

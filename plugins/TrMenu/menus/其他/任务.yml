@@ -1,0 +1,65 @@
+Title:
+  - '&e♦&c&l任务菜单'
+
+Layout:
+  - - '#########'
+    - '  `新手` `每日` `每周` ' 
+    - '####f####'
+    
+Events:
+  Open:
+    - 'sound: BLOCK_CHEST_OPEN-0.1-0'
+  Close:
+    - 'sound: BLOCK_CHEST_CLOSE-0.1-0'
+
+Button:
+  '#':
+    update: 1
+    display:
+      material: '160:11'
+      name: '&c&l我是分隔板呀！'
+      lore:
+      - '欢迎 %player_name% 欢迎回来'
+  'f':
+    update: 20
+    display:
+      material: 'FEATHER'
+      name:
+        - '&f「&a关闭&f」'
+    actions:
+      left: 
+        - 'close' 
+
+  每日:
+    update: 1
+    display:
+      material: '<skull:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWM3ZjA3NDc5Njg3OTVlOGJmNWQ4MzZhODMxZmIwY2VlMThhNTc1MGZlNmQ5NGYwYzE1MTA5ZDI4M2ExYWJhZSJ9fX0=>'
+      name: '&c&l每日任务'
+      lore:
+      - ''
+      - ''
+    actions:
+      left:
+        - 'op: ptp open 每日任务'
+  每周:
+    update: 1
+    display:
+      material: '<skull:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGM4NjNkOWI1MjFiZDMwZWJjYjFjMmM1OTBjYTYwOTViODFlOWI4YTQ3ODE5Njc2MzFkZTFhZDQ2NjEyNDRjYSJ9fX0=>'
+      name: '&e&l每周任务'
+      lore:
+      - ''
+      - ''
+    actions:
+      left:
+        - 'op: ptp open 每周任务'
+  新手:
+    update: 1
+    display:
+      material: '<skull:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjFiYzlkNDJiMDA0MWU4Zjk1Y2I5YjI2NjI4ZmRhZjUwY2QwZTM2ZjdiYjlkNmIzYTRkMmFmMzk0OWRhOTdkNiJ9fX0=>'
+      name: '&a&l新手任务'
+      lore:
+      - ''
+      - ''
+    actions:
+      left:
+        - 'op: ptp open 新手任务'

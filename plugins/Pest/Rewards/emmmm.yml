@@ -1,0 +1,8 @@
+UID31:
+  commands:
+  - pokegive %player% Volcarona s
+  - give %player% 4875 3
+  - eco give %player% 20000
+  use: false
+  GetTime: 1642219381536
+  UseTime: 0

@@ -1,0 +1,180 @@
+level: 80
+money: 10000
+Chance: 3.0
+Message: "§6ル提示 §f>> 恭喜你闪光鉴定成功了！"
+items:
+  fg:
+    type: STAINED_GLASS_PANE
+    name: "&f鉴定介绍"
+    data: 15
+    lore: 
+    - ""
+    - "&c [!] &f等级需要达到80级才可以鉴定"
+    - "&c [!] &f每次鉴定花费10000金币"
+    - "&c [!] &f开始鉴定后有概率把精灵鉴定成闪光"
+    - "&c [!] &f闪光精灵无法进行鉴定"
+    - ""
+    slots:
+      - 0
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+      - 36
+      - 37
+      - 38
+      - 39
+      - 40
+      - 41
+      - 42
+      - 43
+      - 44
+pokemon:
+  pokemon1:
+    type2: BARRIER
+    name: "&a<pokemon>"
+    egg: "&a<pokemon>的蛋"
+    type: EGG
+    data: 0
+    lore:
+    - ""
+    - "&c [!] &f等级需要达到80级才可以鉴定"
+    - "&c [!] &f每次鉴定花费10000金币"
+    - "&c [!] &f开始鉴定后有概率把精灵鉴定成闪光"
+    - "&c [!] &f闪光精灵无法进行鉴定"
+    - ""
+    - "&a ▶ &b等级: &f<level> "
+    - "&a ▶ &b个体信息"
+    - "&f  ▪ &a血量:&f <ivs_hp> &a攻击:&f <ivs_attack>"
+    - "&f  ▪ &a速度:&f <ivs_speed> &a防御:&f <ivs_defence>"
+    - "&f  ▪ &a特攻:&f <ivs_spattack> &a特防:&f <ivs_spdefence>"
+    - "&a ▶ &b努力值信息"
+    - "&f  ▪ &a血量:&f <evs_hp> &a攻击:&f <evs_attack>"
+    - "&f  ▪ &a速度:&f <evs_speed> &a防御:&f <evs_defence>"
+    - "&f  ▪ &a特攻:&f <evs_spattack> &a特防:&f <evs_spdefence>"
+    - ""
+    slot: 10
+  pokemon2:
+    type2: BARRIER
+    name: "&a<pokemon>"
+    egg: "&a<pokemon>的蛋"
+    type: EGG
+    data: 1
+    lore:
+    - ""
+    - "&c [!] &f等级需要达到80级才可以鉴定"
+    - "&c [!] &f每次鉴定花费10000金币"
+    - "&c [!] &f开始鉴定后有概率把精灵鉴定成闪光"
+    - "&c [!] &f闪光精灵无法进行鉴定"
+    - ""
+    - "&a ▶ &b等级: &f<level> "
+    - "&a ▶ &b个体信息"
+    - "&f  ▪ &a血量:&f <ivs_hp> &a攻击:&f <ivs_attack>"
+    - "&f  ▪ &a速度:&f <ivs_speed> &a防御:&f <ivs_defence>"
+    - "&f  ▪ &a特攻:&f <ivs_spattack> &a特防:&f <ivs_spdefence>"
+    - "&a ▶ &b努力值信息"
+    - "&f  ▪ &a血量:&f <evs_hp> &a攻击:&f <evs_attack>"
+    - "&f  ▪ &a速度:&f <evs_speed> &a防御:&f <evs_defence>"
+    - "&f  ▪ &a特攻:&f <evs_spattack> &a特防:&f <evs_spdefence>"
+    - ""
+    slot: 13
+  pokemon3:
+    type2: BARRIER
+    name: "&a<pokemon>"
+    egg: "&a<pokemon>的蛋"
+    type: EGG
+    data: 2
+    lore:
+    - ""
+    - "&c [!] &f等级需要达到80级才可以鉴定"
+    - "&c [!] &f每次鉴定花费10000金币"
+    - "&c [!] &f开始鉴定后有概率把精灵鉴定成闪光"
+    - "&c [!] &f闪光精灵无法进行鉴定"
+    - ""
+    - "&a ▶ &b等级: &f<level> "
+    - "&a ▶ &b个体信息"
+    - "&f  ▪ &a血量:&f <ivs_hp> &a攻击:&f <ivs_attack>"
+    - "&f  ▪ &a速度:&f <ivs_speed> &a防御:&f <ivs_defence>"
+    - "&f  ▪ &a特攻:&f <ivs_spattack> &a特防:&f <ivs_spdefence>"
+    - "&a ▶ &b努力值信息"
+    - "&f  ▪ &a血量:&f <evs_hp> &a攻击:&f <evs_attack>"
+    - "&f  ▪ &a速度:&f <evs_speed> &a防御:&f <evs_defence>"
+    - "&f  ▪ &a特攻:&f <evs_spattack> &a特防:&f <evs_spdefence>"
+    - ""
+    slot: 16
+  pokemon4:
+    type2: BARRIER
+    name: "&a<pokemon>"
+    egg: "&a<pokemon>的蛋"
+    type: EGG
+    data: 3
+    lore:
+    - ""
+    - "&c [!] &f等级需要达到80级才可以鉴定"
+    - "&c [!] &f每次鉴定花费10000金币"
+    - "&c [!] &f开始鉴定后有概率把精灵鉴定成闪光"
+    - "&c [!] &f闪光精灵无法进行鉴定"
+    - ""
+    - "&a ▶ &b等级: &f<level> "
+    - "&a ▶ &b个体信息"
+    - "&f  ▪ &a血量:&f <ivs_hp> &a攻击:&f <ivs_attack>"
+    - "&f  ▪ &a速度:&f <ivs_speed> &a防御:&f <ivs_defence>"
+    - "&f  ▪ &a特攻:&f <ivs_spattack> &a特防:&f <ivs_spdefence>"
+    - "&a ▶ &b努力值信息"
+    - "&f  ▪ &a血量:&f <evs_hp> &a攻击:&f <evs_attack>"
+    - "&f  ▪ &a速度:&f <evs_speed> &a防御:&f <evs_defence>"
+    - "&f  ▪ &a特攻:&f <evs_spattack> &a特防:&f <evs_spdefence>"
+    - ""
+    slot: 28
+  pokemon5:
+    type2: BARRIER
+    name: "&a<pokemon>"
+    egg: "&a<pokemon>的蛋"
+    type: EGG
+    data: 4
+    lore:
+    - ""
+    - "&c [!] &f等级需要达到80级才可以鉴定"
+    - "&c [!] &f每次鉴定花费10000金币"
+    - "&c [!] &f开始鉴定后有概率把精灵鉴定成闪光"
+    - "&c [!] &f闪光精灵无法进行鉴定"
+    - ""
+    - "&a ▶ &b等级: &f<level> "
+    - "&a ▶ &b个体信息"
+    - "&f  ▪ &a血量:&f <ivs_hp> &a攻击:&f <ivs_attack>"
+    - "&f  ▪ &a速度:&f <ivs_speed> &a防御:&f <ivs_defence>"
+    - "&f  ▪ &a特攻:&f <ivs_spattack> &a特防:&f <ivs_spdefence>"
+    - "&a ▶ &b努力值信息"
+    - "&f  ▪ &a血量:&f <evs_hp> &a攻击:&f <evs_attack>"
+    - "&f  ▪ &a速度:&f <evs_speed> &a防御:&f <evs_defence>"
+    - "&f  ▪ &a特攻:&f <evs_spattack> &a特防:&f <evs_spdefence>"
+    - ""
+    slot: 31
+  pokemon6:
+    type2: BARRIER
+    name: "&a<pokemon>"
+    egg: "&a<pokemon>的蛋"
+    type: EGG
+    data: 5
+    lore:
+    - ""
+    - "&c [!] &f等级需要达到80级才可以鉴定"
+    - "&c [!] &f每次鉴定花费10000金币"
+    - "&c [!] &f开始鉴定后有概率把精灵鉴定成闪光"
+    - "&c [!] &f闪光精灵无法进行鉴定"
+    - ""
+    - "&a ▶ &b等级: &f<level> "
+    - "&a ▶ &b个体信息"
+    - "&f  ▪ &a血量:&f <ivs_hp> &a攻击:&f <ivs_attack>"
+    - "&f  ▪ &a速度:&f <ivs_speed> &a防御:&f <ivs_defence>"
+    - "&f  ▪ &a特攻:&f <ivs_spattack> &a特防:&f <ivs_spdefence>"
+    - "&a ▶ &b努力值信息"
+    - "&f  ▪ &a血量:&f <evs_hp> &a攻击:&f <evs_attack>"
+    - "&f  ▪ &a速度:&f <evs_speed> &a防御:&f <evs_defence>"
+    - "&f  ▪ &a特攻:&f <evs_spattack> &a特防:&f <evs_spdefence>"
+    - ""
+    slot: 34

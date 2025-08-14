@@ -1,0 +1,427 @@
+新手任务一:
+  QuestName: "&6&O新手任务一"
+  Amount: 1
+  Max: 1
+  Condition: "all"
+  ShowId: "pokemon:335"
+  QuestType: "CAPTURE_PIXELMON"
+  Permission: ""
+  Info:
+    - "&f▣ &3前置任务:"
+    - "  &7▪ &f&6无"
+    - "&f▣ &3任务条件:"
+    - "  &7▪ &f抓捕精灵: &b任意"
+    - "  &7▪ &f抓捕次数: &c1"
+    - "&f▣ &3任务奖励:"
+    - "  &7▪ &a幸运方块&fx10"
+    - " "
+    - " &b仅限接取一次"
+    - " "
+  Commands:
+    - "bc &d▶恭喜玩家 &f%player% 完成&e新手任务①&a获得了丰厚的奖励 "
+    - "lucky give %player% lucky1 10"
+  Type: NORMAL
+新手任务二:
+  QuestName: "&6&O新手任务二"
+  Amount: 510
+  Max: 1
+  Condition: "all"
+  ShowId: "pokemon:129"
+  QuestType: "EVS_GAINED"
+  Permission: ""
+  Info:
+    - "&f▣ &3前置任务:"
+    - "  &7▪ &f&6无"
+    - "&f▣ &3任务条件:"
+    - "  &7▪ &f努力值提升: &b精灵"
+    - "  &7▪ &f提升点数: &c510"
+    - "&f▣ &3任务奖励:"
+    - "  &7▪ &a太精爆发卡带&fx10"
+    - "  &7▪ &d&n可让精灵学习太精爆发"
+    - " "
+    - " &b仅限接取一次"
+    - " "
+    - " "
+  Commands:
+   - "bc &d▶恭喜玩家 &f%player% 完成&e新手任务②&a获得了丰厚的奖励 "
+   - "give %player% 5671 10"
+  Type: NORMAL
+新手任务三:
+  QuestName: "&6&O新手任务三"
+  Amount: 100
+  Max: 1
+  Condition: "all"
+  ShowId: "pokemon:242"
+  QuestType: "PIXELMON_LEVEL_UP"
+  Permission: ""
+  Info:
+    - "&f▣ &3前置任务:"
+    - "  &7▪ &f&6无"
+    - "&f▣ &3任务条件:"
+    - "  &7▪ &f等级提升: &b精灵"
+    - "  &7▪ &f提升次数: &c100"
+    - "&f▣ &3任务奖励:"
+    - "  &7▪ &a幸运方块&fx10"
+    - " "
+    - " &b仅限接取一次"
+    - " "
+    - " "
+  Commands:
+   - "bc &d▶恭喜玩家 &f%player% 完成&e新手任务③&a获得了丰厚的奖励 "
+   - "lucky give %player% lucky1 10"
+  Type: NORMAL
+新手任务四:
+  QuestName: "&6&O新手任务四"
+  Amount: 30
+  Max: 1
+  Condition: "all"
+  ShowId: "pokemon:100"
+  QuestType: "PICK_APRICORN"
+  Permission: ""
+  Info:
+    - "&f▣ &3前置任务:"
+    - "&f▣ &3前置任务:"
+    - "  &7▪ &f&6无"
+    - "&f▣ &3任务条件:"
+    - "  &7▪ &f采摘树果: &b任意"
+    - "  &7▪ &f采摘次数: &c30"
+    - "&f▣ &3任务奖励:"
+    - "  &7▪ &a吼吼鲸的喷壶C&fx1"
+    - "  &7▪ &d&n可催化树果/蔬果生长"
+    - " "
+    - " &b仅限接取一次"
+    - " "
+    - " "
+  Commands:
+   - "bc &d▶恭喜玩家 &f%player% 完成&e新手任务④&a获得了丰厚的奖励"
+   - "give %player% 4520 1"
+新手任务五:
+  QuestName: "&6&O新手任务五"
+  Amount: 15
+  Max: 1
+  Condition: "all"
+  ShowId: "pokemon:068"
+  QuestType: "BEAT_TRAINER"
+  Permission: ""
+  Info:
+    - "&f▣ &3前置任务:"
+    - "&f▣ &3前置任务:"
+    - "  &7▪ &f&6无"
+    - "&f▣ &3任务条件:"
+    - "  &7▪ &f打败训练师: &b任意"
+    - "  &7▪ &f打败次数: &c30"
+    - "&f▣ &3任务奖励:"
+    - "  &7▪ &a幸运方块&fx5"
+    - " "
+    - " &b仅限接取一次"
+    - " "
+    - " "
+  Commands:
+    - "bc &d▶恭喜玩家 &f%player% 完成&e新手任务⑤&a获得了丰厚的奖励"
+    - "lucky give %player% lucky1 5"  
+  Type: NORMAL
+新手任务六:
+  QuestName: "&6&O新手任务六"
+  Amount: 30
+  Max: 1
+  Condition: "all"
+  ShowId: "pokemon:119"
+  QuestType: "FISHING_CATCH"
+  Permission: ""
+  Info:
+    - "&f▣ &3前置任务:"
+    - "&f▣ &3前置任务:"
+    - "  &7▪ &f&6无"
+    - "&f▣ &3任务条件:"
+    - "  &7▪ &f精灵垂钓: &b任意"
+    - "  &7▪ &f垂钓次数: &c30"
+    - "&f▣ &3任务奖励::"
+    - "  &7▪ &a幸运方块&fx5"
+    - " "
+    - " &b仅限接取一次"
+    - " "
+    - " "
+  Commands:
+    - "bc &d▶恭喜玩家 &f%player% 完成&e新手任务⑥&a获得了丰厚的奖励"
+    - "lucky give %player% lucky1 5"      
+  Type: NORMAL
+每日任务1:
+  QuestName: "&e每日任务①"
+  Amount: 30
+  Max: 1
+  Condition: "all"
+  ShowId: "pokemon:1007"
+  QuestType: "BEAT_WILD_PIXELMON"
+  Permission: ""
+  Info:
+    - ''
+    - "&b信息  "
+    - "  &7▪ &e打败任意30只宝可梦  "
+    - ''
+    - "&b奖励  "
+    - "  &7▪ &a金币x500  "
+    - "  &7▪ &c红线x1 "
+    - "  &7▪ &b高级球x30 "
+    - ''
+  Commands:
+    - "bc &d▶恭喜玩家 &f%player% 完成&e每日任务①&a获得了丰厚的奖励"
+    - "eco give %player% 500"
+    - "give %player% 5262 30" 
+    - "give %player% 4875 1"
+  Type: DAY
+每日任务2:
+  QuestName: "&e每日任务②"
+  Amount: 30
+  Max: 1
+  Condition: "all"
+  ShowId: "pokemon:1007"
+  QuestType: "PICK_BERRY"
+  Permission: ""
+  Info:
+    - ''
+    - "&b信息  "
+    - "  &7▪ &e要求采集任意30个浆果 "
+    - ''
+    - "&b奖励  "
+    - "  &7▪ &a金币x500  "
+    - "  &7▪ &b面包x50 "
+    - "  &7▪ &c经验糖果XLx5 "
+    - ''
+  Commands:
+    - "bc &d▶恭喜玩家 &f%player% 完成&e每日任务②&a获得了丰厚的奖励"
+    - "give %player% 297 50"
+    - "eco give %player% 500"
+    - "give %player% 4420 5"
+  Type: DAY
+每日任务3:
+  QuestName: "&e每日任务③"
+  Amount: 30
+  Max: 1
+  Condition: "all"
+  ShowId: "pokemon:1007"
+  QuestType: "POKE_PRE_EVOLVE"
+  Permission: ""
+  Info:
+    - ''
+    - "&b信息  "
+    - "  &7▪&e进化你的宝可梦30次  "
+    - ''
+    - "&b奖励  "
+    - "  &7▪ &a金币x500  "
+    - "  &7▪ &b精灵球x50 "
+    - "  &7▪ &c幸运方块x1 "
+    - ''
+  Commands:
+    - "bc &d▶恭喜玩家 &f%player% 完成&e每日任务③&a获得了丰厚的奖励"
+    - "give %player% 5260 50"
+    - "eco give %player% 500"
+    - "lucky give %player% lucky1 1"
+  Type: DAY
+每日任务4:
+  QuestName: "&e每日任务④"
+  Amount: 150
+  Max: 1
+  Condition: "all"
+  ShowId: "pokemon:1007"
+  QuestType: "THROW_POKE_BALL"
+  Permission: ""
+  Info:
+    - ''
+    - "&b信息  "
+    - "  &7▪ &e要求使用150个任意精灵球 "
+    - ''
+    - "&b奖励  "
+    - "  &7▪ &a金币x500  "
+    - "  &7▪ &b卡牌补充包x1"
+    - "  &7▪ &c劲爽汽水x30 "
+    - ''
+  Commands:
+    - "bc &d▶恭喜玩家 &f%player% 完成&e每日任务④&a获得了丰厚的奖励"
+    - "eco give %player% 500"
+    - "give %player% 5749 1"
+    - "give %player% 4426 30"
+  Type: DAY
+每日任务5:
+  QuestName: "&e每日任务⑤"
+  Amount: 30
+  Max: 1
+  Condition: "all"
+  ShowId: "pokemon:1007"
+  QuestType: "USE_RARE_CANDY"
+  Permission: ""
+  Info:
+    - ''
+    - "&b信息  "
+    - "  &7▪ &e要求使用任意糖果30次  "
+    - ''
+    - "&b奖励  "
+    - "  &7▪ &a金币x500  "
+    - "  &7▪ &bPP药剂x50 "
+    - "  &7▪ &c技能回忆石x5 "
+    - ''
+  Commands:
+    - "bc &d▶恭喜玩家 &f%player% 完成&e每日任务⑤&a获得了丰厚的奖励"
+    - "give %player% 4432 50"
+    - "eco give %player% 500"
+    - "sx give 技能回忆石 %player% 5" 
+  Type: DAY
+每日任务6:
+  QuestName: "&e每日任务⑥"
+  Amount: 100
+  Max: 1
+  Condition: "all"
+  ShowId: "pokemon:1007"
+  QuestType: "EVS_GAINED"
+  Permission: ""
+  Info:
+    - ''
+    - "&b信息  "
+    - "  &7▪ &e要求锻炼1只宝可梦等级至100 "
+    - ''
+    - "&b奖励  "
+    - "  &7▪ &a金币x500  "
+    - "  &7▪ &b银色沙漏x3 "
+    - "  &7▪ &c红线x1 "
+    - " "
+  Commands:
+    - "bc &d▶恭喜玩家 &f%player% 完成&e每日任务⑥&a获得了丰厚的奖励"
+    - "eco give %player% 500"
+    - "give %player% 4595 3"
+    - "give %player% 4875 1"
+  Type: DAY
+每周任务1:
+  QuestName: "&e每周任务①"
+  Amount: 60
+  Max: 1
+  Condition: "all"
+  ShowId: "pokemon:1008"
+  QuestType: "POKE_PRE_EVOLVE"
+  Permission: ""
+  Info:
+    - ''
+    - '&b信息  '
+    - '&7▣ &e要求进化60次任意宝可梦  '
+    - "&7▣ &3任务奖励:"
+    - "  &7▪ &a金币x500 "
+    - "  &7▪ &b精灵球x50 "
+    - "  &7▪ &c闪光幸运方块x2 "
+    - ''
+  Commands:
+    - "bc &d▶恭喜玩家 &f%player% 完成&e每周任务①&a获得了丰厚的奖励"
+    - "eco give %player% 500" 
+    - "give %player% 5260 50"
+    - "tpl %player% S 2" 
+  Type: WEEK  
+每周任务2:
+  QuestName: "&e每周任务②"
+  Amount: 60
+  Max: 1
+  Condition: "all"
+  ShowId: "pokemon:1008"
+  QuestType: "PICK_APRICORN"
+  Permission: ""
+  Info:
+    - ''
+    - '&b信息  '
+    - '&7▣ &e要求采摘200次任意树果  '
+    - "&7▣ &3任务奖励:"
+    - "  &7▪ &a金币x500  "
+    - "  &7▪ &b好伤药x50 "
+    - "  &7▪ &c召唤石x1 "
+    - ''
+  Commands:
+    - "bc &d▶恭喜玩家 &f%player% 完成&e每周任务②&a获得了丰厚的奖励"
+    - "sx give 召唤石 %player% 1"
+    - "eco give %player% 500" 
+    - "give %player% 4422 50" 
+  Type: WEEK  
+每周任务3:
+  QuestName: "&e每周任务③"
+  Amount: 200
+  Max: 1
+  Condition: "all"
+  ShowId: "pokemon:1008"
+  QuestType: "PICK_BERRY"
+  Permission: ""
+  Info:
+    - ''
+    - '&b信息  '
+    - '&7▣ &e要求采摘200次任意浆果  '
+    - "&7▣ &3任务奖励:"
+    - "  &7▪ &a金币x500  "
+    - "  &7▪ &bPP极限提升剂x5 "
+    - "  &7▪ &c夺宝卷x1 "
+    - ''
+  Commands:
+    - "bc &d▶恭喜玩家 &f%player% 完成&e每周任务③&a获得了丰厚的奖励"
+    - "sx %player% 夺宝卷 1"
+    - "eco give %player% 500" 
+    - "give %player% 4434 5" 
+  Type: WEEK  
+每周任务4:
+  QuestName: "&e每周任务④"
+  Amount: 200
+  Max: 1
+  Condition: "all"
+  ShowId: "pokemon:1008"
+  QuestType: "BEAT_TRAINER"
+  Permission: ""
+  Info:
+    - ''
+    - '&b信息  '
+    - '&7▣ &e要求打败200次训练师  '
+    - "&7▣ &3任务奖励:"
+    - "  &7▪ &a金币x500  "
+    - "  &7▪ &b万灵药x50 "
+    - "  &7▪ &c银色王冠x2 "
+    - ''
+  Commands:
+    - "bc &d▶恭喜玩家 &f%player% 完成&e每周任务④&a获得了丰厚的奖励"
+    - "give %player% 4443 50"
+    - "eco give %player% 5000" 
+    - "give %player% 4629 2" 
+  Type: WEEK  
+每周任务5:
+  QuestName: "&e每周任务⑤"
+  Amount: 30
+  Max: 1
+  Condition: "all"
+  ShowId: "pokemon:1008"
+  QuestType: "POKE_PRE_EVOLVE"
+  Permission: ""
+  Info:
+    - ''
+    - '&b信息  '
+    - '&7▣ &e要求进化精灵30次  '
+    - "&7▣ &3任务奖励:"
+    - "  &7▪ &a金币x500  "
+    - "  &7▪ &b极巨糖果x1 "
+    - "  &7▪ &cBOSS盲盒x2 "
+    - ''
+  Commands:
+    - "bc &d▶恭喜玩家 &f%player% 完成&e每周任务⑤&a获得了丰厚的奖励"
+    - "tpl %player% Rare 2"
+    - "eco give %player% 500" 
+    - "give %player% 4653 1" 
+  Type: WEEK  
+每周任务6:
+  QuestName: "&e每周任务⑥"
+  Amount: 30
+  Max: 1
+  Condition: "all"
+  ShowId: "pokemon:1008"
+  QuestType: "CAPTURE_PIXELMON"
+  Permission: ""
+  Info:
+    - ''
+    - '&b信息  '
+    - '&7▣ &e要求抓捕任意30只精灵  '
+    - "&7▣ &3任务奖励:"
+    - "  &7▪ &a金币x500  "
+    - "  &7▪ &c夺宝卷x2 "
+    - ''
+  Commands:
+    - "bc &d▶恭喜玩家 &f%player% 完成&e每周任务⑥&a获得了丰厚的奖励"
+    - "sx give 夺宝卷 %player% 2"
+    - "eco give %player% 500" 
+  Type: WEEK 

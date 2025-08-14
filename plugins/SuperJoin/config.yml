@@ -1,0 +1,78 @@
+Settings: 
+    #是否开启插件异步处理
+    #开启后将根据系统配置提高一定的执行效率
+    #注意：此选项安全性不高
+    asynch: true
+    #开启PlaceholderAPI支持
+    #开启支持后可以使用多种变量（本插件不提供任何变量）
+    PlaceholderAPI: true
+    #开启AuthMe支持，玩家登陆后才显示特效
+    AuthMe: false
+
+#开启普通Title功能请设置为true
+#你也可以在title.yml文件中进行高级设置
+Title: 
+   use: false
+   Title: '这是第一行内容'
+   Subtitle: '这是第二行内容'
+   #淡入时间
+   fadein: 1 
+   #停留时间
+   stay: 3
+   #淡出时间
+   fadeout: 1
+
+#这是玩家进服ActionBar的设置
+#你也可以在actionbar.yml文件中进行高级设置
+ActionBar:
+   use: false
+   text: '&7[&c!&7] &f&l欢迎新玩家 &b&l%renamecard_name%&f&l 来到服务器，全体起立！'
+
+#是否开启玩家进服闪电特效
+JoinLightning: true
+
+#这是玩家进服音效设置
+#你也可以在sound.yml文件中进行高级设置
+Sound:
+   use: false
+   #音效类型
+   type: ENTITY_ENDERDRAGON_GROWL
+   #音量
+   a: 1
+   #音调
+   b: 1
+   
+#进服粒子特效设置
+#此选项仅适用于1.9以上服务器
+Particle: 
+    use: false
+    type: FIREWORKS_SPARK
+
+#进服药水效果设置
+Potion: 
+    use: false
+    typeid: 1
+    #药水效果持续时间，以秒为单位
+    time: 10
+    #药水等级，从1开始
+    level: 1
+
+#进服/离开消息设置
+Message: 
+    Join: '&7[&a+&7] %vault_suffix%%vault_prefix%&b%renamecard_name% &a进入游戏'
+    Left: '&7[&c-&7] %vault_suffix%%vault_prefix%&b%renamecard_name% &c退出游戏'
+    #是否开启高级展示框
+    useText: false
+    #展示框内容
+    text:
+    - '这是自定义展示框消息'
+    - '你可以在这里编辑任意行数'
+
+#进服执行命令，同样支持PApi
+Command:
+    use: false
+    cmd: spawn
+
+#世界管理，添加不开启本功能的世界
+DisableWorlds:
+- none

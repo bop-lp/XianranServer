@@ -1,0 +1,14 @@
+# 提示文本
+message:
+  prefix: "&b精灵回收 &f"
+  lack: "精灵个体没达到回收条件."
+  lack-count: "你没有足够的次数进行回收."
+  broadcast: "&f玩家 &a%player% &f回收了他的精灵 &a%pokemon% &f出售了 &a%price% &f金币."
+  reload: "重载插件配置文件."
+# 回收设定
+recycle-option:
+  0-49: 40
+  50-80: 60
+  81-100: 80
+# 每日次数
+recycle-count: 10

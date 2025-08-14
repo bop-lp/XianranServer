@@ -1,0 +1,45 @@
+#使用弹幕权限 (有权限在聊天信息前面输入#即可发弹幕) (不写默认不限制)
+UsePermission: ""
+#弹幕颜色设置
+#支持自己扩展
+#使用 /DragonBarrage Style 样式名 可以切换样式
+#例如 /DragonBarrage Style vip 如果有style.vip权限就切换成功
+Style:
+  #默认样式，如果没有设置样式或样式错误会使用这个.
+  default: #必要样式,请勿删除! (默认)
+    #可以使用&颜色符号 也可以使用§#000000 RGB颜色数字
+    #插件内置<player_name>发送弹幕玩家的名字 (玩家的ID)
+    #插件内置<player_nike>发送弹幕玩家的昵称 (其他插件可能使用了昵称)
+    #插件内置<mes> 发送的信息
+    text: "&e<player_name>说 &7<mes>"
+    #字体大小 1为默认大小
+    size: 1.2
+    #显示时间
+    time: 10000
+    #使用该样式的权限,不写就是无需权限
+    permission: ""
+  Effects_1: #必要样式,请勿删除! (霸屏特效)
+    text: "§#9900ff<player_name>的霸屏 §#ffff00<mes>"
+    size: 8
+    time: 15000
+    permission: "style.xxx"
+  Effects_2: #必要样式,请勿删除! (高能预警特效)
+    text: "&d&n&o<mes>"
+    size: 1.8
+    time: 5000
+    permission: "style.xxx"
+  #样式可以自己扩展
+  vip:
+    text: "&7[&c会员VIP&7] &c<player_name>说&7<mes>"
+    size: 1.5
+    time: 10000
+    permission: "style.vip"
+Message:
+  NoStyle: "&c错误,样式不存在."
+  NoPermission: "&c你没有权限使用."
+  SwitchStyle: "&e切换样式成功."
+  Send: "&e弹幕已经发送!"
+  useEffectsCard: "&e你使用了一张特效卡!"
+  NoEffectsCard: "&c你的特效卡不足!"
+  MaxLEffectsCard: "&c错误,高级特效最多支持8个字符!"
+  CD: "&b请耐心等待,当前正在播放其他高级特效!"

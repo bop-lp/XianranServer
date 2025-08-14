@@ -1,0 +1,18 @@
+start_commands:
+  - ''
+auto_restart:
+  times:
+    - '02:00:00'
+  countdown_notify_seconds:
+    - 10
+    - 9
+    - 8
+    - 7
+    - 6
+    - 5
+    - 4
+    - 3
+    - 2
+    - 1
+    - 60
+  countdown_message: '&c[!] &a服务器重启倒计时 %second%'

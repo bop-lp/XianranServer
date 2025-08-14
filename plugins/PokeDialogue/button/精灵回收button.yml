@@ -1,0 +1,5 @@
+name: 精灵回收button
+text: 打开
+commands:
+- op:pr
+permission: ''

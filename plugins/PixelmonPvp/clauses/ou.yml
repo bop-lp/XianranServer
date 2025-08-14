@@ -1,0 +1,24 @@
+# 禁用精灵, 支持禁用形态和Mega
+pokemons: 
+  - "Mega Kangaskhan"
+  - "Mega Gengar"
+  - "Mega Lucario"
+  - "Mega Scizor"
+# 技能规则
+moves:
+  - "Fissure"
+  - "Guillotine"
+  - "Horn Drill"
+  - "Sheer Cold"
+  - "Double Team"
+  - "Minimize"
+  - "Baton Pass"
+# 特性禁用, 支持两种格式：特性名 | 特性名,精灵名
+abilities: []
+# 携带道具, 支持两种格式：携带道具名 | 携带道具名,精灵名
+held-items: []
+# 附加条件检测器
+# 例如下方例子：限制可携带七星1只、限制神兽可携带3只,限制可携带100级精灵3只, 限制携带个体6v精灵3只
+# 限制符号: 不写则是强制数量相等, <= 是数量小于等于, >= 是数量大于等于
+conditions: 
+  - "legendary,0,<="

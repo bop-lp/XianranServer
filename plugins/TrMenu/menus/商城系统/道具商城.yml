@@ -1,0 +1,1130 @@
+Title:
+  - '道具'
+
+
+Layout:
+  - - 'cdQPefghi'
+    - 'jklmnopqr'
+    - 'stuvwxyzA'
+    - 'BCDEFGHIJ'
+    - 'NLMKObRST'
+    - '   # @   '
+
+
+Icons:
+#出售内容----------------------------------
+  b:
+    update: 1
+    display:
+      material: 
+      - '383'
+      name:
+      - '&c◆ &c改名卡&f[&a&l购买&f] &c◆'
+      lore:
+      - ''
+      - '&7[&d左键&7]&a消费 &e&n3000&7 &c钻石&a购买'
+      - ''
+      - '&7[&6提示&7]&e&n能够改变您的玩家名字'
+      - '&7[&6提示&7]&b&n支持中文和彩色'
+    actions:
+      left:
+        condition: 'points *3000'
+        actions:
+          - 'take-points: 3000'
+          - 'op: givecard %player_name% '
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  c:
+    update: 1
+    display:
+      material: 
+      - '5355'
+      name:
+      - '&c◆ &e&l黄金周卡&c◆'
+      lore:
+      - ''
+      - '&7[&d左键&7]&a微信购买 &e&n黄金周卡（38元）'
+      - '&7[&d右键&7]&b支付宝购买 &e&n黄金周卡（38元）'
+      - '&b■ &f&l内容①: &c⭐&c&n钻石x800/日&c⭐'
+      - '&b■ &f&l内容③: &c⭐&a&n幸运方块x1/日&c⭐'
+      - '&b■ &f&l内容④: &c⭐&d&n银沙漏x2/日&c⭐'
+    actions:
+      left:
+        condition: 'points *0'
+        actions:
+          - 'take-points: 0'
+          - 'Command: paypay wx 商品SID'
+          - 'tell: &d商城&f ➦ &a购买成功'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+      right:
+        condition: 'points *0'
+        actions:
+          - 'take-points: 0'
+          - 'Command: paypay zfb 商品SID'
+          - 'tell: &d商城&f ➦ &a购买成功'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  d:
+    update: 1
+    display:
+      material: 
+      - '5354'
+      name:
+      - '&c◆ &b&l钻石月卡&c◆'
+      lore:
+      - ''
+      - '&7[&d左键&7]&a微信购买 &e&n钻石月卡（98元）'
+      - '&7[&d右键&7]&b支付宝购买 &e&n钻石月卡（98元）'
+      - '&b■ &f&l内容①: &c⭐&c&n钻石x500/日/日&c⭐'
+      - '&b■ &f&l内容④: &c⭐&d&n金沙漏x2/日&c⭐'
+      - '&b■ &f&l内容③: &c⭐&a&n幸运方块x2/日&c⭐'
+    actions:
+      left:
+        condition: 'points *0'
+        actions:
+          - 'take-points: 0'
+          - 'Command: paypay wx 商品SID'
+          - 'tell: &d商城&f ➦ &a购买成功'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+      right:
+        condition: 'points *0'
+        actions:
+          - 'take-points: 0'
+          - 'Command: paypay zfb 商品SID'
+          - 'tell: &d商城&f ➦ &a购买成功'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  e:
+    update: 1
+    display:
+      material: 
+      - '5671'
+      name:
+      - '&c◆ &d太晶爆发卡带&f[&a&l购买&f] &c◆'
+      lore:
+      - ''
+      - '&7[&d左键&7]&a消费 &e&n200&7 &c钻石&a购买'
+      - ''
+      - '&7[&e右键&7]&a消费 &e&n10000&7 &6金币&a购买'
+    actions:
+      left:
+        condition: 'points *200'
+        actions:
+          - 'take-points: 200'
+          - 'Console: give %player_name% 5671 1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+      right:
+        condition: 'money *10000'
+        actions:
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'take-money: 10000'
+          - 'Console: give %player_name% 5671 1'
+          - 'tell: &7交易&f ➦ &a道具已发放至您的背包!'
+          - 'close'
+        deny-actions:
+          - 'tell: &7交易&f ➦ &f金币不足'
+          - 'close'
+  f:
+    update: 1
+    display:
+      material: 
+      - '4660'
+      name:
+      - '&c◆ &dMega钥石&f[&a&l购买&f] &c◆'
+      lore:
+      - ''
+      - '&7[&d左键&7]&a消费 &e&n2000&7 &c钻石&a购买'
+    actions:
+      left:
+        condition: 'points *2000'
+        actions:
+          - 'take-points: 2000'
+          - 'Console: give %player_name% 4660 1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  g:
+    update: 1
+    display:
+      material: 
+      - '4661'
+      name:
+      - '&c◆ &d极巨化手环&f[&a&l购买&f] &c◆'
+      lore:
+      - ''
+      - '&7[&d左键&7]&a消费 &e&n5000&7 &c钻石&a购买'
+    actions:
+      left:
+        condition: 'points *5000'
+        actions:
+          - 'take-points: 5000'
+          - 'Console: dynamaxband %player_name%'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  h:
+    update: 1
+    display:
+      material: 
+      - '264'
+      name:
+      - '&c◆ &3召唤石&f[&a&l购买&f] &c◆'
+      lore:
+      - ''
+      - '&7[&d左键&7]&a消费 &e&n600&7 &c钻石&a购买'
+      - ''
+      - '&7[&e提示&7]&b&n可在召唤中进行幻兽召唤'
+    actions:
+      left:
+        condition: 'points *600'
+        actions:
+          - 'take-points: 600'
+          - 'Console: ccrate give p 精灵召唤 1 %player_name%'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  i:
+    update: 1
+    display:
+      material: 
+      - 264'
+      name:
+      - '&c◆ &e神唤石&f[&a&l购买&f] &c◆'
+      lore:
+      - ''
+      - '&7[&d左键&7]&a消费 &e&n1200&7 &c钻石&a购买'
+      - ''
+      - '&7[&e提示&7]&b&n可在召唤中进行神兽召唤'
+    actions:
+      left:
+        condition: 'points *1200'
+        actions:
+          - 'take-points: 1200'
+          - 'Console: ccrate give p 神兽召唤 1 %player_name%'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  j:
+    update: 1
+    display:
+      material: 
+      - '5263'
+      name:
+      - '&c◆ &d大师球&f[&a&l购买&f] &c◆'
+      lore:
+      - ''
+      - '&7[&d左键&7]&a消费 &e&n800&7 &c钻石&a购买'
+      - ''
+      - '&7[&e提示&7]&b&n可100%抓捕神兽'
+    actions:
+      left:
+        condition: 'points *800'
+        actions:
+          - 'take-points: 800'
+          - 'Console: give %player_name% 5263 1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  k:
+    update: 1
+    display:
+      material: 
+      - '264'
+      name:
+      - '&c◆ &b技能回忆石&f[&a&l购买&f] &c◆'
+      lore:
+      - ''
+      - '&7[&d左键&7]&a消费 &e&n1000&7 &c金币&a购买'
+      - ''
+      - '&7[&e提示&7]&b&n可在主厅2楼进行技能回忆'
+    actions:
+      left:
+        condition: 'money *1000'
+        actions:
+          - 'take-money: 1000'
+          - 'Console: sx give 技能回忆石 %player_name% 1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  l:
+    update: 1
+    display:
+      material: 
+      - '339'
+      name:
+      - '&c◆ &b夺宝卷&f[&a&l购买&f] &c◆'
+      lore:
+      - ''
+      - '&7[&d左键&7]&a消费 &e&n600&7 &c钻石&a购买'
+      - ''
+      - '&7[&e提示&7]&b&n可在召唤中进行道具夺宝'
+    actions:
+      left:
+        condition: 'points *600'
+        actions:
+          - 'take-points: 600'
+          - 'Console: ccrate give p 道具夺宝 1 %player_name%'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  m:
+    update: 1
+    display:
+      material: 
+      - '339'
+      name:
+      - '&c◆ &e神器兑换卷&f[&a&l购买&f] &c◆'
+      lore:
+      - ''
+      - '&7[&d左键&7]&a消费 &e&n1000&7 &c钻石&a购买'
+      - ''
+      - '&7[&e提示&7]&a&n可在星光商城4楼兑换传说道具'
+    actions:
+      left:
+        condition: 'points *1000'
+        actions:
+          - 'take-points: 1000'
+          - 'Console: sx give 神器兑换卷 %player_name% 1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  n:
+    update: 1
+    display:
+      material: 
+      - '5630'
+      name:
+      - '&c◆ &d个体强化芯片&f[&a&l购买&f] &c◆'
+      lore:
+      - ''
+      - '&7[&d左键&7]&a消费 &e&n1000&7 &c钻石&a购买'
+      - ''
+      - '&7[&e提示&7]&b&n对着空旷地带右击使用'
+    actions:
+      left:
+        condition: 'points *1000'
+        actions:
+          - 'take-points: 1000'
+          - 'Console: pcard %player_name% ivs 1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  o:
+    update: 1
+    display:
+      material: 
+      - '5630'
+      name:
+      - '&c◆ &d性格置换芯片&f[&a&l购买&f] &c◆'
+      lore:
+      - ''
+      - '&7[&d左键&7]&a消费 &e&n2000&7 &c钻石&a购买'
+    actions:
+      left:
+        condition: 'points *2000'
+        actions:
+          - 'take-points: 2000'
+          - 'Console: pokemc naturecard %player_name%'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  p:
+    update: 1
+    display:
+      material: 
+      - '5630'
+      name:
+      - '&c◆ &d梦特置换&f[&a&l购买&f] &c◆'
+      lore:
+      - ''
+      - '&7[&d左键&7]&a消费 &e&n2000&7 &c钻石&a购买'
+    actions:
+      left:
+        condition: 'points *2000'
+        actions:
+          - 'take-points: 2000'
+          - 'Console: pokemc ability %player_name%'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  q:
+    update: 1
+    display:
+      material: 
+      - '5630'
+      name:
+      - '&c◆ &d体型置换芯片&f[&a&l购买&f] &c◆'
+      lore:
+      - ''
+      - '&7[&d左键&7]&a消费 &e&n1000&7 &c钻石&a购买'
+    actions:
+      left:
+        condition: 'points *1000'
+        actions:
+          - 'take-points: 1000'
+          - 'Console: pokemc growthcard %player_name%'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  r:
+    update: 1
+    display:
+      material: 
+      - '5630'
+      name:
+      - '&c◆ &d性别置换芯片&f[&a&l购买&f] &c◆'
+      lore:
+      - ''
+      - '&7[&d左键&7]&a消费 &e&n1500&7 &c钻石&a购买'
+    actions:
+      left:
+        condition: 'points *1500'
+        actions:
+          - 'take-points: 1500'
+          - 'Console: pokemc gendercard %player_name%'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  s:
+    update: 1
+    display:
+      material: 
+      - '5630'
+      name:
+      - '&c◆ &d努力值清空芯片&f[&a&l购买&f] &c◆'
+      lore:
+      - ''
+      - '&7[&d左键&7]&a消费 &e&n100&7 &c钻石&a购买'
+      - ''
+      - '&7[&e右键&7]&a消费 &e&n5000&7 &6金币&a购买'
+    actions:
+      left:
+        condition: 'points *100'
+        actions:
+          - 'take-points: 100'
+          - 'Console: pcard %player_name% clean_evs'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+      right:
+        condition: 'money *5000'
+        actions:
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'take-money: 5000'
+          - 'Console: pcard %player_name% clean_evs'
+          - 'tell: &7交易&f ➦ &a道具已发放至您的背包!'
+          - 'close'
+        deny-actions:
+          - 'tell: &7交易&f ➦ &f金币不足'
+          - 'close'
+  t:
+    update: 1
+    display:
+      material: 
+      - '5630'
+      name:
+      - '&c◆ &d努力值强化芯片&f[&a&l购买&f] &c◆'
+      lore:
+      - ''
+      - '&7[&d左键&7]&a消费 &e&n500&7 &c钻石&a购买'
+    actions:
+      left:
+        condition: 'points *500'
+        actions:
+          - 'take-points: 500'
+          - 'Console: pcard %player_name% evs'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  u:
+    update: 1
+    display:
+      material: 
+      - '5630'
+      name:
+      - '&c◆ &d等级强化芯片&f[&a&l购买&f] &c◆'
+      lore:
+      - ''
+      - '&7[&d左键&7]&a消费 &e&n500&7 &c钻石&a购买'
+    actions:
+      left:
+        condition: 'points *500'
+        actions:
+          - 'take-points: 500'
+          - 'Console: pcard %player_name% level'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  v:
+    update: 1
+    display:
+      material: 
+      - '5630'
+      name:
+      - '&c◆ &d闪光置换芯片&f[&a&l购买&f] &c◆'
+      lore:
+      - ''
+      - '&7[&d左键&7]&a消费 &e&n3000&7 &c钻石&a购买'
+    actions:
+      left:
+        condition: 'points *3000'
+        actions:
+          - 'take-points: 3000'
+          - 'Console: pcard %player_name% shiny'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  w:
+    update: 1
+    display:
+      material: 
+      - '4875'
+      name:
+      - '&c◆ &d红线&f[&a&l购买&f] &c◆'
+      lore:
+      - ''
+      - '&7[&d左键&7]&a消费 &e&n500&7 &c钻石&a购买'
+      - '&7[&e右键&7]&a消费 &e&n100000&7 &6金币&a购买'
+    actions:
+      left:
+        condition: 'points *500'
+        actions:
+          - 'take-points: 500'
+          - 'Console: give %player_name% 4875 1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+      right:
+        condition: 'money *100000'
+        actions:
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'take-money: 100000'
+          - 'Console: give %player_name% 4875 1'
+          - 'tell: &7交易&f ➦ &a道具已发放至您的背包!'
+          - 'close'
+        deny-actions:
+          - 'tell: &7交易&f ➦ &f金币不足'
+          - 'close'
+  x:
+    update: 1
+    display:
+      material: 
+      - '4594'
+      name:
+      - '&c◆ &d金色沙漏&f[&a&l购买&f] &c◆'
+      lore:
+      - ''
+      - '&7[&d左键&7]&a消费 &e&n500&7 &c钻石&a购买'
+    actions:
+      left:
+        condition: 'points *500'
+        actions:
+          - 'take-points: 500'
+          - 'Console: give %player_name% 4594 1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  y:
+    update: 1
+    display:
+      material: 
+      - '4103'
+      name:
+      - '&c◆ &d牧场方块&f[&a&l购买&f] &c◆'
+      lore:
+      - ''
+      - '&7[&d左键&7]&a消费 &e&n2000&7 &c钻石&a购买'
+    actions:
+      left:
+        condition: 'points *2000'
+        actions:
+          - 'take-points: 2000'
+          - 'Console: give %player_name% 4103 1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close' 
+  z:
+    update: 1
+    display:
+      material: 
+      - '4579'
+      name:
+      - '&c◆ &d牧场升级组件&f[&a&l购买&f] &c◆'
+      lore:
+      - ''
+      - '&7[&d左键&7]&a消费 &e&n1000&7 &c钻石&a购买'
+    actions:
+      left:
+        condition: 'points *1000'
+        actions:
+          - 'take-points: 1000'
+          - 'Console: give %player_name% 4579 1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  A:
+    update: 1
+    display:
+      material: 
+      - '4415'
+      name:
+      - '&c◆ &d神奇糖果&f[&a&l购买&f] &c◆'
+      lore:
+      - ''
+      - '&7[&d左键&7]&a消费 &e&n10&7 &c钻石&a购买'
+    actions:
+      left:
+        condition: 'points *10'
+        actions:
+          - 'take-points: 10'
+          - 'Console: give %player_name% 4415 1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  B:
+    update: 1
+    display:
+      material: 
+      - '4653'
+      name:
+      - '&c◆ &d极巨糖果&f[&a&l购买&f] &c◆'
+      lore:
+      - ''
+      - '&7[&d左键&7]&a消费 &e&n680&7 &c钻石&a购买'
+    actions:
+      left:
+        condition: 'points *680'
+        actions:
+          - 'take-points: 680'
+          - 'Console: give %player_name% 4653 1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  C:
+    update: 1
+    display:
+      material: 
+      - '264'
+      name:
+      - '&c◆ &e万幻Mega进化石&f[&a&l购买&f] &c◆'
+      lore:
+      - ''
+      - '&7[&d左键&7]&a消费 &e&n2000&7 &c钻石&a购买'
+      - ''
+      - '&7[&e提示&7]&b&n可在星光商城3楼兑换任意Mega石'
+    actions:
+      left:
+        condition: 'points *2000'
+        actions:
+          - 'take-points: 2000'
+          - 'Console: sx give 万幻Mega进化石 %player_name% 1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  D:
+    update: 1
+    display:
+      material: 
+      - '264'
+      name:
+      - '&c◆ &e万幻Z晶石&f[&a&l购买&f] &c◆'
+      lore:
+      - ''
+      - '&7[&d左键&7]&a消费 &e&n1500&7 &c钻石&a购买'
+      - ''
+      - '&7[&e提示&7]&b&n可在星光商城3楼兑换任意Z晶石'
+    actions:
+      left:
+        condition: 'points *1500'
+        actions:
+          - 'take-points: 1500'
+          - 'Console: sx give %player_name%万幻Z晶石 1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  E:
+    update: 1
+    display:
+      material: 
+      - '5524'
+      name:
+      - '&c◆ &d许愿星块&f[&a&l购买&f] &c◆'
+      lore:
+      - ''
+      - '&7[&d左键&7]&a消费 &e&n880&7 &c钻石&a购买'
+    actions:
+      left:
+        condition: 'points *880'
+        actions:
+          - 'take-points: 880'
+          - 'Console: give %player_name% 5524 1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  F:
+    update: 1
+    display:
+      material: 
+      - '5472'
+      name:
+      - '&c◆ &d闪耀许愿星块&f[&a&l购买&f] &c◆'
+      lore:
+      - ''
+      - '&7[&d左键&7]&a消费 &e&n10000&7 &c钻石&a购买'
+    actions:
+      left:
+        condition: 'points *10000'
+        actions:
+          - 'take-points: 10000'
+          - 'Console: give %player_name% 5472 1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  G:
+    update: 1
+    display:
+      material: 
+      - '5488'
+      name:
+      - '&c◆ &d防晃护符&f[&a&l购买&f] &c◆'
+      lore:
+      - ''
+      - '&7[&d左键&7]&a消费 &e&n2000&7 &c钻石&a购买'
+    actions:
+      left:
+        condition: 'points *2000'
+        actions:
+          - 'take-points: 2000'
+          - 'Console: give %player_name% 5488 1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  H:
+    update: 1
+    display:
+      material: 
+      - '5469'
+      name:
+      - '&c◆ &d经验护符&f[&a&l购买&f] &c◆'
+      lore:
+      - ''
+      - '&7[&d左键&7]&a消费 &e&n2000&7 &c钻石&a购买'
+    actions:
+      left:
+        condition: 'points *2000'
+        actions:
+          - 'take-points: 2000'
+          - 'Console: give %player_name% 5469 1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  I:
+    update: 1
+    display:
+      material: 
+      - '4662'
+      name:
+      - '&c◆ &d圆形护符&f[&a&l购买&f] &c◆'
+      lore:
+      - ''
+      - '&7[&d左键&7]&a消费 &e&n2000&7 &c钻石&a购买'
+    actions:
+      left:
+        condition: 'points *2000'
+        actions:
+          - 'take-points: 2000'
+          - 'Console: give %player_name% 4662 1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  J:
+    update: 1
+    display:
+      material: 
+      - '4663'
+      name:
+      - '&c◆ &d闪耀护符&f[&a&l购买&f] &c◆'
+      lore:
+      - ''
+      - '&7[&d左键&7]&a消费 &e&n2000&7 &c钻石&a购买'
+    actions:
+      left:
+        condition: 'points *2000'
+        actions:
+          - 'take-points: 2000'
+          - 'Console: give %player_name% 4663 1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  K:
+    update: 1
+    display:
+      material: 
+      - '4118'
+      name:
+      - '&c◆ &d时空祭坛&f[&a&l购买&f] &c◆'
+      lore:
+      - ''
+      - '&7[&d左键&7]&a消费 &e&n1500&7 &c钻石&a购买'
+    actions:
+      left:
+        condition: 'points *1500'
+        actions:
+          - 'take-points: 1500'
+          - 'Console: give %player_name% 4118 1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  L:
+    update: 1
+    display:
+      material: 
+      - '4523'
+      name:
+      - '&c◆ &d厉害钓竿&f[&a&l购买&f] &c◆'
+      lore:
+      - ''
+      - '&7[&d左键&7]&a消费 &e&n1000&7 &c钻石&a购买'
+    actions:
+      left:
+        condition: 'points *1000'
+        actions:
+          - 'take-points: 1000'
+          - 'Console: give %player_name% 4523 1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  M:
+    update: 1
+    display:
+      material: 
+      - '4524'
+      name:
+      - '&c◆ &d鲤鱼王钓竿&f[&a&l购买&f] &c◆'
+      lore:
+      - ''
+      - '&7[&d左键&7]&a消费 &e&n1000&7 &c钻石&a购买'
+    actions:
+      left:
+        condition: 'points *1000'
+        actions:
+          - 'take-points: 1000'
+          - 'Console: give %player_name% 4524 1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  N:
+    update: 1
+    display:
+      material: 
+      - '5517'
+      name:
+      - '&c◆ &d证章护符&f[&a&l购买&f] &c◆'
+      lore:
+      - ''
+      - '&7[&d左键&7]&a消费 &e&n2000&7 &c钻石&a购买'
+    actions:
+      left:
+        condition: 'points *2000'
+        actions:
+          - 'take-points: 2000'
+          - 'Console: give %player_name% 5517 1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  O:
+    update: 1
+    display:
+      material: 
+      - '<skull:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTZlNDYwZTk2Zjc4NjY1OTU3ODdlNjE4N2Q5OTBhYjNlY2I4ZWMxNGRkODk0ZGNmNGNjYTBhMWU5YTZjMWZiIn19fQ==>'
+      name:
+      - '&c◆ &d幸运方块&f[&a&l购买&f] &c◆'
+      lore:
+      - ''
+      - '&7[&d左键&7]&a消费 &e&n680&7 &c钻石&a购买'
+    actions:
+      left:
+        condition: 'points *680'
+        actions:
+          - 'take-points: 680'
+          - 'Console: lucky give %player_name% lucky1 1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  P:
+    update: 1
+    display:
+      material: 
+      - '5665'
+      name:
+      - '&c◆ &d钛晶宝石&f[&a&l购买&f] &c◆'
+      lore:
+      - ''
+      - '&7[&d左键&7]&e&n消费 &f&n10000&7&e&n金币购买'
+      - ''
+      - '&7[&e提示&7]&b&n能检测精灵钛晶属性，携带对应钛晶珠'
+    actions:
+      left:
+        condition: 'money *10000'
+        actions:
+          - 'take-money: 10000'
+          - 'Console: give %player_name% 5665 1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  Q:
+    update: 1
+    display:
+      material: 
+      - '5189'
+      name:
+      - '&c◆ &6高级战令&f[&a&l购买&f] &c◆'
+      lore:
+      - ''
+      - '&7[&d左键&7]&a消费 &e&n3880&7 &c钻石&a购买'
+      - ''
+    actions:
+      left:
+        condition: 'points *3880'
+        actions:
+          - 'take-points: 3880'
+          - 'Console: txz addvip %player_name% false'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  R:
+    update: 1
+    display:
+      material: 
+      - '4666'
+      name:
+      - '&c◆ &d学习装置&f[&a&l购买&f] &c◆'
+      lore:
+      - ''
+      - '&7[&d左键&7]&a消费 &e&n880&7 &c钻石&a购买'
+      - ''
+      - '&7[&e提示&7]&b&n可获得双倍经验加成'
+    actions:
+      left:
+        condition: 'points *880'
+        actions:
+          - 'take-points: 880'
+          - 'Console: give %player_name% 4666 1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  S:
+    update: 1
+    display:
+      material: 
+      - '4670'
+      name:
+      - '&c◆ &d强制锻炼器&f[&a&l购买&f] &c◆'
+      lore:
+      - ''
+      - '&7[&d左键&7]&a消费 &e&n680&7 &c钻石&a购买'
+      - ''
+      - '&7[&e提示&7]&b&n可获得双倍努力值'
+    actions:
+      left:
+        condition: 'points *680'
+        actions:
+          - 'take-points: 680'
+          - 'Console: give %player_name% 4670 1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  T:
+    update: 1
+    display:
+      material: 
+      - '4664'
+      name:
+      - '&c◆ &d不变之石&f[&a&l购买&f] &c◆'
+      lore:
+      - ''
+      - '&7[&d左键&7]&a消费 &e&n1280&7 &c钻石&a购买'
+      - ''
+      - '&7[&e提示&7]&b&n可获得双倍努力值'
+    actions:
+      left:
+        condition: 'points *1280'
+        actions:
+          - 'take-points: 1280'
+          - 'Console: give %player_name% 4664 1'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+#出售内容----------------------------------
+
+
+
+
+
+
+
+#返回菜单----------------------------------
+  '#':
+    display:
+      mats: 'FEATHER'
+      name: "&b上一页"
+    actions:
+      all: 
+        - 'open:  '
+  '@':
+    display:
+      mats: 'FEATHER'
+      name: "&b下一页"
+    actions:
+      all: 
+        - 'open: 道具商城2'
+#返回菜单----------------------------------
+
+
+

@@ -1,0 +1,54 @@
+离梦市:
+  inWhich: spawn
+  loc1: spawn,-271,31,-365
+  loc2: spawn,-602,241,57
+  type: NORMAL_DOMAIN
+  height: -1
+  radius: -1
+拳斗市:
+  inWhich: spawn
+  loc1: spawn,-485,33,364
+  loc2: spawn,-147,116,153
+  type: NORMAL_DOMAIN
+  height: -1
+  radius: -1
+星光市:
+  inWhich: spawn
+  loc1: spawn,-41,204,106
+  loc2: spawn,262,37,399
+  type: NORMAL_DOMAIN
+  height: -1
+  radius: -1
+温泉:
+  inWhich: spawn
+  loc1: spawn,131,253,102
+  loc2: spawn,200,23,30
+  type: NORMAL_DOMAIN
+  height: -1
+  radius: -1
+融火市:
+  inWhich: spawn
+  loc1: spawn,249,140,18
+  loc2: spawn,319,201,-47
+  type: NORMAL_DOMAIN
+  height: -1
+  radius: -1
+翠绿市:
+  inWhich: spawn
+  loc1: spawn,-65,244,-146
+  loc2: spawn,-170,158,27
+  type: NORMAL_DOMAIN
+  height: -1
+  radius: -1
+天龙镇:
+  inWhich: spawn
+  loc1: spawn,-137,217,43
+  loc2: spawn,-249,144,132
+  type: NORMAL_DOMAIN
+  height: -1
+  radius: -1
+静海市:
+  inWhich: f1
+  type: WORLD_DOMAIN
+  height: -1
+  radius: -1

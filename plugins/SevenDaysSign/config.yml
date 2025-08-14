@@ -1,0 +1,43 @@
+
+#是否开启数据库存储? 会将玩家的已签到天数放置到数据库
+databaseEnable: false
+
+#数据库
+database:
+  host: localhost
+  port: 3306
+  root: root
+  password: root
+  database: username
+
+#插件变量
+# %sds_day%
+#指明当前玩家已经签到了几天
+#奖励设置
+#支持多条指令
+#指令支持papi
+#开头三种写法 console代表后台执行;op代表op执行;player代表玩家自己执行
+#以;隔开
+#1代表第一天的奖励
+rewards:
+  1:
+    - 'op;pcard %player_name% 5665 1'
+  2:
+    - 'op;pcard %player_name% evs 5'
+  3:
+    - 'op;pcard %player_name% clean_evs 1'
+  4:
+    - 'op;pokemc growthcard %player_name%'
+  5:
+    - 'op;pokemc gendercard %player_name%'
+  6:
+    - 'op;pokemc naturecard %player_name%'
+  7:
+    - 'op;give %player_name% 5283 1'
+
+
+#指令
+# /sds reload-->重载插件
+# /sds open 玩家名-->为玩家打开签到界面
+# /sds reset 玩家名 数值-->为指定玩家重置已签到天数至指定值
+# /sds change 玩家名 数值-->更改指定玩家的已签到天数为(当前值+数值)

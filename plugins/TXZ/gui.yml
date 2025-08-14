@@ -1,0 +1,112 @@
+# 界面标题
+title: "&6&LPIXEL&E&LMON"
+# 界面大小
+size: 54
+# 无奖励时的槽位物品
+display:
+  type: STAINED_GLASS_PANE
+  data: 6
+  lore: []
+  name: "&c无"
+# 领取后的槽位物品设定
+get:
+  enable: true
+  type: BARRIER
+  data: 0
+# 槽位设定
+rewardSlot:
+  # 普通奖励
+  default:
+    - "10"
+    - "11"
+    - "12"
+    - "13"
+    - "14"
+    - "15"
+    - "16"
+  # 会员奖励
+  vip:
+    - "28"
+    - "29"
+    - "30"
+    - "31"
+    - "32"
+    - "33"
+    - "34"
+# 界面物品设定
+items:
+  fg:
+    type: STAINED_GLASS_PANE
+    name: "&f"
+    data: 15
+    lore: []
+    slots:
+      - 0
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+      - 36
+      - 37
+      - 38
+      - 39
+      - 40
+      - 41
+      - 42
+      - 43
+      - 44
+  fg1:
+    type: STAINED_GLASS_PANE
+    name: "&f"
+    data: 0
+    lore: []
+    slots:
+      - "9"
+      - "17"
+      - "27"
+      - "35"
+  fg2:
+    type: END_CRYSTAL
+    name: "&b† &a下方为通行证会员栏 &b†"
+    data: 0
+    lore: []
+    slots:
+      - "18"
+      - "19"
+      - "20"
+      - "21"
+      - "22"
+      - "23"
+      - "24"
+      - "25"
+      - "26"
+  up:
+    type: PAPER
+    data: 0
+    name: "&2上一页"
+    lore: []
+    slot: 45
+    action: up
+  info:
+    type: SKULL_ITEM
+    data: 3
+    name: "&b我的通行证信息"
+    lore:
+      - " "
+      - " &d⊱ &a个人信息: "
+      - " &f ▣ &e通行证等级: &f%level% "
+      - " &f ▣ &e升级所需: &f%exp% "
+      - " &f ▣ &e通行证会员: &f%vip% "
+      - "  "
+    slot: 49
+    action: info
+  down:
+    type: PAPER
+    data: 0
+    name: "&2下一页"
+    slot: 53
+    action: down

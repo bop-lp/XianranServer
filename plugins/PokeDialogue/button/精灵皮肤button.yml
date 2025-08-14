@@ -1,0 +1,5 @@
+name: 精灵皮肤button
+text: 搜索
+commands:
+- op:poketexture serch
+permission: ''

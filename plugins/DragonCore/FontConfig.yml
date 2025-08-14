@@ -1,0 +1,258 @@
+# 该文件用于替换 某个字 为 图片pn
+#
+
+# 多个字则每个字都会显示成马儿.gif
+ル:
+  path: "icon/急冻鸟球.png"
+  width: 10
+  height: 10
+  # 如果开启了这个设置,则只有当文本为 §傻 时才会替换为图片
+  #color: true
+煜:
+  path: "icon/npc.png"
+  width: 23
+  height: 9
+パ:
+  path: "icon/宝可梦背包.png"
+  width: 9
+  height: 9
+囕:
+  path: "icon/暴飞龙2.png"
+  width: 9
+  height: 9
+嚹:
+  path: "icon/psc.png"
+  width: 9
+  height: 9
+嬍:
+  path: "https://image.lolimi.cn/2025/08/13/689c27917d672.png"
+  width: 10
+  height: 10
+嬎:
+  path: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  width: 10
+  height: 10
+嬏:
+  path: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  width: 10
+  height: 10
+嬐:
+  path: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  width: 10
+  height: 10
+嬑:
+  path: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  width: 10
+  height: 10
+嬒:
+  path: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  width: 10
+  height: 10
+嬓:
+  path: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  width: 10
+  height: 10
+嬔:
+  path: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  width: 10
+  height: 10
+嬕:
+  path: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  width: 10
+  height: 10
+嬖:
+  path: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  width: 10
+  height: 10
+嬗:
+  path: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  width: 10
+  height: 10
+嬘:
+  path: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  width: 10
+  height: 10
+嫱:
+  path: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  width: 10
+  height: 10
+嬚:
+  path: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  width: 10
+  height: 10
+嬛:
+  path: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  width: 10
+  height: 10
+嬜:
+  path: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  width: 10
+  height: 10
+嬞:
+  path: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  width: 10
+  height: 10
+嬟:
+  path: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  width: 10
+  height: 10
+嬠:
+  path: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  width: 10
+  height: 10
+嬢:
+  path: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  width: 10
+  height: 10
+嬣:
+  path: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  width: 10
+  height: 10
+嬥:
+  path: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  width: 10
+  height: 10
+嬦:
+  path: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  width: 10
+  height: 10
+嬧:
+  path: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  width: 10
+  height: 10
+嬨:
+  path: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  width: 10
+  height: 10
+嬩:
+  path: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  width: 10
+  height: 10
+嬫:
+  path: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  width: 10
+  height: 10
+嬮:
+  path: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  width: 10
+  height: 10
+廛:
+  path: "icon/头像1.png"
+  width: 71
+  height: 71
+廜:
+  path: "icon/头像2.png"
+  width: 71
+  height: 71
+廞:
+  path: "icon/头像3.png"
+  width: 71
+  height: 71
+廤:
+  path: "icon/头像4.png"
+  width: 71
+  height: 71
+廥:
+  path: "icon/头像5.png"
+  width: 71
+  height: 71
+廭:
+  path: "icon/头像6.png"
+  width: 71
+  height: 71
+韎:
+  path: "icon/头像7.png"
+  width: 71
+  height: 71
+齵:
+  path: "icon/头像8.png"
+  width: 71
+  height: 71
+灄:
+  path: "icon/头像9.png"
+  width: 71
+  height: 71
+奰:
+  path: "icon/头像10.png"
+  width: 71
+  height: 71
+嚿:
+  path: "icon/icon_vip0.png"
+  width: 9
+  height: 9
+狝:
+  path: "icon/icon_vip1.png"
+  width: 9
+  height: 9
+獯:
+  path: "icon/icon_vip2.png"
+  width: 9
+  height: 9
+獱:
+  path: "icon/icon_vip3.png"
+  width: 9
+  height: 9
+獳:
+  path: "icon/icon_vip4.png"
+  width: 9
+  height: 9
+獶:
+  path: "icon/icon_vip5.png"
+  width: 9
+  height: 9
+獹:
+  path: "icon/icon_vip6.png"
+  width: 9
+  height: 9
+獽:
+  path: "icon/icon_vip7.png"
+  width: 9
+  height: 9
+獿:
+  path: "icon/icon_vip8.png"
+  width: 9
+  height: 9
+玁:
+  path: "icon/icon_vip9.png"
+  width: 9
+  height: 9
+巗:
+  path: "icon/3.png"
+  width: 34
+  height: 8
+巘:
+  path: "icon/4.png"
+  width: 34
+  height: 8
+欉:
+  path: "icon/bj2.jpg"
+  width: 150
+  height: 80
+◈:
+  path: "icon/19.png"
+  width: 184
+  height: 9
+瘗:
+  path: "icon/急冻鸟球.png"
+  width: 10
+  height: 10
+齾:
+  path: "icon/杰尼龟像素画.png"
+  width: 10
+  height: 10
+糣:
+  path: "icon/超梦.png"
+  width: 10
+  height: 10
+禗:
+  path: "icon/润水鸭.png"
+  width: 10
+  height: 10
+糣:
+  path: "icon/超梦.png"
+  width: 10
+  height: 10
+珷:
+  path: "icon/新叶喵.png"
+  width: 10
+  height: 7

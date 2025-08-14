@@ -1,0 +1,48 @@
+# Messages File BankPlus
+#
+# Made by Pulsi_
+# Placeholders
+# %amount% -> Raw Number
+# %amount_formatted% -> Number Formatted
+# %amount_formatted_long% -> Number formatted without "."
+# %player_name% -> Returns the player name based on the action
+# System
+Reload: "&e[银行系统]： &aPlugin reloaded!"
+Error: "&e[银行系统]： &c发生了一些错误..."
+Unknown-Command: "&e[银行系统]： &c未知命令!"
+Interest-Restarted: "&e[银行系统]： &重新启动!"
+Interest-Disabled: "&e[银行系统]： &c你不能使用!"
+Interest-Usage: "&e[银行系统]： &a使用: /bank interest restart 重置利息冷却时间"
+# Error
+Specify-Number: "&e[银行系统]： &c请指定一个数字!"
+Specify-Player: "&e[银行系统]： &c请指定一个玩家!"
+Not-Player: "&e[银行系统]： &你不是一个玩家!"
+Invalid-Number: "&e[银行系统]： &c请选择一个有效的数字!"
+Insufficient-Money-Withdraw: "&e[银行系统]： &c你没有足够的钱取款!"
+Insufficient-Money-Deposit: "&e[银行系统]： &c你没有足够的钱存款!"
+No-Permission: "&e[银行系统]： &c你没有权限!"
+Cannot-Deposit-Anymore: "&e[银行系统]： &c你不能再存钱了!"
+Cannot-Use-Bank-Here: "&e[银行系统]： &c对不起，这个地图不能使用银行!"
+# Plugin
+Personal-Bank: "&e[银行系统]： &a你银行账户里有 &f%amount% 元."
+Success-Withdraw: "&e[银行系统]： &a成功取款 账户余额: &f%amount% 元!"
+Success-Deposit: "&e[银行系统]： &a成功存款 账户余额: &f%amount% 元!"
+Bank-Others: "&e[银行系统]： &f%player_name% &a在银行里有 &f%amount% 元!"
+Set-Message: "&e[银行系统]： &a你已将 &f%player_name%'s &a银行账户余额设置为&f%amount%&a!"
+Add-Message: "&e[银行系统]： &a你添加 &f%amount% 元 &a到 &f%player_name%'的 &a银行账户!"
+Remove-Message: "&e[银行系统]： &a你已移除 &f%amount% 元 &a从 &f%player_name%'的 &a银行账户!"
+Title-Custom-Amount:
+  Enabled: true
+  Title-Deposit: "&f聊天框输入存款的&a金额  &f, 不加/，必须纯数字"
+  Title-Withdraw: "&f聊天框输入取款的&a金额  &f, 不加/，必须纯数字"
+Interest-Broadcast:
+  Enabled: true
+  Message: "&e[银行系统]： &a你的账户收到 &f%amount% 元 &a利息!"
+  No-Money: "&e[银行系统]： &a抱歉, 你收到了 0 元 利息,请在银行账号存款，以获得高利息！"
+Help-Message:
+  - "&e[银行系统]： &a帮助页面"
+  - "&a/bank deposit <amount> &7存款."
+  - "&a/bank withdraw <amount> &7取款."
+  - "&a/bank view <player> &7查看玩家账户余额."
+  - "&7bank银行"
+  - "&a你的理财助手!"

@@ -1,0 +1,5 @@
+name: 在线奖励button
+text: 打开
+commands:
+- op:or open
+permission: ''

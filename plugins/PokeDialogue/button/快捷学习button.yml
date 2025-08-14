@@ -1,0 +1,5 @@
+name: 快捷学习button
+text: 打开
+commands:
+- op:pcr open
+permission: ''

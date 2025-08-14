@@ -1,0 +1,98 @@
+# 对战容器设定
+# 是否开启排位赛
+enable: true
+# 排位类型名
+name: "单打对战塔规则"
+# 对战时允许执行的命令
+allow-commands:
+  - "/endbattle"
+# 加入对战所需权限
+need-permission: []
+# 基础规则
+rule:
+  # 等级上限
+  level-cap: 50
+  # 战斗类型: Single = 单打
+  battle-type: Single
+  # 队伍上限
+  num-pokemon: 3
+  # 队伍最少精灵数
+  need-pokemon: 3
+  # 回合时间
+  turn-time: 60
+  # 队伍选择时间
+  select-time: 30
+  # 队伍预览
+  team-view: true
+  # 临时提升至等级上限等级
+  raise-to-cap: false
+  # 临时治疗, 战斗结束变回战斗前的血量
+  full-heal: false
+  # 等级制度, 全部: Unrestricted, OU, UU, RU, NU, PU, 区分大小写
+  tier: OU
+  # 对战规则, 跟原版一致
+  clauses:
+    - "Clauses"
+    - "bag"
+    - "item"
+    - "pokemon"
+    - "sleep"
+    - "shadowtag"
+    - "ohko"
+  battle_clause: "对战塔限制.yml"
+  # 是否启用 2vs2
+  2vs2: false
+# 设置
+option:
+  # 最少需要多少人才开始匹配, 如果你是 2vs2 模式, 最低请设置为 4 人, 否则可能会出现错误
+  min: 2
+  # 匹配队列上限
+  max: 50
+  # 排位赛冷却时间
+  delay: 30
+  # 开启排位赛的世界
+  enable-world: "spawn"
+  # 必须多少人在线才能开启排位赛
+  need-online: 2
+# 排位开启时间段
+date: "00:00-24:00"
+# 胜利增加分 / 失败减少分
+point-change:
+  add: 5
+  del: 8
+# 胜败执行命令
+battle-commands:
+  win:
+    - "eco give %player% 200"
+    - "broadcast &f恭喜训练家 &a%player% &f在排位赛中获胜."
+  lose: []
+# 每日最多可打多少场
+dayLimit: 50
+# 禁用的精灵
+black-list:
+  black-list:
+  - "Mega Kangaskhan"
+  - "Mega Gengar"
+  - "Mega Lucario"
+  - "Mega Scizor"
+# 分差达到多少限制加的分数
+point-limit:
+  100: 10
+  200: 7
+  300: 5
+  400: 3
+  500: 1
+# 每日首胜首败奖励, 如果想每个容器都不一样的每日奖励就修改 key 不重复即可
+day-rewards:
+  win:
+    key: day_win
+    commands:
+      - "p give %player% 30"
+      - "eco give %player% 500"
+      - "broadcast &f玩家家 &a%player% &f在排位赛中拿下每日首胜"
+  lose:
+    key: day_lose
+    commands:
+      - "p give %player% 15"
+      - "eco give %player% 200"
+      - "broadcast &f训练家 &a%player% &f在排位赛中拿下每日首败"

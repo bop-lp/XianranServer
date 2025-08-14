@@ -1,0 +1,181 @@
+
+Title:
+  - '&f<&e&l精灵排位&f>'
+
+Layout:
+    - '####`me`####'
+    - '#`排行榜`#`1` `2`' 
+    - '# #    '
+    - '#`段位奖励`#`3` `5` `4`' 
+    - '####+####'
+    
+Events:
+  Open:
+    - 'sound: BLOCK_CHEST_OPEN-0.1-0'
+  Close:
+    - 'sound: BLOCK_CHEST_CLOSE-0.1-0'
+
+Button:
+  '#':
+    update: 1
+    display:
+      material: '160:7'
+      shiny: true
+      name: '&c&l我是分隔板呀！'
+      lore:
+      - '欢迎 %player_name% 欢迎回来'
+  '+':
+    update: 20
+    display:
+      material: 'FEATHER'
+      name:
+        - '&f「&a返回菜单&f」'
+    actions:
+      all: 
+        - 'op: pi' 
+  'me':
+    update: 1
+    display:
+      material: '<skull:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjg4YTUzNDQ4NGJiN2IxZDQwNjgwZTE3ZTkxODliZmVjNDNhYmRkMWMxNWVmZjM2ZDFkYTZiMGU0YzUwZmE4NSJ9fX0=>'
+      name: '&f「&c&l我的信息&f」'
+      lore:
+        - '&7&m        &7「&f介绍&7」&m        '
+        - ''
+        - '&b▣ &6当前段位: &e%pmp_prefix% &b▣ '
+        - ''
+        - '&b▣ &d当前积分: &a%pmp_points% &b▣ '
+        - ''
+        - '&b▣ &6当前胜场: &e%pmp_win% &b▣ '
+        - ''
+        - '&b▣ &d当前败场: &a%pmp_lose% &b▣ '
+        - ''
+    actions:
+      all:
+        - 'close'
+  '排行榜':
+    update: 1
+    display:
+      material: 'SIGN'
+      name: '&f「&c&l排行榜&f」'
+      lore:
+        - '&7&m        &7「&f介绍&7」&m        '
+        - ''
+        - '&b▣ &6第一名: &e%pmp_tn0% &b▣ '
+        - ''
+        - '&b▣ &d第二名: &a%pmp_tn1%&b▣ '
+        - ''
+        - '&b▣ &6第三名: &e%pmp_tn2% &b▣ '
+        - ''
+        - '&b▣ &d第四名: &a%pmp_tn3% &b▣ '
+        - ''
+        - '&b▣ &6第五名: &e%pmp_tn4% &b▣ '
+        - ''
+        - '&b▣ &d第六名: &a%pmp_tn5% &b▣ '
+        - ''
+        - '&b▣ &6第七名: &e%pmp_tn6% &b▣ '
+        - ''
+        - '&b▣ &d第八名: &a%pmp_tn7% &b▣ '
+        - ''
+        - '&b▣ &6第九名: &e%pmp_tn8% &b▣ '
+        - ''
+        - '&b▣ &d第十名: &a%pmp_tn9% &b▣ '
+    actions:
+      all:
+        - 'close'
+  段位奖励:
+    update: 1
+    display:
+      material: '<skull:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzZkZjQ3YzMwYjFlM2RiNTJlNDFmNWVlYjgwNmM2OWZlZjgwNTk1NTBlOGY1N2IwYTgzYjIyNjBhNjZkOTI3ZSJ9fX0=>'
+      name: '&f「&d&l段位奖励&f」'
+      lore:
+        - '&7&m        &7「&f介绍&7」&m        '
+        - ''
+        - '&b▣ &6达到规定段位可领取段位奖励 &b▣ '
+        - ''
+        - '&b▣ &c排位赛每日首胜/败皆可获得钻石 &b▣ '
+    actions:
+     all:
+        - 'open: 段位礼包' 
+  4:
+    update: 1
+    display:
+      material: '<skull:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzExZGU5NmMzZTdiNTJmYTVlNGM3OTRiNGJlMTRhMDVmYzY3Njk0Y2E1ZWZmOWM5ZWI4YmFhYzY3MmQyMWMwOSJ9fX0=>'
+      name: '&f「&d单打同心同乐&f」'
+      lore:
+        - '&7&m        &7「&f介绍&7」&m        '
+        - ''
+        - '&b▣ &63v3模式 &b▣ '
+        - ''
+        - '&b▣ &e玩家1v1 &b▣ '
+        - ''
+        - '&b▣ &c&n同心同乐规则 &b▣ '
+    actions:
+      all:
+        - 'op: pmp join ConcentricX' 
+  1:
+    update: 1
+    display:
+      material: '<skull:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODQxYTFhNGRlNzZhNDBlODE3OGZlMWRmZWYxZmNlMmMzZWI2ZGY1ZTk3ODM1ZWNkMmI5NGFkYzVjOGFhN2MwZCJ9fX0=>'
+      name: '&f「&d单打对战塔规则&f」'
+      lore:
+        - '&7&m        &7「&f介绍&7」&m        '
+        - ''
+        - '&b▣ &63v3模式 &b▣ '
+        - ''
+        - '&b▣ &e玩家1v1 &b▣ '
+        - ''
+        - '&b▣ &c&n O U 规则 &b▣ '
+    actions:
+      all:
+        - 'op: pmp join OU' 
+  2:
+    update: 1
+    display:
+      material: '<skull:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTMzZTc0OTU1ODM0NDlkZTBmMzRiY2MxOTM5MjhjZjEyYjNhM2Q4MjU0YmQxYzc1NjM2OGZhNmRkZmNiZTg5YyJ9fX0=>'
+      name: '&f「&d单打无限制规则&f」'
+      lore:
+        - '&7&m        &7「&f介绍&7」&m        '
+        - ''
+        - '&b▣ &66v6模式 &b▣ '
+        - ''
+        - '&b▣ &e玩家1v1 &b▣ '
+        - ''
+        - '&b▣ &c&n无限制规则 &b▣ '
+    actions:
+      all:
+        - 'op: pmp join Unlimited' 
+  3:
+    update: 1
+    display:
+      material: '<skull:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2M2NjE4NGEwMGQwOGFlZjEzMjQ5NTM5ZjllNGM4NDc5MjU0MWY4YWJkMzY3MjA4ODQ1ZDc3ZjhiYzIzNGU2NSJ9fX0=>'
+      name: '&f「&d双打传说峰会&f」'
+      lore:
+        - '&7&m        &7「&f介绍&7」&m        '
+        - ''
+        - '&b▣ &63v3模式 &b▣ '
+        - ''
+        - '&b▣ &e玩家2v2 &b▣ '
+        - ''
+        - '&b▣ &c&n全神兽规则 &b▣ '
+    actions:
+      all:
+        - 'op: pmp join Legend' 
+
+  5:
+    update: 1
+    display:
+      material: '<skull:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDI2ZWJiZTU3NjlhZTE1MjRhM2QzMDkxOTg0YTUzNGRhMDQ5NTZjMDg5ZDE0NmVjYWI2ZjJkOTMwNGZiNjE3In19fQ==>'
+      name: '&f「&d单打普通规则&f」'
+      lore:
+        - '&7&m        &7「&f介绍&7」&m        '
+        - ''
+        - '&b▣ &66v6模式 &b▣ '
+        - ''
+        - '&b▣ &e玩家1v1 &b▣ '
+        - ''
+        - '&b▣ &c&n普通规则 &b▣ '
+    actions:
+      all:
+        - 'op: pmp join Ordinary' 
+  
+  

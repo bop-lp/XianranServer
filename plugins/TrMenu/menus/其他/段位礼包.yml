@@ -1,0 +1,148 @@
+Title:
+  - '&f<&e&l排位礼包&f>'
+
+Layout:
+  - - '####`告示`####'
+    - ' `白银` `黄金` `铂金` `点券`'
+    - '    `王者`   '
+    - '####+####'
+
+
+Bindings:
+  Commands:
+    - 'csxt'
+    
+Events:
+  Open:
+    - 'sound: BLOCK_CHEST_OPEN-0.1-0'
+  Close:
+    - 'sound: BLOCK_CHEST_CLOSE-0.1-0'
+
+Button:
+  '#':
+    update: 1
+    display:
+      material: '160:7'
+      name: '&c&l我是分隔板呀！'
+      lore:
+      - '欢迎 %player_name% 欢迎回来'
+  
+  '+':
+    update: 20
+    display:
+      material: 'FEATHER'
+      name:
+        - '&f「&a返回&f」'
+    actions:
+      all: 
+        - 'open: 排位菜单 '
+  告示:
+    update: 1
+    display:
+      material: '323'
+      name: '&f「&d&l提示&f」'
+      lore:
+        - '&7&m        &7「&f介绍&7」&m        '
+        - ''
+        - '&b▣ &6每日首胜/首败皆可获得钻石&b▣ '
+        - ''
+        - '&b▣ &c到达段位后自动发放 &b▣ '
+    actions:
+      left:
+        - 'close'
+  白银:
+    update: 1
+    display:
+      material: '<skull:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTY3Y2M1MzBjYzg1YjE2MDNlNzk5MzY3NDE0NmU4MjEyMGJjNWE0MTIzZWZlYjE0NTI0OWE3YmZlYjE3M2QyZCJ9fX0=>'
+      name: '&f「&e✰&f训练家&f」'
+      lore:
+        - '&7&m        &7「&f内容&7」&m        '
+        - ''
+        - '&b▣ &6糖果x10 &b▣ '
+        - '&b▣ &e青铜喷雾x10 &b▣ '
+        - '&b▣ &aPP回复剂x30&b▣ '
+        - '&b▣ &d伤药x30&b▣ '
+        - '&b▣ &c幸运方块x5&b▣ '
+        - ''
+    actions:
+      left:
+        - 'close'
+  黄金:
+    update: 1
+    display:
+      material: '<skull:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODRmZmEwZmRlMmVmM2I3Y2RmZjY0MjFkYmJkZGJlMzI5NjVjYmJlMWY3YjhkYTE5MjE4MmQ0MGI4NmQyZDk1YyJ9fX0=>'
+      name: '&f「&e✰✰&f训练家&f」'
+      lore:
+        - '&7&m        &7「&f内容&7」&m        '
+        - ''
+        - '&b▣ &6糖果x10 &b▣ '
+        - '&b▣ &a幸运方块x5 &b▣ '
+        - '&b▣ &e青铜喷雾x10 &b▣ '
+        - '&b▣ &aPP回复剂x30&b▣ '
+        - '&b▣ &d伤药x30&b▣ '
+        - '&b▣ &c钻石x200&b▣ '
+        - ''
+    actions:
+      left:
+        - 'close'
+  铂金:
+    update: 1
+    display:
+      material: '<skull:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjViNWE5OTU5Y2MyZGU0MzIwMzA0ZThlMGEyNmFhZWRkMTFmYjc5YjZhNjliMmRlOGI4OWRjZWMyZDgwZWIxZCJ9fX0=>'
+      name: '&f「&e✰✰✰&f训练家&f」'
+      lore:
+        - '&7&m        &7「&f内容&7」&m        '
+        - ''
+        - '&b▣ &6糖果x10 &b▣ '
+        - '&b▣ &a幸运方块x5 &b▣ '
+        - '&b▣ &d精灵薄荷x2 &b▣ '
+        - '&b▣ &e青铜喷雾x10 &b▣ '
+        - '&b▣ &aPP回复剂x30&b▣ '
+        - '&b▣ &d伤药x30&b▣ '
+        - '&b▣ &c大师球x1&b▣ '
+        - ''
+    actions:
+      left:
+        - 'close'
+  点券:
+    update: 1
+    display:
+      material: '<skull:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTkwYzVjNDY1YmMzYjhlNWViZjYwMzQyZmExZTllY2NiMTI1NjNjNWZmMDVhYmI3YTY0MzE1OTQ3ODE1MDAwMiJ9fX0=>'
+      name: '&f「&e✰✰✰✰&f训练家&f」'
+      lore:
+        - '&7&m        &7「&f内容&7」&m        '
+        - ''
+        - '&b▣ &6糖果x10 &b▣ '
+        - '&b▣ &a幸运方块x5 &b▣ '
+        - '&b▣ &d特性胶囊x2 &b▣ '
+        - '&b▣ &6特性膏药x2 &b▣ '
+        - '&b▣ &e青铜喷雾x10 &b▣ '
+        - '&b▣ &aPP回复剂x30&b▣ '
+        - '&b▣ &d伤药x30&b▣ '
+        - '&b▣ &c金色王冠x2&b▣ '
+        - ''
+    actions:
+      left:
+        - 'close'
+  王者:
+    update: 1
+    display:
+      material: '<skull:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDVhNGI0YWIzYzAwN2M1YWZkYmJmMjA5ZDVkZDEyMDI2YWE3ODBmOGM0OTVkMWQ3ZDFhN2M2OTVkYmM4ZTRhIn19fQ==>'
+      name: '&7[&6最&e强&b王&c者&7]'
+      lore:
+         name: '&f「&e✰✰✰✰✰&f训练家&f」'
+      lore:
+        - '&7&m        &7「&f内容&7」&m        '
+        - ''
+        - '&b▣ &6糖果x10 &b▣ '
+        - '&b▣ &a幸运方块x5 &b▣ '
+        - '&b▣ &e青铜喷雾x10 &b▣ '
+        - '&b▣ &aPP回复剂x30&b▣ '
+        - '&b▣ &d伤药x30&b▣ '
+        - '&b▣ &c钻石x1500&b▣ '
+        - ''
+    actions:
+      left:
+        - 'close'
+ 
+  

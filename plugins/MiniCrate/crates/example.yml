@@ -1,0 +1,195 @@
+# 抽奖标题
+title: "&8幸运奖池"
+# 界面大小
+size: 54
+# 消耗货币类型, VAULT, NY_ECONOMY, PLAYER_POINTS
+pay-type: PLAYER_POINTS
+# NyEconomy 货币名
+vault-name: "星币"
+# 是否允许货币
+allow-eco: true
+# 抽取价格
+price:
+  one: 10
+  five: 450
+# 抵用券物品名
+coupon-name: "&b这是一个抵用券"
+# 奖励列表, 格式: 奖励//槽位下标//几率
+rewards:
+  - "ms1//0//0.1"
+  - "ms2//1//1"
+  - "ms3//2//0.8"
+  - "ms4//3//0.2"
+  - "ms5//4//0.8"
+  - "ms6//5//0.3"
+  - "ms7//6//0.6"
+  - "ms8//7//0.4"
+  - "ms9//8//0.3"
+# 抽奖最终奖励设定
+finally:
+  # 最终奖励
+  reward: "ms1"
+  # 达到此幸运值将重置幸运值且给予最终奖励
+  count: 100
+  # 每次抽取增加的幸运值
+  each-count: 1
+  # 每次抽取提高多少几率
+  each-chance: 0.01
+  # 抽中终极奖励重置幸运值
+  reset-reward: false
+# 槽位列表
+reward-slots:
+  - "10"
+  - "11"
+  - "12"
+  - "13"
+  - "14"
+  - "15"
+  - "16"
+  - "25"
+  - "34"
+# 次数奖励设定
+count-rewards:
+  c-10:
+    type: ENDER_CHEST
+    amount: 1
+    data: 0
+    name: "&b抽取 10 次奖励"
+    lore: []
+    slot: 46
+    count: 10
+    nbt: []
+    commands:
+      - "broadcast 玩家 %player% 抽取幸运奖池达到 10 次了."
+  c-30:
+    type: ENDER_CHEST
+    amount: 1
+    data: 0
+    name: "&b抽取 30 次奖励"
+    lore: []
+    slot: 47
+    count: 30
+    commands:
+      - "broadcast 玩家 %player% 抽取幸运奖池达到 30 次了."
+  c-50:
+    type: ENDER_CHEST
+    amount: 1
+    data: 0
+    name: "&b抽取 50 次奖励"
+    lore: []
+    slot: 48
+    count: 50
+    commands:
+      - "broadcast 玩家 %player% 抽取幸运奖池达到 50 次了."
+  c-70:
+    type: ENDER_CHEST
+    amount: 1
+    data: 0
+    name: "&b抽取 70 次奖励"
+    lore: []
+    slot: 49
+    count: 70
+    commands:
+      - "broadcast 玩家 %player% 抽取幸运奖池达到 70 次了."
+  c-100:
+    type: ENDER_CHEST
+    amount: 1
+    data: 0
+    name: "&b抽取 100 次奖励"
+    lore: []
+    slot: 50
+    count: 100
+    commands:
+      - "broadcast 玩家 %player% 抽取幸运奖池达到 100 次了."
+  c-150:
+    type: ENDER_CHEST
+    amount: 1
+    data: 0
+    name: "&b抽取 150 次奖励"
+    lore: []
+    slot: 51
+    count: 150
+    commands:
+      - "broadcast 玩家 %player% 抽取幸运奖池达到 150 次了."
+  c-200:
+    type: ENDER_CHEST
+    amount: 1
+    data: 0
+    name: "&b抽取 200 次奖励"
+    lore: []
+    slot: 52
+    count: 200
+    commands:
+      - "broadcast 玩家 %player% 抽取幸运奖池达到 200 次了."
+# Gui 物品设置
+items:
+  # 单次抽奖
+  one:
+    type: STAINED_GLASS_PANE
+    amount: 1
+    data: 3
+    name: "&b抽一次"
+    lore:
+      - "&e消耗 &f10000 &e金币"
+    slot: 21
+    action: one
+  # 五次抽奖
+  five:
+    type: STAINED_GLASS_PANE
+    amount: 1
+    data: 2
+    name: "&c抽五次"
+    lore:
+      - "&e消耗 &f45000 &e金币"
+    slot: 23
+    action: five
+  # 个人奖池信息
+  info:
+    type: SIGN
+    amount: 1
+    data: 0
+    name: "&a奖池信息"
+    lore:
+      - " "
+      - " &f每次抽取会增加幸运值, 提高极品奖励几率 "
+      - " &d%player_name% &f当前幸运值 &d%mnc_example_count% &f点 "
+      - " &f抽取次数达到 &d100 &f次, 必中极品奖励 "
+      - " &f抽取达到指定次数可领取对应奖励, 每周一重置"
+      - " "
+    slot: 22
+  # 分割
+  fg:
+    type: STAINED_GLASS_PANE
+    amount: 1
+    data: 15
+    name: "&f"
+    lore: []
+    slots:
+      - 0
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+      - 9
+      - 17
+      - 18
+      - 20
+      - 24
+      - 26
+      - 27
+      - 35
+      - 36
+      - 37
+      - 38
+      - 39
+      - 40
+      - 41
+      - 42
+      - 43
+      - 44
+      - 45
+      - 53

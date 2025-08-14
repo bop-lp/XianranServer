@@ -1,0 +1,7 @@
+default: []
+vip: []
+total:
+  battle: 0
+  rare_candy: 0
+Exp: 124
+level: 1

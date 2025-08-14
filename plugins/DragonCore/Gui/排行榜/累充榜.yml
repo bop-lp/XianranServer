@@ -1,0 +1,313 @@
+size: 7
+Functions:
+  open: |-
+    方法.异步执行方法('每秒重新计算绘制起始点和更新变量');
+    界面变量.类型 = 'consume';
+    方法.执行方法('刷新');
+  刷新: |-
+    方法.发包('ranking',界面变量.类型,方法.取变量('ranking_page'),方法.取yaml值('size'));
+    方法.播放声音;
+  每秒重新计算绘制起始点和更新变量: |-
+    界面变量.x=(方法.取屏幕宽度-方法.取组件值('背景_texture','width'))/2;
+    界面变量.y=(方法.取屏幕高度-方法.取组件值('背景_texture','height'))/2;
+    方法.更新变量值('vault_eco_balance_fixed');
+    方法.更新变量值('playerpoints_points');
+    方法.更新变量值('localtime_time');
+    方法.更新变量值('pokepapi_ndexfindpercent','vault_prefix','renamecard_name','vault_suffix','combatpower_me','combatpower_玩家排名','UserPrefix_prefix','deluxetags_tag','localtime','doomsdayverify_verified_是_不','ap_frozen:max','ap_frozen_intensity:max','ap_lightning:max','ap_lightning_damage','ap_sunder_armor:max','ap_see_through:max','ap_break_shield:max','ap_armor:max','ap_defense','ap_pvp_defense','ap_pve_defense','ap_crit_resist:max','ap_vampire_resist:max','ap_reflection:max','ap_reflection_rate:max','ap_dodge:max','ap_shield_block:max','ap_remote_immune:max','ap_health:max','ap_restore','ap_restore_ratio:max','ap_accumulate_addition:max','ap_accumulate_disturb:max','ap_moving:max','ap_exp_addition:max','ap_summon_intensity:max','ap_shoot_speed:max','ap_shoot_spread:max','ap_shoot_through:max','ap_combatpower');
+    方法.延时(1000);
+    方法.异步执行方法('每秒重新计算绘制起始点和更新变量');
+背景_texture:
+  x: "界面变量.x-1"
+  y: "界面变量.y-1"
+  width: "500"
+  height: "265"
+  texture: '商城/ui_9.png'
+  actions:
+    preRender: "(界面变量.关闭时间>0) ? {界面变量.y = 界面变量.x+方法.取当前时间-界面变量.关闭时间;}:0;"
+钻石_label:
+  x: "界面变量.x+400"
+  y: "界面变量.y+22"
+  texts: "方法.合并文本('§f',方法.取变量('playerpoints_points'))"
+  alpha: "方法.取界面存活时间/700"
+  tip:
+    - "钻石"
+  scale: 1.2
+充值_texture:
+  x: "界面变量.x+450"
+  y: "界面变量.y+20"
+  width: "15"
+  height: "15"
+  texture: "菜单/cz.png"
+  textureHovered: "菜单/czc.png"
+  actions:
+    click: "方法.关闭界面;方法.执行按键指令('充值')"
+  tip:
+    - "充值"
+
+金币_label:
+  x: "界面变量.x+290"
+  y: "界面变量.y+22"
+  texts: "方法.合并文本('§f',方法.取变量('vault_eco_balance_fixed'))"
+  alpha: "方法.取界面存活时间/700"
+  tip:
+    - "金币"
+  scale: 1.2
+返回按钮_texture:
+  x: "界面变量.x+466"
+  y: "界面变量.y+16"
+  texture: "商城/fh.png"
+  textureHovered: "商城/fhc.png"
+  width: "20"
+  height: "20"
+  tip:
+    - "&7返回菜单"
+  actions:
+    click_left: "方法.执行按键指令('菜单')"
+页数:
+  type: "label"
+  x: "界面变量.x+272"
+  y: "界面变量.y+235"
+  scale: 1.4
+  texts: "%ranking_page%/%ranking_page_max%"
+上一页:
+  type: texture
+  x: "界面变量.x+250"
+  y: "界面变量.y+233"
+  width: 15
+  height: 15
+  texture: "菜单/17.png"
+  textureHovered: "菜单/17c.png"
+  actions:
+    click: |-
+      (方法.取变量('ranking_page')>1) ? {
+        方法.设置变量值('ranking_page',到整数(方法.取变量('ranking_page')-1)); 
+        方法.执行方法('刷新');
+      }:0
+下一页:
+  type: texture
+  x: "界面变量.x+300"
+  y: "界面变量.y+233"
+  width: 15
+  height: 15
+  texture: "菜单/18.png"
+  textureHovered: "菜单/18c.png"
+  actions:
+    click: |-
+      (方法.取变量('ranking_page')<方法.取变量('ranking_page_max')) ? {
+        方法.设置变量值('ranking_page',到整数(方法.取变量('ranking_page')+1)); 
+        方法.执行方法('刷新');
+      }:0
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+排行_1_序号:
+  type: "label"
+  x: "界面变量.x+133.5"
+  y: "界面变量.y+64"
+  center: true
+  texts: "&l%ranking_1_number%"
+  scale: 1.2
+排行_1_名称:
+  type: "label"
+  x: "界面变量.x+192"
+  y: "界面变量.y+64"
+  center: true
+  texts: "&e&n&l%ranking_1_player%"
+  scale: 1.2
+排行_1_数值:
+  type: "label"
+  x: "界面变量.x+344"
+  y: "界面变量.y+64"
+  center: true
+  texts: "&b&l%ranking_1_value%"
+  scale: 1.2
+
+排行_2_序号:
+  type: "label"
+  x: "界面变量.x+133.5"
+  y: "界面变量.y+89"
+  center: true
+  texts: "&l%ranking_2_number%"
+  scale: 1.2
+排行_2_名称:
+  type: "label"
+  x: "界面变量.x+192"
+  y: "界面变量.y+89"
+  center: true
+  texts: "&e&n&l%ranking_2_player%"
+  scale: 1.2
+排行_2_数值:
+  type: "label"
+  x: "界面变量.x+344"
+  y: "界面变量.y+89"
+  center: true
+  texts: "&b&l%ranking_2_value%"
+  scale: 1.2
+
+排行_3_序号:
+  type: "label"
+  x: "界面变量.x+133.5"
+  y: "界面变量.y+114"
+  center: true
+  texts: "&l%ranking_3_number%"
+  scale: 1.2
+排行_3_名称:
+  type: "label"
+  x: "界面变量.x+192"
+  y: "界面变量.y+114"
+  center: true
+  texts: "&e&n&l%ranking_3_player%"
+  scale: 1.2
+排行_3_数值:
+  type: "label"
+  x: "界面变量.x+344"
+  y: "界面变量.y+114"
+  center: true
+  texts: "&b&l%ranking_3_value%"
+  scale: 1.2
+
+  
+排行_4_序号:
+  type: "label"
+  x: "界面变量.x+133.5"
+  y: "界面变量.y+139"
+  center: true
+  texts: "&l%ranking_4_number%"
+  scale: 1.2
+排行_4_名称:
+  type: "label"
+  x: "界面变量.x+192"
+  y: "界面变量.y+139"
+  center: true
+  texts: "&e&n&l%ranking_4_player%"
+  scale: 1.2
+排行_4_数值:
+  type: "label"
+  x: "界面变量.x+344"
+  y: "界面变量.y+139"
+  center: true
+  texts: "&b&l%ranking_4_value%"
+  scale: 1.2
+
+排行_5_序号:
+  type: "label"
+  x: "界面变量.x+133.5"
+  y: "界面变量.y+164"
+  center: true
+  texts: "&l%ranking_5_number%"
+  scale: 1.2
+排行_5_名称:
+  type: "label"
+  x: "界面变量.x+192"
+  y: "界面变量.y+164"
+  center: true
+  texts: "&e&n&l%ranking_5_player%"
+  scale: 1.2
+排行_5_数值:
+  type: "label"
+  x: "界面变量.x+344"
+  y: "界面变量.y+164"
+  center: true
+  texts: "&b&l%ranking_5_value%"
+  scale: 1.2
+
+排行_6_序号:
+  type: "label"
+  x: "界面变量.x+133.5"
+  y: "界面变量.y+189"
+  center: true
+  texts: "&l%ranking_6_number%"
+  scale: 1.2
+排行_6_名称:
+  type: "label"
+  x: "界面变量.x+192"
+  y: "界面变量.y+189"
+  center: true
+  texts: "&e&n&l%ranking_6_player%"
+  scale: 1.2
+排行_6_数值:
+  type: "label"
+  x: "界面变量.x+344"
+  y: "界面变量.y+189"
+  center: true
+  texts: "&b&l%ranking_6_value%"
+  scale: 1.2
+
+排行_7_序号:
+  type: "label"
+  x: "界面变量.x+133.5"
+  y: "界面变量.y+214"
+  center: true
+  texts: "&l%ranking_7_number%"
+  scale: 1.2
+排行_7_名称:
+  type: "label"
+  x: "界面变量.x+192"
+  y: "界面变量.y+214"
+  center: true
+  texts: "&e&n&l%ranking_7_player%"
+  scale: 1.2
+排行_7_数值:
+  type: "label"
+  x: "界面变量.x+344"
+  y: "界面变量.y+214"
+  center: true
+  texts: "&b&l%ranking_7_value%"
+  scale: 1.2
+  
+分类1按钮_texture:
+  x: "界面变量.x+13"
+  y: "界面变量.y+38.5"
+  width: "77"
+  height: "30"
+  texture: "0,0,0,0"
+  textureHovered: "商城/c1.png"
+  actions:
+    click_left: "方法.打开GUI('排行榜/战力榜')"
+分类1_label:
+  x: "界面变量.x+65"
+  y: "界面变量.y+47"
+  texts: "§f战力榜"
+  center: true
+  scale: 1.3
+  actions:
+    click_left: "方法.打开GUI('排行榜/战力榜')"
+分类2按钮_texture:
+  x: "界面变量.x+13"
+  y: "界面变量.y+75"
+  width: "77"
+  height: "30"
+  texture: "0,0,0,0"
+  textureHovered: "商城/c1.png"
+  actions:
+    click_left: "方法.打开GUI('排行榜/图鉴榜')"
+分类2_label:
+  x: "界面变量.x+65"
+  y: "界面变量.y+84"
+  texts: "§f图鉴榜"
+  center: true
+  scale: 1.3
+  actions:
+    click_left: "方法.打开GUI('排行榜/图鉴榜')"
+分类3按钮_texture:
+  x: "界面变量.x+13"
+  y: "界面变量.y+110.5"
+  width: "77"
+  height: "30"
+  texture: "商城/c1.png"
+分类3_label:
+  x: "界面变量.x+65"
+  y: "界面变量.y+120"
+  texts: "§f累充榜"
+  center: true
+  scale: 1.3
+
+  
+

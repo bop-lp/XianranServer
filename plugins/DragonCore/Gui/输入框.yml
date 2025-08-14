@@ -1,0 +1,380 @@
+match: "hud"
+Functions:
+  chatOpen: 
+        方法.设置组件值('1_texture','visible',true);
+        方法.设置组件值('2_texture','visible',true);
+        方法.设置组件值('3_texture','visible',true);
+        方法.设置组件值('4_texture','visible',true);
+        方法.设置组件值('5_texture','visible',true);
+        方法.设置组件值('6_texture','visible',true);
+        方法.设置组件值('7_texture','visible',true);
+        方法.设置组件值('8_texture','visible',true);
+        方法.设置组件值('9_texture','visible',true);
+        方法.设置组件值('10_texture','visible',true);
+        方法.设置组件值('11_texture','visible',true);
+        方法.设置组件值('12_texture','visible',true);
+        方法.设置组件值('13_texture','visible',true);
+        方法.设置组件值('14_texture','visible',true);
+        方法.设置组件值('15_texture','visible',true);
+        方法.设置组件值('16_texture','visible',true);
+        方法.设置组件值('17_texture','visible',true);
+        方法.设置组件值('18_texture','visible',true);
+        方法.设置组件值('19_texture','visible',true);
+        方法.设置组件值('20_texture','visible',true);
+        方法.设置组件值('21_texture','visible',true);
+        方法.设置组件值('22_texture','visible',true);
+        方法.设置组件值('23_texture','visible',true);
+        方法.设置组件值('24_texture','visible',true);
+        方法.设置组件值('25_texture','visible',true);
+        方法.设置组件值('26_texture','visible',true);
+        方法.设置组件值('27_texture','visible',true);
+        方法.设置组件值('28_texture','visible',true);
+  chatClose: 
+        方法.设置组件值('1_texture','visible',false);
+        方法.设置组件值('2_texture','visible',false);
+        方法.设置组件值('3_texture','visible',false);
+        方法.设置组件值('4_texture','visible',false);
+        方法.设置组件值('5_texture','visible',false);
+        方法.设置组件值('6_texture','visible',false);
+        方法.设置组件值('7_texture','visible',false);
+        方法.设置组件值('8_texture','visible',false);
+        方法.设置组件值('9_texture','visible',false);
+        方法.设置组件值('10_texture','visible',false);
+        方法.设置组件值('11_texture','visible',false);
+        方法.设置组件值('12_texture','visible',false);
+        方法.设置组件值('13_texture','visible',false);
+        方法.设置组件值('14_texture','visible',false);
+        方法.设置组件值('15_texture','visible',false);
+        方法.设置组件值('16_texture','visible',false);
+        方法.设置组件值('17_texture','visible',false);
+        方法.设置组件值('18_texture','visible',false);
+        方法.设置组件值('19_texture','visible',false);
+        方法.设置组件值('20_texture','visible',false);
+        方法.设置组件值('21_texture','visible',false);
+        方法.设置组件值('22_texture','visible',false);
+        方法.设置组件值('23_texture','visible',false);
+        方法.设置组件值('24_texture','visible',false);
+        方法.设置组件值('25_texture','visible',false);
+        方法.设置组件值('26_texture','visible',false);
+        方法.设置组件值('27_texture','visible',false);
+        方法.设置组件值('28_texture','visible',false);
+1_texture:
+  x: 1.0
+  y: 方法.取屏幕高度-37
+  width: 10
+  height: 10
+  texture: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  visible: false
+  actions:
+    click:
+        方法.设置聊天栏内容('嬍',0)
+2_texture:
+  x: 13.0
+  y: 方法.取屏幕高度-37
+  width: 10
+  height: 10
+  texture: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  visible: false
+  actions:
+    click:
+        方法.设置聊天栏内容('嬎',0)
+3_texture:
+  x: 25.0
+  y: 方法.取屏幕高度-37
+  width: 10
+  height: 10
+  texture: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  visible: false
+  actions:
+    click:
+        方法.设置聊天栏内容('嬏',0)
+4_texture:
+  x: 37.0
+  y: 方法.取屏幕高度-37
+  width: 10
+  height: 10
+  texture: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  visible: false
+  actions:
+    click:
+        方法.设置聊天栏内容('嬐',0)
+5_texture:
+  x: 49.0
+  y: 方法.取屏幕高度-37
+  width: 10
+  height: 10
+  texture: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  visible: false
+  actions:
+    click:
+        方法.设置聊天栏内容('嬑',0)
+6_texture:
+  x: 61.0
+  y: 方法.取屏幕高度-37
+  width: 10
+  height: 10
+  texture: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  visible: false
+  actions:
+    click:
+        方法.设置聊天栏内容('嬒',0)
+7_texture:
+  x: 73.0
+  y: 方法.取屏幕高度-37
+  width: 10
+  height: 10
+  texture: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  visible: false
+  actions:
+    click:
+        方法.设置聊天栏内容('嬓',0)
+8_texture:
+  x: 85.0
+  y: 方法.取屏幕高度-37
+  width: 10
+  height: 10
+  texture: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  visible: false
+  actions:
+    click:
+        方法.设置聊天栏内容('嬔',0)
+9_texture:
+  x: 97.0
+  y: 方法.取屏幕高度-37
+  width: 10
+  height: 10
+  texture: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  visible: false
+  actions:
+    click:
+        方法.设置聊天栏内容('嬕',0)
+10_texture:
+  x: 109.0
+  y: 方法.取屏幕高度-37
+  width: 10
+  height: 10
+  texture: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  visible: false
+  actions:
+    click:
+        方法.设置聊天栏内容('嬖',0)
+11_texture:
+  x: 121.0
+  y: 方法.取屏幕高度-37
+  width: 10
+  height: 10
+  texture: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  visible: false
+  actions:
+    click:
+        方法.设置聊天栏内容('嬗',0)
+12_texture:
+  x: 133.0
+  y: 方法.取屏幕高度-37
+  width: 10
+  height: 10
+  texture: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  visible: false
+  actions:
+    click:
+        方法.设置聊天栏内容('嬘',0)
+13_texture:
+  x: 145.0
+  y: 方法.取屏幕高度-37
+  width: 10
+  height: 10
+  texture: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  visible: false
+  actions:
+    click:
+        方法.设置聊天栏内容('嫱',0)
+14_texture:
+  x: 1.0
+  y: 方法.取屏幕高度-25
+  width: 10
+  height: 10
+  texture: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  visible: false
+  actions:
+    click:
+        方法.设置聊天栏内容('嬚',0)
+15_texture:
+  x: 13.0
+  y: 方法.取屏幕高度-25
+  width: 10
+  height: 10
+  texture: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  visible: false
+  actions:
+    click:
+        方法.设置聊天栏内容('嬛',0)
+16_texture:
+  x: 25.0
+  y: 方法.取屏幕高度-25
+  width: 10
+  height: 10
+  texture: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  visible: false
+  actions:
+    click:
+        方法.设置聊天栏内容('嬜',0)
+17_texture:
+  x: 37.0
+  y: 方法.取屏幕高度-25
+  width: 10
+  height: 10
+  texture: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  visible: false
+  actions:
+    click:
+        方法.设置聊天栏内容('嬞',0)
+18_texture:
+  x: 49.0
+  y: 方法.取屏幕高度-25
+  width: 10
+  height: 10
+  texture: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  visible: false
+  actions:
+    click:
+        方法.设置聊天栏内容('嬟',0)
+19_texture:
+  x: 61.0
+  y: 方法.取屏幕高度-25
+  width: 10
+  height: 10
+  texture: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  visible: false
+  actions:
+    click:
+        方法.设置聊天栏内容('嬠',0)
+20_texture:
+  x: 73.0
+  y: 方法.取屏幕高度-25
+  width: 10
+  height: 10
+  texture: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  visible: false
+  actions:
+    click:
+        方法.设置聊天栏内容('嬢',0)
+21_texture:
+  x: 85.0
+  y: 方法.取屏幕高度-25
+  width: 10
+  height: 10
+  texture: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  visible: false
+  actions:
+    click:
+        方法.设置聊天栏内容('嬣',0)
+22_texture:
+  x: 97.0
+  y: 方法.取屏幕高度-25
+  width: 10
+  height: 10
+  texture: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  visible: false
+  actions:
+    click:
+        方法.设置聊天栏内容('嬥',0)
+23_texture:
+  x: 109.0
+  y: 方法.取屏幕高度-25
+  width: 10
+  height: 10
+  texture: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  visible: false
+  actions:
+    click:
+        方法.设置聊天栏内容('嬦',0)
+24_texture:
+  x: 121.0
+  y: 方法.取屏幕高度-25
+  width: 10
+  height: 10
+  texture: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  visible: false
+  actions:
+    click:
+        方法.设置聊天栏内容('嬧',0)
+25_texture:
+  x: 133.0
+  y: 方法.取屏幕高度-25
+  width: 10
+  height: 10
+  texture: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  visible: false
+  actions:
+    click:
+        方法.设置聊天栏内容('嬨',0)
+26_texture:
+  x: 145.0
+  y: 方法.取屏幕高度-25
+  width: 10
+  height: 10
+  texture: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  visible: false
+  actions:
+    click:
+        方法.设置聊天栏内容('嬩',0)
+27_texture:
+  x: 157.0
+  y: 方法.取屏幕高度-25
+  width: 10
+  height: 10
+  texture: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  visible: false
+  actions:
+    click:
+        方法.设置聊天栏内容('嬫',0)
+28_texture:
+  x: 169.0
+  y: 方法.取屏幕高度-25
+  width: 10
+  height: 10
+  texture: "https://image.lolimi.cn/2025/08/13/689c279280047.png"
+  visible: false
+  actions:
+    click:
+        方法.设置聊天栏内容('嬮',0)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

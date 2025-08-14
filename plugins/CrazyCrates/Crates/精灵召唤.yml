@@ -1,0 +1,528 @@
+Crate:
+  CrateType: Roulette
+  CrateName: '抽奖2'
+  Preview-Name: '&8奖品预览-精灵召唤'
+  StartingKeys: 0
+  InGUI: true
+  Slot: 23
+  OpeningBroadCast: true
+  BroadCast: §6ル提示 §f>> &b%Player% §f开始了精灵召唤！
+  Item: CHEST
+  Glowing: false
+  Name: '&b精灵召唤'
+  Lore:
+  - '&7这个箱子里都有些什么呢？'
+  - '&7你拥有 &6%Keys% 把钥匙 &7来开启这个抽奖箱'
+  - '&7&l(&e&l!&7&l) 右键点击预览奖品'
+  PhysicalKey:
+    Name: '&3召唤石'
+    Lore:
+    - '&7用于菜单商店【精灵召唤】'
+    - '&7概率召唤获得幻之宝可梦'
+    Item: PAPER
+    Glowing: false
+  Prizes:
+    '1':
+      DisplayName: '&b木守宫'
+      DisplayItem: PIXELMON_GIFT_BOX
+      DisplayAmount: 1
+      MaxRange: 80
+      Chance: 30
+      Firework: false
+      Glowing: false
+      Commands:
+      - pokegive %Player% 木守宫
+    '2':
+      DisplayName: '&b火稚鸡'
+      DisplayItem: PIXELMON_GIFT_BOX
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Commands:
+      - pokegive %Player% 火稚鸡
+    '3':
+      DisplayName: '&a水跃鱼'
+      DisplayItem: PIXELMON_GIFT_BOX
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Commands:
+      - pokegive %Player% 水跃鱼
+    '4':
+      DisplayName: '&a泳圈鼬'
+      DisplayItem: PIXELMON_GIFT_BOX
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Commands:
+      - pokegive %Player% 泳圈鼬
+    '5':
+      DisplayName: '&a梦妖魔'
+      DisplayItem: PIXELMON_GIFT_BOX
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Commands:
+      - pokegive %Player% 梦妖魔
+    '6':
+      DisplayName: '&a铜镜怪'
+      DisplayItem: PIXELMON_GIFT_BOX
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Commands:
+      - pokegive %Player% 铜镜怪
+    '7':
+      DisplayName: '&a小碎钻'
+      DisplayItem: PIXELMON_GIFT_BOX
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Commands:
+      - pokegive %Player% 小碎钻
+    '8':
+      DisplayName: '&a斑斑马'
+      DisplayItem: PIXELMON_GIFT_BOX
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Commands:
+      - pokegive %Player% 斑斑马
+    '9':
+      DisplayName: '&a百足蜈蚣'
+      DisplayItem: PIXELMON_GIFT_BOX
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Commands:
+      - pokegive %Player% 百足蜈蚣
+    '10':
+      DisplayName: '&a好啦鱿'
+      DisplayItem: PIXELMON_GIFT_BOX
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Commands:
+      - pokegive %Player% 好啦鱿
+    '11':
+      DisplayName: '&a落雷兽'
+      DisplayItem: PIXELMON_GIFT_BOX
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Commands:
+      - pokegive %Player% 落雷兽
+    '12':
+      DisplayName: '&a不良蛙'
+      DisplayItem: PIXELMON_GIFT_BOX
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Commands:
+      - pokegive %Player% 不良蛙
+    '13':
+      DisplayName: '&a烛光灵'
+      DisplayItem: PIXELMON_GIFT_BOX
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Commands:
+      - pokegive %Player% 烛光灵
+    '14':
+      DisplayName: '&a尖牙笼'
+      DisplayItem: PIXELMON_GIFT_BOX
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Commands:
+      - pokegive %Player% 尖牙笼
+    '15':
+      DisplayName: '&a向尾喵'
+      DisplayItem: PIXELMON_GIFT_BOX
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Commands:
+      - pokegive %Player% 向尾喵
+    '16':
+      DisplayName: '&a玛沙那'
+      DisplayItem: PIXELMON_GIFT_BOX
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Commands:
+      - pokegive %Player% 玛沙那
+    '17':
+      DisplayName: '&a玛狃拉'
+      DisplayItem: PIXELMON_GIFT_BOX
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Commands:
+      - pokegive %Player% 玛狃拉
+    '18':
+      DisplayName: '&a利牙鱼'
+      DisplayItem: PIXELMON_GIFT_BOX
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Commands:
+      - pokegive %Player% 利牙鱼
+    '19':
+      DisplayName: '&a呆火驼'
+      DisplayItem: PIXELMON_GIFT_BOX
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Commands:
+      - pokegive %Player% 呆火驼
+    '20':
+      DisplayName: '&a蘑蘑菇'
+      DisplayItem: PIXELMON_GIFT_BOX
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Commands:
+      - pokegive %Player% 蘑蘑菇
+    '21':
+      DisplayName: '&a麻麻小鱼'
+      DisplayItem: PIXELMON_GIFT_BOX
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Commands:
+      - pokegive %Player% 麻麻小鱼
+    '22':
+      DisplayName: '&a豆豆鸽'
+      DisplayItem: PIXELMON_GIFT_BOX
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Commands:
+      - pokegive %Player% 豆豆鸽
+    '23':
+      DisplayName: '&a盖盖虫'
+      DisplayItem: PIXELMON_GIFT_BOX
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Commands:
+      - pokegive %Player% 盖盖虫
+    '24':
+      DisplayName: '&a火红不倒翁'
+      DisplayItem: PIXELMON_GIFT_BOX
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Commands:
+      - pokegive %Player% 火红不倒翁
+    '25':
+      DisplayName: '&a跳跳猪'
+      DisplayItem: PIXELMON_GIFT_BOX
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Commands:
+      - pokegive %Player% 跳跳猪
+    '26':
+      DisplayName: '&a露力丽'
+      DisplayItem: PIXELMON_GIFT_BOX
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Commands:
+      - pokegive %Player% 露力丽
+    '27':
+      DisplayName: '&a电萤虫'
+      DisplayItem: PIXELMON_GIFT_BOX
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Commands:
+      - pokegive %Player% 电萤虫
+    '28':
+      DisplayName: '&a怨影娃娃'
+      DisplayItem: PIXELMON_GIFT_BOX
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Commands:
+      - pokegive %Player% 怨影娃娃
+    '29':
+      DisplayName: '&a四季鹿'
+      DisplayItem: PIXELMON_GIFT_BOX
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Commands:
+      - pokegive %Player% 四季鹿
+    '30':
+      DisplayName: '&a胖嘟嘟'
+      DisplayItem: PIXELMON_GIFT_BOX
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Commands:
+      - pokegive %Player% 胖嘟嘟
+    '31':
+      DisplayName: '&a轻飘飘'
+      DisplayItem: PIXELMON_GIFT_BOX
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Commands:
+      - pokegive %Player% 轻飘飘
+    '32':
+      DisplayName: '&a齿轮儿'
+      DisplayItem: PIXELMON_GIFT_BOX
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Commands:
+      - pokegive %Player% 齿轮儿
+    '33':
+      DisplayName: '&a熔岩虫'
+      DisplayItem: PIXELMON_GIFT_BOX
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Commands:
+      - pokegive %Player% 熔岩虫
+    '34':
+      DisplayName: '&a盆才怪'
+      DisplayItem: PIXELMON_GIFT_BOX
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Commands:
+      - pokegive %Player% 盆才怪
+    '35':
+      DisplayName: '&a麒麟奇'
+      DisplayItem: PIXELMON_GIFT_BOX
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Commands:
+      - pokegive %Player% 麒麟奇
+    '36':
+      DisplayName: '&a花岩怪'
+      DisplayItem: PIXELMON_GIFT_BOX
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Commands:
+      - pokegive %Player% 花岩怪
+    '37':
+      DisplayName: '&b艾路雷朵'
+      DisplayItem: PIXELMON_GIFT_BOX
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Commands:
+      - pokegive %Player% 艾路雷朵
+    '38':
+      DisplayName: '&a未知图腾'
+      DisplayItem: PIXELMON_GIFT_BOX
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Commands:
+      - pokegive %Player% 未知图腾
+    '39':
+      DisplayName: '&a远古巨蜓'
+      DisplayItem: PIXELMON_GIFT_BOX
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Commands:
+      - pokegive %Player% 远古巨蜓
+    '40':
+      DisplayName: '&a狃拉'
+      DisplayItem: PIXELMON_GIFT_BOX
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Commands:
+      - pokegive %Player% 狃拉
+    '41':
+      DisplayName: '&a巨蔓藤'
+      DisplayItem: PIXELMON_GIFT_BOX
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Commands:
+      - pokegive %Player% 巨蔓藤
+    '42':
+      DisplayName: '&b小猫怪'
+      DisplayItem: PIXELMON_GIFT_BOX
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Commands:
+      - pokegive %Player% 小猫怪
+    '43':
+      DisplayName: '&a大钢蛇'
+      DisplayItem: PIXELMON_GIFT_BOX
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Commands:
+      - pokegive %Player% 大钢蛇
+    '44':
+      DisplayName: '&a象牙猪'
+      DisplayItem: PIXELMON_GIFT_BOX
+      DisplayAmount: 1
+      MaxRange: 80
+      Chance: 30
+      Firework: false
+      Glowing: false
+      Commands:
+      - pokegive %Player% 象牙猪
+    '45':
+      DisplayName: '&a变隐龙'
+      DisplayItem: PIXELMON_GIFT_BOX
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Commands:
+      - pokegive %Player% 变隐龙
+    '46':
+      DisplayName: '&a钳尾蝎'
+      DisplayItem: PIXELMON_GIFT_BOX
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Commands:
+      - pokegive %Player% 钳尾蝎
+    '47':
+      DisplayName: '&e奈克洛兹玛'
+      DisplayItem: PIXELMON_GIFT_BOX
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 20
+      Firework: false
+      Glowing: false
+      Commands:
+      - pokegive %Player% 奈克洛兹玛
+      - bc &a恭喜玩家 &b%Player% &a在精灵召唤中召唤出来了 &e传说的宝可梦 奈克洛兹玛 &a！！
+    '48':
+      DisplayName: '&d霏欧纳'
+      DisplayItem: PIXELMON_GIFT_BOX
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Commands:
+      - pokegive %Player% 霏欧纳
+      - bc &a恭喜玩家 &b%Player% &a在精灵召唤中召唤出来了 &d幻之宝可梦 霏欧纳 &a！！
+    '49':
+      DisplayName: '&d基拉祈'
+      DisplayItem: PIXELMON_GIFT_BOX
+      DisplayAmount: 1
+      MaxRange: 80
+      Chance: 30
+      Firework: false
+      Glowing: false
+      Commands:
+      - pokegive %Player% 基拉祈
+      - bc &a恭喜玩家 &b%Player% &a在精灵召唤中召唤出来了 &d幻之宝可梦 基拉祈 &a！！
+    '50':
+      DisplayName: '&d代欧奇希斯'
+      DisplayItem: PIXELMON_GIFT_BOX
+      DisplayAmount: 1
+      MaxRange: 80
+      Chance: 30
+      Firework: false
+      Glowing: false
+      Commands:
+      - pokegive %Player% 代欧奇希斯
+      - bc &a恭喜玩家 &b%Player% &a在精灵召唤中召唤出来了 &d幻之宝可梦 代欧奇希斯 &a！！

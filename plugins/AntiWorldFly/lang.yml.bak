@@ -1,0 +1,60 @@
+#============================================================#
+# +--------------------------------------------------------+ #
+# |       Anti World Fly 2.3.1 English language file       | #
+# |                      By DarkPyves                      | #
+# |                    汉化——酷车手BB弹                    | #
+# +--------------------------------------------------------+ #
+#============================================================#
+
+no-permissions: "你没有权限"
+
+# Related to /awf reload.
+configuration-successfully-reloaded: "成功重载配置"
+configuration-reload-failed: "无法读取配置文件，详情请查看日志."
+
+# Related to other plugin commands.
+words-blocked: "禁止飞行的世界:"
+awf-disabled: "AntiWorldFly 已关闭，输入/awf enable即可开启."
+awf-enabled: "AntiWorldFly 已开启."
+world-added: "成功添加新禁止世界: "
+world-removed: "成功移除禁止世界: "
+misused-command: "未知指令，请输入/awf."
+command-error: "执行命令时发生错误." 
+
+# Related to informational messages.
+fly-disabled-chat: "当前世界已关闭飞行."
+fly-disabled-title: "&9飞行管控"
+fly-disabled-subtitle: "该世界不能飞行."
+command-disabled-chat: "该世界不能使用指令."
+
+# Related to /awf help.
+awf-command-disable: "Disable plugin till next reload."
+awf-command-enable: "Enable plugin (if previously disabled)."
+awf-command-list: "List worlds in which AWF operates."
+awf-command-add: "Add WORLD to blocked worlds."
+awf-command-reload: "Reload the plugin's configuration."
+awf-command-info: "Display various information about the plugin."
+awf-command-remove: "Remove WORLD from blocked worlds."
+awf-command-disable-hover: "The plugin will not work until next reload or /awf enable."
+awf-command-enable-hover: "Plugin enabled by default. Use this if you entered /awf disable before!"
+awf-command-list-hover: "Flying and some specific commands are disabled in these worlds."
+awf-command-add-hover: "Make sure you specify the correct name!"
+awf-command-reload-hover: "Reload most settings in config.yml and lang.yml files."
+awf-command-info-hover: "Some extra info about the plugin and its awesome author!"
+awf-command-remove-hover: "World must be listed in /awf list."
+awf-tip: "&lHINT&r &7You can &f&n&ohover&r &7or &f&n&oclick&r &7on the commands!"
+
+# Related to /awf info.
+version-command-name: "名字:"
+version-command-version: "版本:"
+version-command-website: "网址:"
+version-command-author: "作者:"
+version-command-description: "描述:"
+version-command-description-details: "禁止某世界飞行或命令插件."
+version-command-enabled: "插件启动状态:"
+
+#============================================================#
+# +--------------------------------------------------------+ #
+# |         Parameters to appear in future versions        | #
+# +--------------------------------------------------------+ #
+#============================================================#

@@ -1,0 +1,15 @@
+uuid: 7a9e562f-1b0e-4681-a005-dac3eda49fb0
+name: 欢迎来到服务器
+creation_time: 1704462884116
+members:
+  1efd5620-9ab6-30ca-aed5-cabd80d8e898:
+    position: OWNER
+    join_time: 1704462884118
+    sign:
+      sign_histories:
+      - 1704462897239
+    donated:
+      GMONEY: '100'
+bank:
+  GMONEY: '100'
+message_box: {}

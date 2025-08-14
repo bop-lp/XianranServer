@@ -1,0 +1,209 @@
+money: 80000
+#每次训练需要花费的金币
+point: 0
+#每次训练需要花费的点券
+IvsChange: 
+  breed: false
+  #开启此项的话，训练过的精灵被设为不可繁殖
+  MinLevel: 70
+  #此项为训练最低要达到的等级
+  Level: 10
+  #此项为每次训练花费的等级
+  beginMessage: "§6ル提示 §f>> &f训练开始了，等级&c-<level>&f金币&c-<money>&f星币&c-<point>" 
+  overMessage: "§6ル提示 §f>> &f训练结束了，你对这个结果还满意吗？"
+  Attack:
+  #个体类型
+    Min: 1
+    #训练成功的话增加的个体点数
+    Chance: 80.0
+    #训练成功的概率
+    Message: "§6ル提示 §f>> &f攻击个体成功 &a+1&f 点攻击个体值"
+  SpecialAttack:
+    Min: 1
+    Chance: 80.0
+    Message: "§6ル提示 §f>> &f特攻个体成功 &a+1&f 点攻击个体值"
+  Defence:
+    Min: 1
+    Chance: 80.0
+    Message: "§6ル提示 §f>> &f防御个体成功 &a+1&f 点攻击个体值"
+  SpecialDefence:
+    Min: 1
+    Chance: 80.0
+    Message: "§6ル提示 §f>> &f特防个体成功 &a+1&f 点攻击个体值"
+  HP:
+    Min: 1
+    Chance: 80.0
+    Message: "§6ル提示 §f>> &f生命个体成功 &a+1&f 点攻击个体值"
+  Speed:
+    Min: 1
+    Chance: 80.0
+    Message: "§6ル提示 §f>> &f速度个体成功 &a+1&f 点攻击个体值"
+  #以下内容最好不要更改，当然更改也是可以的但是预防万一还是不要更改的好  
+items:
+  fg:
+    type: STAINED_GLASS_PANE
+    name: "&f训练要求"
+    data: 15
+    lore: 
+    - "&f"
+    - "&a ▶ &f等级需要达到70级才可以训练"
+    - "&a ▶ &f每次训练花费10等级和80000金币"
+    - "&a ▶ &f开始训练后每项个体都有概提升"
+    - "&f"
+    slots:
+      - 0
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+      - 36
+      - 37
+      - 38
+      - 39
+      - 40
+      - 41
+      - 42
+      - 43
+      - 44
+pokemon:
+  pokemon1:
+    type2: BARRIER
+    name: "&a<pokemon>"
+    egg: "&a<pokemon>的蛋"
+    type: EGG
+    data: 0
+    lore:
+    - "&f"
+    - "&a ▶ &f等级需要达到70级才可以训练"
+    - "&a ▶ &f每次训练花费10等级和80000金币"
+    - "&a ▶ &f开始训练后每项个体都有概提升"
+    - ""
+    - "&a ▶ &b等级: &f<level> "
+    - "&a ▶ &b个体信息"
+    - "&f  ▪ &a血量:&f <ivs_hp> &a攻击:&f <ivs_attack>"
+    - "&f  ▪ &a速度:&f <ivs_speed> &a防御:&f <ivs_defence>"
+    - "&f  ▪ &a特攻:&f <ivs_spattack> &a特防:&f <ivs_spdefence>"
+    - "&a ▶ &b努力值信息"
+    - "&f  ▪ &a血量:&f <evs_hp> &a攻击:&f <evs_attack>"
+    - "&f  ▪ &a速度:&f <evs_speed> &a防御:&f <evs_defence>"
+    - "&f  ▪ &a特攻:&f <evs_spattack> &a特防:&f <evs_spdefence>"
+    - ""
+    slot: 10
+  pokemon2:
+    type2: BARRIER
+    name: "&a<pokemon>"
+    egg: "&a<pokemon>的蛋"
+    type: EGG
+    data: 1
+    lore:
+    - "&a ▶ &f等级需要达到70级才可以训练"
+    - "&a ▶ &f每次训练花费10等级和80000金币"
+    - "&a ▶ &f开始训练后每项个体都有概提升"
+    - ""
+    - "&a ▶ &b等级: &f<level> "
+    - "&a ▶ &b个体信息"
+    - "&f  ▪ &a血量:&f <ivs_hp> &a攻击:&f <ivs_attack>"
+    - "&f  ▪ &a速度:&f <ivs_speed> &a防御:&f <ivs_defence>"
+    - "&f  ▪ &a特攻:&f <ivs_spattack> &a特防:&f <ivs_spdefence>"
+    - "&a ▶ &b努力值信息"
+    - "&f  ▪ &a血量:&f <evs_hp> &a攻击:&f <evs_attack>"
+    - "&f  ▪ &a速度:&f <evs_speed> &a防御:&f <evs_defence>"
+    - "&f  ▪ &a特攻:&f <evs_spattack> &a特防:&f <evs_spdefence>"
+    - ""
+    slot: 13
+  pokemon3:
+    type2: BARRIER
+    name: "&a<pokemon>"
+    egg: "&a<pokemon>的蛋"
+    type: EGG
+    data: 2
+    lore:
+    - "&f"
+    - "&a ▶ &f等级需要达到70级才可以训练"
+    - "&a ▶ &f每次训练花费10等级和80000金币"
+    - "&a ▶ &f开始训练后每项个体都有概提升"
+    - ""
+    - "&a ▶ &b等级: &f<level> "
+    - "&a ▶ &b个体信息"
+    - "&f  ▪ &a血量:&f <ivs_hp> &a攻击:&f <ivs_attack>"
+    - "&f  ▪ &a速度:&f <ivs_speed> &a防御:&f <ivs_defence>"
+    - "&f  ▪ &a特攻:&f <ivs_spattack> &a特防:&f <ivs_spdefence>"
+    - "&a ▶ &b努力值信息"
+    - "&f  ▪ &a血量:&f <evs_hp> &a攻击:&f <evs_attack>"
+    - "&f  ▪ &a速度:&f <evs_speed> &a防御:&f <evs_defence>"
+    - "&f  ▪ &a特攻:&f <evs_spattack> &a特防:&f <evs_spdefence>"
+    - ""
+    slot: 16
+  pokemon4:
+    type2: BARRIER
+    name: "&a<pokemon>"
+    egg: "&a<pokemon>的蛋"
+    type: EGG
+    data: 3
+    lore:
+    - "&f"
+    - "&a ▶ &f等级需要达到70级才可以训练"
+    - "&a ▶ &f每次训练花费10等级和80000金币"
+    - "&a ▶ &f开始训练后每项个体都有概提升"
+    - ""
+    - "&a ▶ &b等级: &f<level> "
+    - "&a ▶ &b个体信息"
+    - "&f  ▪ &a血量:&f <ivs_hp> &a攻击:&f <ivs_attack>"
+    - "&f  ▪ &a速度:&f <ivs_speed> &a防御:&f <ivs_defence>"
+    - "&f  ▪ &a特攻:&f <ivs_spattack> &a特防:&f <ivs_spdefence>"
+    - "&a ▶ &b努力值信息"
+    - "&f  ▪ &a血量:&f <evs_hp> &a攻击:&f <evs_attack>"
+    - "&f  ▪ &a速度:&f <evs_speed> &a防御:&f <evs_defence>"
+    - "&f  ▪ &a特攻:&f <evs_spattack> &a特防:&f <evs_spdefence>"
+    - ""
+    slot: 28
+  pokemon5:
+    type2: BARRIER
+    name: "&a<pokemon>"
+    egg: "&a<pokemon>的蛋"
+    type: EGG
+    data: 4
+    lore:
+    - "&f"
+    - "&a ▶ &f等级需要达到70级才可以训练"
+    - "&a ▶ &f每次训练花费10等级和80000金币"
+    - "&a ▶ &f开始训练后每项个体都有概提升"
+    - ""
+    - "&a ▶ &b等级: &f<level> "
+    - "&a ▶ &b个体信息"
+    - "&f  ▪ &a血量:&f <ivs_hp> &a攻击:&f <ivs_attack>"
+    - "&f  ▪ &a速度:&f <ivs_speed> &a防御:&f <ivs_defence>"
+    - "&f  ▪ &a特攻:&f <ivs_spattack> &a特防:&f <ivs_spdefence>"
+    - "&a ▶ &b努力值信息"
+    - "&f  ▪ &a血量:&f <evs_hp> &a攻击:&f <evs_attack>"
+    - "&f  ▪ &a速度:&f <evs_speed> &a防御:&f <evs_defence>"
+    - "&f  ▪ &a特攻:&f <evs_spattack> &a特防:&f <evs_spdefence>"
+    - ""
+    slot: 31
+  pokemon6:
+    type2: BARRIER
+    name: "&a<pokemon>"
+    egg: "&a<pokemon>的蛋"
+    type: EGG
+    data: 5
+    lore:
+    - "&f"
+    - "&a ▶ &f等级需要达到70级才可以训练"
+    - "&a ▶ &f每次训练花费10等级和80000金币"
+    - "&a ▶ &f开始训练后每项个体都有概提升"
+    - ""
+    - "&a ▶ &b等级: &f<level> "
+    - "&a ▶ &b个体信息"
+    - "&f  ▪ &a血量:&f <ivs_hp> &a攻击:&f <ivs_attack>"
+    - "&f  ▪ &a速度:&f <ivs_speed> &a防御:&f <ivs_defence>"
+    - "&f  ▪ &a特攻:&f <ivs_spattack> &a特防:&f <ivs_spdefence>"
+    - "&a ▶ &b努力值信息"
+    - "&f  ▪ &a血量:&f <evs_hp> &a攻击:&f <evs_attack>"
+    - "&f  ▪ &a速度:&f <evs_speed> &a防御:&f <evs_defence>"
+    - "&f  ▪ &a特攻:&f <evs_spattack> &a特防:&f <evs_spdefence>"
+    - ""
+    slot: 34

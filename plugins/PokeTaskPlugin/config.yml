@@ -1,0 +1,54 @@
+﻿# 插件授权码
+Key: "ptp_2532703398_1"
+# 存储方式, 可选: YAML, MYSQL 默认 YAML
+save-option:
+  type: YAML
+  # MySQL的URL，例如jdbc :mysql://127.0.0.1/minecraft 格式：jdbc :mysql://MySQL地址/数据库名
+  url: jdbc :mysql://localhost/minecraft
+  # 数据库用户名
+  user: "root"
+  # 数据库密码
+  password: "root"
+  # 数据库读取超时打开数据锁时长, 2 = 1秒
+  time-out: 120
+  # 登录数据加载提示
+  pull-message: true
+# 界面Gui
+GuiTitle: "&3精灵任务接取界面"
+ShowItem:
+  type: paper
+  Status:
+    acess: "&A▣ &f&l点击接取本任务,已接取&f(%min%/%max%)"
+    forbid: "&c&l✘ 本任务接取上限, 无法接取"
+    inquest: "&e▶ &f 正在进行中, 进度: %now%/%amount%"
+    no-permision: "&c&l✘ 目前你无权接取该任务"
+Message:
+  Prefix: "&a精灵任务 &f"
+  Reload: "&a成功重载插件配置!"
+  Acess: "&e成功接取到任务: &f%quest_name%, &e任务编号: &f#%quest_id%"
+  Forbid: "&c该任务你已接取至上限, 无法继续接取!"
+  InQuest: "&a你已经在过这个任务了!"
+  busy: "&b已经在过另一个任务, 无法接取本任务!"
+  NotPermission: "&c你没有权限接取这个任务!"
+  help:
+    default:
+      - "&a/ptp open <任务页> &f#打开任务接取界面"
+      - "&a/ptp get <任务编号> &f#接取某个任务"
+    admin:
+      - "&a/ptp open <任务页> &f#打开任务接取界面"
+      - "&a/ptp get <任务编号> &f#接取某个任务"
+      - "&a/ptp reload &f#重载插件配置文件"
+      - "&a/ptp rd &f#重置每日任务"
+      - "&a/ptp rw &f#重置每周任务"
+      - "&a/ptp import &f#导入目录数据至数据库"
+  wrong-args: "请输入有效的任务列表编号."
+  wrong-quest: "任务不存在."
+  rd: "成功重置每日任务."
+  rw: "成功重置每周任务."
+  import: "成功将数据导入至 MySQL."
+#开启后会对后台输出指定触发事件的内容, 没事请别开启
+debug: false
+# 随机数量
+random-count:
+  day: 2
+  week: 3

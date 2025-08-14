@@ -1,0 +1,61 @@
+Title:
+  - '&e♦&c&l皮肤系统'
+
+
+Layout:
+#第二、
+  - - '#########'
+    - '# `1` `2` `3` #'
+    - '####+####' 
+  
+  
+ 
+Events:
+  Open:
+    - 'sound: ENTITY_EXPERIENCE_ORB_PICKUP-1-2'
+  Close:
+    - 'sound: ENTITY_EXPERIENCE_ORB_PICKUP-1-2'
+
+
+# 定义容器的按钮, 与 Shaple 模板中的字符相对应
+# （可以二次定义动态位置）
+Icons:
+  # 对应 Shape 中的模板排版中的字符
+  '#':
+    # (必须) 图标显示
+    display:
+      mats: '160:15'
+      shiny: true
+      name:
+        - ' '
+      lore:
+        - ' '
+    # 点击动作
+    actions:
+      # 类型 - [动作]
+      all: ['sound: BLOCK_NOTE_BLOCK_PLING-1-2']
+
+  '+':
+    # (必须) 图标显示
+    display:
+      mats: 'FEATHER'
+      name:
+        - '&7关闭'
+      lore:
+        - ' '
+    # 点击动作
+    actions:
+      # 类型 - [动作]
+      all: 'close'
+      
+  '2':
+     update: 20
+     display:
+      mats: '{"type":"PIXELMON_PIXELMON_SPRITE","meta":{"ndex":{"type":"SHORT","data":025},"form":{"type":"SHORT","data":1}}}'
+      name:
+        - '&f「&e&l点击进入皮肤系统&f」'
+     actions:
+      left: 
+        - 'close'
+        - 'op: poketexture open'
+ 

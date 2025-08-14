@@ -1,0 +1,115 @@
+# 授权服务器CDKey
+CDKey: 108507f2-3a0e-465c-8d69-ca139a4b6c92
+# 是否开启 debug 模式
+debug: false
+# 提示语国际化类型
+# 当前只有: zh_CN
+language: zh_CN
+# 存储方式, 可选: YAML, MYSQL 默认 YAML
+save-option:
+  type: YAML
+  # MySQL的URL，例如jdbc:mysql://127.0.0.1/minecraft 格式：jdbc:mysql://MySQL地址/数据库名
+  url: jdbc:mysql://localhost/minecraft?&useSSL=false
+  # 数据库用户名
+  user: "root"
+  # 数据库密码
+  password: "root"
+  # 数据库读取超时打开数据锁时长, 2 = 1秒
+  time-out: 120
+  # 登录数据加载提示
+  pull-message: true
+# 命令插件名替换
+Plugin: "PixelmonPvp"
+# 排位设置, true 为禁止 推荐全部为 true 避免出现一些漏洞带禁用精灵进比赛
+Configs:
+  interact: true
+  command: true
+  pickup: true
+  watch: false
+# Title
+Title:
+  matching:
+    main: "&a排位赛正在匹配"
+    sub: "&f( %amount% 人正在匹配 )"
+  matched:
+    main: "&a成功匹配到玩家"
+    sub: "%player%"
+  win:
+    main: "&6恭喜你"
+    sub: "&e取得排位赛胜利"
+  lose:
+    main: "&c再接再厉"
+    sub: "&f在排位赛中失败"
+# 排行榜模板
+top:
+  start: "&f================ &a段位排行榜 &f================"
+  format: "&f(&a%top%&f) &d玩家: &f%name% &d积分: &f%point% &d段位: &f%level%"
+  # 下方 update 设定修改后重启服务器生效
+  update:
+    # 更新类型, TIME = 匹配时间, DELAY = 间隔
+    type: TIME
+    # 如果为 TIME 则写时间点, 如果为 DELAY 则写数字, 单位: 秒(请去掉双引号, 例如: data: 60)
+    data: "00:00"
+  # 每页数量
+  count: 10
+  end: "%up%{extra}%down%"
+# 重置日期设定, 日期符合时会重置全服数据, 需确保服务器正常运行
+reset-option:
+  date:
+    - "2024-12-24"
+  # 是否重置奖励
+  reward: true
+# 段位奖励 / 称号 / 所需积分设置, 最少需要有一个 0 积分的段位, 否则可能会异常
+levels:
+  50:
+    name: "&e✰&f训练家"
+    commands:
+      - "broadcast &f玩家 &a%player% &f在排位比赛中晋升为 &e✰&f训练家"
+      - "give %player% 4415 10"
+      - "give %player% 4441 30"
+      - "give %player% 4429 30"
+      - "give %player% 4619 10"
+      - "lucky give %player% lucky1 5"
+  150:
+    name: "&e✰✰&f训练家"
+    commands:
+      - "broadcast &f玩家 &a%player% &f在排位比赛中晋升为 &e✰✰&f训练家"
+      - "give %player% 4415 10"
+      - "give %player% 4441 30"
+      - "give %player% 4429 30"
+      - "give %player% 4619 10"
+      - "p give %player% 200"
+      - "lucky give %player% lucky1 5"
+  300:
+    name: "&e✰✰✰&f训练家"
+    commands:
+      - "broadcast &f玩家 &a%player% &f在排位比赛中晋升为 &e✰✰✰&f训练家"
+      - "give %player% 4415 10"
+      - "give %player% 4441 30"
+      - "give %player% 4429 30"
+      - "give %player% 4619 10"
+      - "give %player% 5263 1"
+      - "sx give %player% 精灵薄荷 2"
+      - "lucky give %player% lucky1 5"
+  500:
+    name: "&e✰✰✰✰&f训练家"
+    commands:
+      - "broadcast &f玩家 &a%player% &f在排位比赛中晋升为 &e✰✰✰✰&f训练家"
+      - "give %player% 4415 10"
+      - "give %player% 4441 30"
+      - "give %player% 4429 30"
+      - "give %player% 4619 10"
+      - "give %player% 4613 3"
+      - "give %player% 4614 3"
+      - "give %player% 4628 2 "
+      - "lucky give %player% lucky1 5"
+  800:
+    name: "&e✰✰✰✰✰&f训练家"
+    commands:
+      - "broadcast &f玩家 &a%player% &f在排位比赛中晋升为 &e✰✰✰✰✰&f训练家"
+      - "give %player% 4415 10"
+      - "give %player% 4441 30"
+      - "give %player% 4429 30"
+      - "give %player% 4619 10"
+      - "p give %player% 1500"
+      - "lucky give %player% lucky1 5"

@@ -1,0 +1,94 @@
+# Group inheritance
+#
+# Any inherited groups prefixed with a g: are global groups
+# and are inherited from the GlobalGroups.yml.
+#
+# Groups without the g: prefix are groups local to this world
+# and are defined in the this groups.yml file.
+#
+# Local group inheritances define your promotion tree when using 'manpromote/mandemote'
+
+groups:
+  Builder:
+    default: false
+    permissions:
+    - -bukkit.command.kill
+    - -essentials.nick
+    - -essentials.afk
+    - -nicknames.set
+    - -essentials.me
+    - -essentials.hat
+    - artad.use
+    - bankplus.deposit
+    - bankplus.withdraw
+    - chestcommands.command.open
+    - cosmicvaults.cmd
+    - crackshot.use.all
+    - crazycrates.menu
+    - deluxetags.gui
+    - deluxetags.tag.1
+    - essentials.build.*
+    - Friends.Commands.Accept
+    - Friends.Commands.Add
+    - Friends.Commands.Block
+    - Friends.Commands.Deny
+    - Friends.Commands.Remove
+    - Friends.Commands.RemoveAll
+    - Friends.Commands.Unblock
+    - JulyGuild.use
+    - market.example
+    - minecraft.command.evs
+    - minecraft.command.ivs
+    - plots.permpack.basic
+    - plots.permpack.basicinbox
+    - plots.plot.1
+    - plots.use
+    - pokemoninfo.pokeegg
+    - tpr.use
+    - XiaoSign.sign.default
+    inheritance:
+    - default
+    - g:essentials_builder
+    - g:towny_builder
+    info:
+      build: true
+      prefix: 巗
+      suffix: 嚿
+  Default:
+    default: true
+    permissions:
+    - -bukkit.command.kill
+    - -essentials.nick
+    - -essentials.afk
+    - -essentials.me
+    - -nicknames.set
+    - -essentials.hat
+    - artad.use
+    - bankplus.deposit
+    - bankplus.withdraw
+    - chestcommands.command.open
+    - cosmicvaults.cmd
+    - crackshot.use.all
+    - crazycrates.menu
+    - deluxetags.gui
+    - deluxetags.tag.1
+    - JulyGuild.use
+    - market.example
+    - minecraft.command.evs
+    - minecraft.command.ivs
+    - plots.permpack.basic
+    - plots.permpack.basicinbox
+    - plots.plot.1
+    - plots.use
+    - pokemoninfo.pokeegg
+    - tpr.use
+    - XiaoSign.sign.default
+    inheritance:
+    - g:groupmanager_default
+    - g:bukkit_default
+    - g:essentials_default
+    - g:towny_default
+    info:
+      build: false
+      prefix: 巗
+      suffix: 嚿

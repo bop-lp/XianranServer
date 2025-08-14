@@ -1,0 +1,5 @@
+name: 三连button
+text: 打开
+commands:
+- op:trmenu open 三连
+permission: ''

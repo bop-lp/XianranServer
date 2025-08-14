@@ -1,0 +1,14 @@
+Name: LJXX
+UUID: 210b1107-238d-3c8f-889f-bca39f29cc31
+Item:
+  套装槽位1:
+    ==: org.bukkit.inventory.ItemStack
+    type: LEATHER
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: §d§l[时装]§e 梅林（套装）
+      lore:
+      - §7按 §aP §7键打开 §a衣柜
+      internal: H4sIAAAAAAAAAONiYOBgYCnOzsxjEHq2qPXZvOnv93Q8XTr9xeLW93s6GQCc98u7HwAAAA==
+    forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==

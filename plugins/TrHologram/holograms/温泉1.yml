@@ -1,0 +1,8 @@
+viewDistance: '30'
+viewCondition: 'null'
+location: spawn,179.35,71.5,101.569
+contents:
+- '&6温泉'
+- '&f------------------------'
+- '&f< &b请往上走 &f>'
+- '&f------------------------'

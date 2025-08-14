@@ -1,0 +1,83 @@
+battle_start:
+  # 与 NPC 开启对战
+  npc:
+    # 是否开启此提示
+    enable: true
+    title: "&eル对战开始ル"
+    sub: "&f正在与训练师 &e%NPC% &f进行对战"
+    # title消息 渐入时间 (tick)
+    fadeIn: 0
+    # title消息 停留时间 (tick)
+    stay: 35
+    # title消息 渐出时间 (tick)
+    fadeOut: 0
+  # 与 玩家对战
+  player:
+    enable: true
+    title: "&eル对战开始ル"
+    sub: "&f正在与玩家 &b%battle_player% &f进行对战"
+    fadeIn: 0
+    stay: 35
+    fadeOut: 0
+  # 与 野生精灵开始对战
+  pokemon:
+    enable: true
+    title: "&eル对战开始ル"
+    sub: "&f正在与精灵 &e%pokemon% &f进行对战"
+    fadeIn: 0
+    stay: 35
+    fadeOut: 0
+  # 与野生 BOSS 开始对战
+  boss:
+    enable: true
+    title: "&eル对战开始ル"
+    sub: "&f正在与BOSS &e%pokemon% &f进行对战"
+    fadeIn: 0
+    stay: 35
+    fadeOut: 0
+BOSS:
+  #
+  #  击败BOSS设置提醒
+  #   如果不需要他提示任何消息 则 直接 将消息设置为空的就行了 比如说不想要绿色boos的击败提示 则如这样改 Uncommon: ""
+  NotBoss: "§6ル提示 §f>>  &b%player%&f击杀了一只一般的BOSS精灵 - &e%pokemon%"
+  Uncommon: "§6ル提示 §f>>  &b%player%&f击杀了一只优秀BOSS精灵 - &e%pokemon%"
+  Common: "§6ル提示 §f>>  &b%player%&f击杀了一只普通的BOSS精灵 - &e%pokemon%"
+  Rare: "§6ル提示 §f>>  &b%player%&f击杀了一只罕见的BOSS精灵 - &e%pokemon%"
+  Epic: "§6ル提示 §f>>  &b%player%&f击杀了一只史诗级的BOSS精灵 - &e%pokemon%"
+  Equal: "§6ル提示 §f>>  &b%player%&f击杀了一只实力相当级的BOSS精灵 - &e%pokemon%"
+  Legendary: "§6ル提示 §f>>  &b%player%&f击杀了一只传说级的BOSS精灵 - &e%pokemon%"
+  Ultimate: "§6ル提示 §f>>  &b%player%&f击杀了一只终极级的BOSS精灵 - &e%pokemon%"
+  Spooky: "§6ル提示 §f>>  &b%player%&f击杀了一只幽灵BOSS精灵 - &e%pokemon%"
+  Drowned: "§6ル提示 §f>>  &b%player%&f击杀了一只溺水BOSS精灵 - &e%pokemon%"
+
+# 捕捉精灵提示 捕捉部分配置写法借鉴于其他插件
+Capture:
+  type:
+    pokemon: "普通精灵"
+    shiny: "闪光精灵"
+    legendary: "神兽"
+    legendary_shiny: "闪光神兽"
+    ultrabeast: "异兽"
+    ultrabeast_shiny: "闪光异兽"
+  bar:
+    enable: true
+    text: "§6ル提示 §f>>  &b%player% &f使用&f%ball%&f捕捉到&e%type% %pokemon% &f个体&f(%ivs%%)"
+  bossbar:
+    enable: false
+    time: 25
+    text: "&3%player% 使用%ball%捕捉到%type% %pokemon% 个体(%ivs%%)"
+spawn:
+  # 神兽刷新提示
+  # 使用此功能前 建议关闭神奇宝贝配置文件config/pixelmon.hocon 内的 displayLegendaryGlobalMessage=false
+  # 设置为 false 后将不再提示原版的神兽刷新提示
+  legendary:
+    # 是否启用提示
+    enable: false
+    msg: "§6ル提示 §f>>  &f一只 &e神兽 %pokemon% &f降临到精灵大陆 个体&f(%ivs%%) &f性格&f(%nature%) &f特性&f(%ability%) &f附近玩家: &b%player%"
+
+  # 异兽刷新提示
+  ultrabeast:
+    # 是否启用提示
+   enable: false
+   msg: "§6ル提示 §f>>  &f一只 &e异兽 %pokemon% &f降临到究极世界 个体&f(%ivs%%) &f性格&f(%nature%) &f特性&f(%ability%) &f附近玩家: &b%player%"
+

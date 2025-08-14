@@ -1,0 +1,28 @@
+Debug:
+  # 监听区块读取
+  ChunkLoad: false
+  # 监听区块卸载
+  ChunkunLoad: false
+  # 监听实体生成
+  EntitySpawn: false
+  # 区块被重置时，输出处理日志
+  ChunkRemove: true
+  # 方块被清除时，输出处理日志
+  BlockRemove: true
+  # 实体被清理时，输出处理日志
+  EntityRemove: true
+  # 特定实体被清理时，输出处理日志
+  ChunkEntityRemove: true
+
+#消息提示
+Message:
+  #当玩家正处于区块重置去并即将被传送到安全区域时的提示
+  RemoveChunk: "§7你所在的区块正在被重置，为安全考虑，自动将你传送到安全区域。"
+  NoPerm: "§7你没有权限怎么做。"
+
+#安全点配置
+SafeLocation:
+  world: world
+  x: 1
+  y: 100
+  z: 1

@@ -1,0 +1,188 @@
+###################################################################
+#                             配置声明                            #
+###################################################################
+#    此配置由清影 QQ 2976877702 制作！
+#    龙核教学可联系清影 QQ 2976877702
+#    含 10w 字龙核wiki详解,60+视频教学,海量例子!
+###################################################################
+#                             配置设置                            #
+###################################################################
+# 此itemtip识别的关键词
+match: '*'
+# 此itemtip的显示优先级
+priority: -99
+# 背景颜色
+背景颜色: '171,171,171,200'
+描边颜色: '38,36,35,255'
+分割线颜色: '38,36,35,255'
+# 限制每多少毫秒才刷新一次,可防止界面掉帧
+updateInterval: 16
+# 滚动开启行数
+number: "8"
+###################################################################
+#                               触发器                             #
+###################################################################
+Functions:
+  open: |-
+    界面变量.额外宽度 = "12";
+    界面变量.额外高度 = "12";
+    方法.异步执行方法('提示闪烁');
+  提示闪烁: |-
+    界面变量.闪烁值 > '1000'?{
+      界面变量.闪烁值 = '0';
+    }:{
+      界面变量.闪烁值 = 界面变量.闪烁值 + 17;
+    };
+    方法.延时(17);
+    方法.异步执行方法('提示闪烁');
+  wheel: |-
+    界面变量.额外深度 = '2';
+    界面变量.滚动组底部 = 方法.取组件值('lore','y')+方法.取组件值('lore','height');
+    界面变量.滚动组下限 = 方法.取组件值('背景','y')+方法.取组件值('背景','height');
+    界面变量.可滚动范围 = 界面变量.滚动组底部 - 界面变量.滚动组下限 + 界面变量.额外深度 + 界面变量.已滚动距离;
+    界面变量.可滚动范围 > '0' ?{
+      界面变量.滚动速度 = "10";
+      界面变量.单次滚动距离 = 方法.min(界面变量.可滚动范围/界面变量.滚动速度,'10');
+      (方法.取组件值('测试滚动文字','height') > 方法.取组件值('背景','height')) ? {
+        (界面变量.可滚动范围 <= '0')?{界面变量.可滚动范围 = '0'}:0;
+      } : 0;
+      界面变量.已滚动距离 = 界面变量.已滚动距离 - 方法.取滚轮值 * 界面变量.单次滚动距离;
+      界面变量.已滚动距离 < 0 ? {界面变量.已滚动距离 = 0;}:{界面变量.已滚动距离 >= 界面变量.可滚动范围 ? {界面变量.已滚动距离 = 界面变量.可滚动范围;}:0;};
+    }:0;
+  preRender: |-
+    方法.取组件值('背景','y')+方法.取组件值('背景','height')+20 > 方法.取屏幕高度?{
+      界面变量.Y = 方法.取鼠标Y + (方法.取屏幕高度-(方法.取组件值('背景','y')+方法.取组件值('背景','height'))) - 20;
+    }:{
+      界面变量.Y = 方法.取鼠标Y - 5;
+    };
+    方法.取文本高度(界面变量.lines)+25 > (方法.取yaml值('number')+2)*10 ?{
+      方法.设置组件值('背景','height',(方法.取yaml值('number')+2)*10);
+      界面变量.tip = '滚动查看详情';
+    }:{
+      方法.设置组件值('背景','height',name.height+lore.height+分割线.height+12);
+      lore.height <= '0'?{界面变量.位移值 = '-2.5';}:0;
+    };
+    (方法.是否包含(方法.取物品名(方法.取物品('mouse')),'DragonCore_ToolTip_')=='true')?{
+      方法.设置组件值('背景','width',(方法.取文本宽度(界面变量.lines) + 12));
+      方法.设置组件值('背景','height',方法.取组件值('lore','height') + 12);
+      方法.设置组件值('name','visible','false');
+      方法.设置组件值('分割线','visible','false');
+      方法.设置组件值('lore','limitY','0');
+      方法.设置组件值('lore','limitHeight','h');
+      方法.设置组件值('lore','y',界面变量.Y+6);
+    }:0;
+###################################################################
+#                              界面设置                            #
+###################################################################
+背景:
+  type: texture
+  x: 方法.取鼠标X + 6
+  y: 界面变量.Y
+  width: 方法.取文本宽度(界面变量.lines) + 12
+  height: 方法.min(方法.取文本高度(界面变量.lines),140) + 12
+  texture: 方法.取yaml值('背景颜色')
+name:
+  type: label
+  x: 背景.x + 背景.width*0.5
+  y: 背景.y + 5 - 界面变量.位移值
+  texts: 界面变量.lines.0
+  center: true
+分割线:
+  type: 'texture'
+  x: 背景.x + 背景.width*0.5 - 分割线.width*0.5
+  y: 背景.y + 17
+  width: 方法.min(背景.width*0.84,方法.max(name.width,'80'))
+  height: 1
+  texture: 方法.取yaml值('分割线颜色')
+  visible: 方法.取文本宽度(界面变量.lines) > '0'
+lore:
+  type: 'label'
+  x: 背景.x + 6
+  y: 背景.y + 21 - 界面变量.已滚动距离
+  texts: 界面变量.lines
+  limitX: '背景.x'
+  limitY: '背景.y+21'
+  limitWidth: '背景.width'
+  limitHeight: '背景.height-23'
+  visible: 方法.取文本宽度(界面变量.lines) > '0'
+测试:
+  type: 'label'
+  x: 背景.x + 背景.width*0.5
+  y: 背景.y + 背景.height + 3
+  texts: 界面变量.tip
+  center: true
+  visible: 界面变量.tip != '0'
+  alpha: 界面变量.闪烁值/1000 
+###################################################################
+左上角:
+  type: 'texture'
+  x: 背景.x
+  y: 背景.y
+  width: 8
+  height: 8
+  texture: tip贴图/左上.png
+右上角:
+  type: 'texture'
+  x: 背景.x + 背景.width - 右上角.width
+  y: 背景.y
+  width: 左上角.width
+  height: 左上角.height
+  texture: tip贴图/右上.png
+左下角:
+  type: 'texture'
+  x: 背景.x
+  y: 背景.y + 背景.height - 左下角.height
+  width: 左上角.width
+  height: 左上角.height
+  texture: tip贴图/左下.png
+右下角:
+  type: 'texture'
+  x: 背景.x + 背景.width - 右下角.width
+  y: 背景.y + 背景.height - 左下角.height
+  width: 左上角.width
+  height: 左上角.height
+  texture: tip贴图/右下.png
+左边:
+  type: 'texture'
+  x: 背景.x + 1
+  y: 背景.y + 左上角.height
+  width: 1
+  height: 背景.height - 左上角.height - 左下角.height
+  texture: 方法.取yaml值('描边颜色')
+右边:
+  type: 'texture'
+  x: 背景.x + 背景.width - 2
+  y: 背景.y + 左上角.height
+  width: 1
+  height: 背景.height - 右上角.height - 右下角.height
+  texture: 方法.取yaml值('描边颜色')
+上边:
+  type: 'texture'
+  x: 背景.x + 左上角.width
+  y: 背景.y + 1
+  width: 背景.width - 左上角.width - 右上角.width
+  height: 1
+  texture: 方法.取yaml值('描边颜色')
+下边:
+  type: 'texture'
+  x: 背景.x + 左上角.width
+  y: 背景.y + 背景.height - 2
+  width: 背景.width - 右上角.width - 右上角.width
+  height: 1
+  texture: 方法.取yaml值('描边颜色')
+上部:
+  type: 'texture'
+  x: 背景.x + 背景.width/2 - 上部.width/2
+  y: 背景.y - 上部.height/2
+  width: 46
+  height: 8
+  texture: tip贴图/中上.png
+  visible: 界面变量.W > 上部.width+左上角.width+右上角.width
+下部:
+  type: 'texture'
+  x: 背景.x + 背景.width/2 - 下部.width/2
+  y: 背景.y + 背景.height - 下部.height+3
+  width: 37
+  height: 8
+  texture: tip贴图/中下.png
+  visible: 界面变量.W > 上部.width+左上角.width+右上角.width

@@ -1,0 +1,584 @@
+Title:
+  - '神兽商城3'
+
+
+Layout:
+    - 'abcdefghi'
+    - 'jklmnopqr'
+    - 'stuvwxyzA'
+    - 'BCDEFGHIJ'
+    - 'KLMNOPRST'
+    - '   # @   '
+
+Icons:
+#出售内容----------------------------------
+  'a':
+    update: 1
+    display:
+      mats:
+      - '5286'
+      name:
+      - '&c◆ &b黑暗超梦&c◆'
+      lore:
+      - ''
+      - ''
+      - '&7●因重组了梦幻的遗传基因而诞生。据说有着所有宝可梦中最残暴的心。'
+      - ''
+      - '&a生命 &7&o106 &a&l■■■■■ &a攻击 &7&o110 &e&l■■■■■'
+      - '&6物防 &7&o90 &6&l■■■■  &b特攻 &7&o154  &b&l■■■■■■■■'
+      - '&3特防 &7&o90  &3&l■■■■   &d速度 &7&o130 &d&l■■■■■■'
+      - ''
+      - '&b■ &f价格: &e&n2500&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *2500'
+        actions:
+          - 'take-points: 2500'
+          - 'console: givepoke %player_name% Mewtwo 绑定:true 等级:1 特殊材质:8'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  b:
+    update: 1
+    display:
+      mats:
+      - '5286'
+      name:
+      - '&c◆ &b僵尸超梦&c◆'
+      lore:
+      - ''
+      - ''
+      - '&7●因重组了梦幻的遗传基因而诞生。据说有着所有宝可梦中最残暴的心。'
+      - ''
+      - '&a生命 &7&o106 &a&l■■■■■ &a攻击 &7&o110 &e&l■■■■■'
+      - '&6物防 &7&o90 &6&l■■■■  &b特攻 &7&o154  &b&l■■■■■■■■'
+      - '&3特防 &7&o90  &3&l■■■■   &d速度 &7&o130 &d&l■■■■■■'
+      - ''
+      - '&b■ &f价格: &e&n1500&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *1500'
+        actions:
+          - 'take-points: 1500'
+          - 'console: givepoke %player_name% Mewtwo 绑定:true 等级:1 特殊材质:9'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  c:
+    update: 1
+    display:
+      mats:
+      - '5286'
+      name:
+      - '&c◆ &b特工超梦&c◆'
+      lore:
+      - ''
+      - ''
+      - '&7●因重组了梦幻的遗传基因而诞生。据说有着所有宝可梦中最残暴的心。'
+      - ''
+      - '&a生命 &7&o106 &a&l■■■■■ &a攻击 &7&o110 &e&l■■■■■'
+      - '&6物防 &7&o90 &6&l■■■■  &b特攻 &7&o154  &b&l■■■■■■■■'
+      - '&3特防 &7&o90  &3&l■■■■   &d速度 &7&o130 &d&l■■■■■■'
+      - ''
+      - '&b■ &f价格: &e&n1500&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *1500'
+        actions:
+          - 'take-points: 1500'
+          - 'console: givepoke %player_name% Mewtwo 绑定:true 等级:1 特殊材质:6'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+
+  d:
+    update: 1
+    display:
+      mats:
+      - '5286'
+      name:
+      - '&c◆ &b轮回超梦&c◆'
+      lore:
+      - ''
+      - ''
+      - '&7●因重组了梦幻的遗传基因而诞生。据说有着所有宝可梦中最残暴的心。'
+      - ''
+      - '&a生命 &7&o106 &a&l■■■■■ &a攻击 &7&o110 &e&l■■■■■'
+      - '&6物防 &7&o90 &6&l■■■■  &b特攻 &7&o154  &b&l■■■■■■■■'
+      - '&3特防 &7&o90  &3&l■■■■   &d速度 &7&o130 &d&l■■■■■■'
+      - ''
+      - '&b■ &f价格: &e&n2500&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *2500'
+        actions:
+          - 'take-points: 2500'
+          - 'console: givepoke %player_name% Mewtwo 绑定:true 等级:1 特殊材质:4'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  e:
+    update: 1
+    display:
+      mats:
+      - '5286'
+      name:
+      - '&c◆ &b轮回超梦&c◆'
+      lore:
+      - ''
+      - ''
+      - '&7●因重组了梦幻的遗传基因而诞生。据说有着所有宝可梦中最残暴的心。'
+      - ''
+      - '&a生命 &7&o106 &a&l■■■■■ &a攻击 &7&o110 &e&l■■■■■'
+      - '&6物防 &7&o90 &6&l■■■■  &b特攻 &7&o154  &b&l■■■■■■■■'
+      - '&3特防 &7&o90  &3&l■■■■   &d速度 &7&o130 &d&l■■■■■■'
+      - ''
+      - '&b■ &f价格: &e&n2500&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *2500'
+        actions:
+          - 'take-points: 2500'
+          - 'console: givepoke %player_name% Mewtwo 绑定:true 等级:1 特殊材质:4'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  f:
+    update: 1
+    display:
+      mats:
+      - '5286'
+      name:
+      - '&c◆ &b皇家洛奇亚&c◆'
+      lore:
+      - ''
+      - ''
+      - '&7●被传为海神的宝可梦。流传着在暴风雨之夜见过其身影的传说。'
+      - ''
+      - '&a生命 &7&o106 &a&l■■■■■ &a攻击 &7&o90 &e&l■■■■'
+      - '&6物防 &7&o130 &6&l■■■■■■  &b特攻 &7&o90  &b&l■■■■'
+      - '&3特防 &7&o154  &3&l■■■■■■■■   &d速度 &7&o110 &d&l■■■■■■'
+      - ''
+      - '&b■ &f价格: &e&n2500&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *2500'
+        actions:
+          - 'take-points: 2500'
+          - 'console: givepoke %player_name% Lugia 绑定:true 等级:1 特殊材质:4'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  g:
+    update: 1
+    display:
+      mats:
+      - '5286'
+      name:
+      - '&c◆ &b火焰洛奇亚&c◆'
+      lore:
+      - ''
+      - ''
+      - '&7●被传为海神的宝可梦。流传着在暴风雨之夜见过其身影的传说。'
+      - ''
+      - '&a生命 &7&o106 &a&l■■■■■ &a攻击 &7&o90 &e&l■■■■'
+      - '&6物防 &7&o130 &6&l■■■■■■  &b特攻 &7&o90  &b&l■■■■'
+      - '&3特防 &7&o154  &3&l■■■■■■■■   &d速度 &7&o110 &d&l■■■■■■'
+      - ''
+      - '&b■ &f价格: &e&n1500&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *1500'
+        actions:
+          - 'take-points: 1500'
+          - 'console: givepoke %player_name% Lugia 绑定:true 等级:1 特殊材质:6'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  h:
+    update: 1
+    display:
+      mats:
+      - '5286'
+      name:
+      - '&c◆ &b幼年洛奇亚&c◆'
+      lore:
+      - ''
+      - ''
+      - '&7●被传为海神的宝可梦。流传着在暴风雨之夜见过其身影的传说。'
+      - ''
+      - '&a生命 &7&o106 &a&l■■■■■ &a攻击 &7&o90 &e&l■■■■'
+      - '&6物防 &7&o130 &6&l■■■■■■  &b特攻 &7&o90  &b&l■■■■'
+      - '&3特防 &7&o154  &3&l■■■■■■■■   &d速度 &7&o110 &d&l■■■■■■'
+      - ''
+      - '&b■ &f价格: &e&n1500&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *1500'
+        actions:
+          - 'take-points: 1500'
+          - 'console: givepoke %player_name% Lugia 绑定:true 等级:1 特殊材质:7'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  i:
+    update: 1
+    display:
+      mats:
+      - '5286'
+      name:
+      - '&c◆ &bMega洛奇亚&c◆'
+      lore:
+      - ''
+      - ''
+      - '&7●被传为海神的宝可梦。流传着在暴风雨之夜见过其身影的传说。'
+      - ''
+      - '&a生命 &7&o106 &a&l■■■■■ &a攻击 &7&o90 &e&l■■■■'
+      - '&6物防 &7&o130 &6&l■■■■■■  &b特攻 &7&o90  &b&l■■■■'
+      - '&3特防 &7&o154  &3&l■■■■■■■■   &d速度 &7&o110 &d&l■■■■■■'
+      - ''
+      - '&b■ &f价格: &e&n1500&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *1500'
+        actions:
+          - 'take-points: 1500'
+          - 'console: givepoke %player_name% Lugia 绑定:true 等级:1 特殊材质:8'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  j:
+    update: 1
+    display:
+      mats:
+      - '5286'
+      name:
+      - '&c◆ &b融合烈空坐&c◆'
+      lore:
+      - ''
+      - ''
+      - '&7●据说已经生存了数亿年。世间流传着其调解固拉多与盖欧卡之间争斗的传说。'
+      - ''
+      - '&a生命 &7&o105 &a&l■■■■■ &a攻击 &7&o150 &e&l■■■■■■■'
+      - '&6物防 &7&o90 &6&l■■■■■  &b特攻 &7&o150  &b&l■■■■■■■'
+      - '&3特防 &7&o90  &3&l■■■■■   &d速度 &7&o95 &d&l■■■■'
+      - ''
+      - '&b■ &f价格: &e&n1500&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *1500'
+        actions:
+          - 'take-points: 1500'
+          - 'console: givepoke %player_name% Rayquaza 绑定:true 等级:1 特殊材质:5'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  k:
+    update: 1
+    display:
+      mats:
+      - '5286'
+      name:
+      - '&c◆ &b暗黑烈空坐&c◆'
+      lore:
+      - ''
+      - ''
+      - '&7●据说已经生存了数亿年。世间流传着其调解固拉多与盖欧卡之间争斗的传说。'
+      - ''
+      - '&a生命 &7&o105 &a&l■■■■■ &a攻击 &7&o150 &e&l■■■■■■■'
+      - '&6物防 &7&o90 &6&l■■■■■  &b特攻 &7&o150  &b&l■■■■■■■'
+      - '&3特防 &7&o90  &3&l■■■■■   &d速度 &7&o95 &d&l■■■■'
+      - ''
+      - '&b■ &f价格: &e&n1500&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *1500'
+        actions:
+          - 'take-points: 1500'
+          - 'console: givepoke %player_name% Rayquaza 绑定:true 等级:1 特殊材质:6'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  l:
+    update: 1
+    display:
+      mats:
+      - '5286'
+      name:
+      - '&c◆ &b幼年烈空坐&c◆'
+      lore:
+      - ''
+      - ''
+      - '&7●据说已经生存了数亿年。世间流传着其调解固拉多与盖欧卡之间争斗的传说。'
+      - ''
+      - '&a生命 &7&o105 &a&l■■■■■ &a攻击 &7&o150 &e&l■■■■■■■'
+      - '&6物防 &7&o90 &6&l■■■■■  &b特攻 &7&o150  &b&l■■■■■■■'
+      - '&3特防 &7&o90  &3&l■■■■■   &d速度 &7&o95 &d&l■■■■'
+      - ''
+      - '&b■ &f价格: &e&n1500&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *1500'
+        actions:
+          - 'take-points: 1500'
+          - 'console: givepoke %player_name% Rayquaza 绑定:true 等级:1 特殊材质:7'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close'
+  m:
+    update: 1
+    display:
+      mats:
+      - '5286'
+      name:
+      - '&c◆ &b僵尸羁绊变身甲贺忍蛙 &c◆'
+      lore:
+      - ''
+      - '&7● 	用大腿渗出的粘液所制成的手里剑能利落地切断钢丝。'
+      - ''
+      - '&a生命 &7&o72 &a&l■■■■ &a攻击 &7&o95 &e&l■■■■■'
+      - '&6物防 &7&o67 &6&l■■■  &b特攻 &7&o103  &b&l■■■■■■'
+      - '&3特防 &7&o71  &3&l■■■■   &d速度 &7&o122 &d&l■■■■■■'
+      - ''
+      - '&b■ &f价格: &e&n3000&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *3000'
+        actions:
+          - 'take-points: 3000'
+          - 'console: givepoke %player_name% Greninja 绑定:true 等级:1 特殊材质:3'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close' 
+  n:
+    update: 1
+    display:
+      mats:
+      - '5286'
+      name:
+      - '&c◆ &b诅咒羁绊变身甲贺忍蛙 &c◆'
+      lore:
+      - ''
+      - '&7● 	用大腿渗出的粘液所制成的手里剑能利落地切断钢丝。'
+      - ''
+      - '&a生命 &7&o72 &a&l■■■■ &a攻击 &7&o95 &e&l■■■■■'
+      - '&6物防 &7&o67 &6&l■■■  &b特攻 &7&o103  &b&l■■■■■■'
+      - '&3特防 &7&o71  &3&l■■■■   &d速度 &7&o122 &d&l■■■■■■'
+      - ''
+      - '&b■ &f价格: &e&n3000&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *3000'
+        actions:
+          - 'take-points: 3000'
+          - 'console: givepoke %player_name% Greninja 绑定:true 等级:1 特殊材质:6'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close' 
+  o:
+    update: 1
+    display:
+      mats:
+      - '5286'
+      name:
+      - '&c◆ &b刀刺王者羁绊变身甲贺忍蛙 &c◆'
+      lore:
+      - ''
+      - '&7● 	用大腿渗出的粘液所制成的手里剑能利落地切断钢丝。'
+      - ''
+      - '&a生命 &7&o72 &a&l■■■■ &a攻击 &7&o95 &e&l■■■■■'
+      - '&6物防 &7&o67 &6&l■■■  &b特攻 &7&o103  &b&l■■■■■■'
+      - '&3特防 &7&o71  &3&l■■■■   &d速度 &7&o122 &d&l■■■■■■'
+      - ''
+      - '&b■ &f价格: &e&n3000&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *3000'
+        actions:
+          - 'take-points: 3000'
+          - 'console: givepoke %player_name% Greninja 绑定:true 等级:1 特殊材质:10'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close' 
+  p:
+    update: 1
+    display:
+      mats:
+      - '5286'
+      name:
+      - '&c◆ &b黑丝怪力 &c◆'
+      lore:
+      - ''
+      - '&7● 四只手臂在肉搏战中毫无死角。能在瞬间击出千发以上的拳击压倒对手，是当之无愧的豪杰。。'
+      - ''
+      - '&a生命 &7&o90 &a&l■■■■■ &a攻击 &7&o130 &e&l■■■■■■'
+      - '&6物防 &7&o80 &6&l■■■  &b特攻 &7&o65  &b&l■■■'
+      - '&3特防 &7&o85  &3&l■■■■   &d速度 &7&o55 &d&l■■■'
+      - ''
+      - '&b■ &f价格: &e&n1000&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *1000'
+        actions:
+          - 'take-points: 1000'
+          - 'console: givepoke %player_name% Machamp 绑定:true 等级:1 特殊材质:3'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close' 
+  q:
+    update: 1
+    display:
+      mats:
+      - '5286'
+      name:
+      - '&c◆ &d大力王怪力 &c◆'
+      lore:
+      - ''
+      - '&7● 四只手臂在肉搏战中毫无死角。能在瞬间击出千发以上的拳击压倒对手，是当之无愧的豪杰。'
+      - ''
+      - '&a生命 &7&o90 &a&l■■■■■ &a攻击 &7&o130 &e&l■■■■■■'
+      - '&6物防 &7&o80 &6&l■■■  &b特攻 &7&o65  &b&l■■■'
+      - '&3特防 &7&o85  &3&l■■■■   &d速度 &7&o55 &d&l■■■'
+      - ''
+      - '&b■ &f价格: &e&n1000&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *1000'
+        actions:
+          - 'take-points: 1000'
+          - 'console: givepoke %player_name% Machamp 绑定:true 等级:1 特殊材质:2'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close' 
+  r:
+    update: 1
+    display:
+      mats:
+      - '5286'
+      name:
+      - '&c◆ &d酋雷姆超梦 &c◆'
+      lore:
+      - ''
+      - '&7● 因重组了梦幻的遗传基因而诞生。据说有着所有宝可梦中最残暴的心。'
+      - ''
+      - '&a生命 &7&o106 &a&l■■■■■ &a攻击 &7&o110 &e&l■■■■■'
+      - '&6物防 &7&o90 &6&l■■■■  &b特攻 &7&o154  &b&l■■■■■■■■'
+      - '&3特防 &7&o90  &3&l■■■■   &d速度 &7&o130 &d&l■■■■■■'
+      - ''
+      - '&b■ &f价格: &e&n2500&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *2500'
+        actions:
+          - 'take-points: 2500'
+          - 'console: givepoke %player_name% Mewtwo 绑定:true 等级:1 特殊材质:12'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close' 
+  s:
+    update: 1
+    display:
+      mats:
+      - '5286'
+      name:
+      - '&c◆ &d幼年超梦 &c◆'
+      lore:
+      - ''
+      - '&7●因重组了梦幻的遗传基因而诞生。据说有着所有宝可梦中最残暴的心。'
+      - ''
+      - '&a生命 &7&o106 &a&l■■■■■ &a攻击 &7&o110 &e&l■■■■■'
+      - '&6物防 &7&o90 &6&l■■■■  &b特攻 &7&o154  &b&l■■■■■■■■'
+      - '&3特防 &7&o90  &3&l■■■■   &d速度 &7&o130 &d&l■■■■■■'
+      - ''
+      - '&b■ &f价格: &e&n1500&7 &c钻石'
+    actions:
+      left:
+        condition: 'points *1500'
+        actions:
+          - 'take-points: 1500'
+          - 'console: givepoke %player_name% Mewtwo 绑定:true 等级:1 特殊材质:7'
+          - 'tell: &d商城&f ➦ &a购买成功!'
+          - 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+          - 'close'
+        deny-actions:
+          - 'tell: &d商城&f ➦ &c钻石不够哦!'
+          - 'close' 
+ 
+#出售内容----------------------------------
+          
+          
+          
+          
+          
+          
+          
+#返回菜单----------------------------------
+  '#':
+    display:
+      mats: 'FEATHER'
+      name: "&b上一页"
+    actions:
+      all: 
+        - 'open: 神兽商城3 '
+  '@':
+    display:
+      mats: 'FEAHTER'
+      name: "&b下一页"
+    actions:
+      all: 
+        - 'open: '
+#返回菜单----------------------------------

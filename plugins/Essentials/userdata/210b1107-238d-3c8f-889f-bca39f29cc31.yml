@@ -1,0 +1,21 @@
+lastAccountName: LJXX
+timestamps:
+  login: 1741271654194
+  logout: 1741271806659
+  lastteleport: 1737443190269
+ipAddress: 127.0.0.1
+lastlocation:
+  world: spawn
+  x: 78.97631610000147
+  y: 91.0
+  z: 217.40960673243296
+  yaw: -231.29828
+  pitch: 10.650014
+logoutlocation:
+  world: spawn
+  x: 68.74570588640881
+  y: 73.0
+  z: 249.18147371919665
+  yaw: 8.55191
+  pitch: 16.800032
+money: '988100.0'

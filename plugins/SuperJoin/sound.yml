@@ -1,0 +1,7 @@
+#登录全服声音发送
+#可以为全服玩家发送音效
+Golbal: 
+    use: false
+    type: ENTITY_ENDERDRAGON_GROWL
+    a: 1
+    b: 1

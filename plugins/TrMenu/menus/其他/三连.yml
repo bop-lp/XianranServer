@@ -1,0 +1,152 @@
+Title:
+  - '&e♦&c&l三连系统'
+
+Layout:
+  - - '*********'
+    - '* 1 2 3 *'
+    - '*       *'
+    - '* 4 5 6 *'
+    - '****+****'
+
+Bindings:
+  Commands:
+Events:
+  Open:
+    - 'sound: BLOCK_CHEST_OPEN-0.1-0'
+  Close:
+    - 'sound: BLOCK_CHEST_CLOSE-0.1-0'
+
+Button:
+  '*':
+    update: 1
+    display:
+      mats: 'black_stained_glass_pane'
+      name: '&a余额信息'
+      lore:
+      - ''
+      - ' &b剩余钻石: &f%playerpoints_points%  '
+      - ' &e剩余金币: &f%vault_eco_balance_fixed%  '
+      - ''
+  +:
+    update: 1
+    display:
+      mats: '288'
+      name: '&c关闭'
+      lore: []
+    actions:
+      all:
+        - 'close'
+  1:
+    update: 1
+    display:
+      mats: '<skull:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmViYWVmNjI5M2I2Yjk3ZTg5NjNhYzEwZWU2Y2ZhODIzM2RjZjAzZDQwNWY5MWY3YmE1Y2VlZjM0MmY0MTJiYSJ9fX0=>'
+      name: '&6第1期视频'
+      lore:
+      - ''
+      - '&F&m         &F&m        &F&m         &F&m        '
+      - ' &b▣ &f<&c左键&f> &a绑定账号 &b▣  '
+      - ''
+      - ' &b▣ &f<&d右键&f> &e打开三连视频链接 &b▣  ' 
+      - '&F&m         &F&m        &F&m         &F&m        '
+      - ''
+    actions:
+      left:
+        - 'close'
+        - 'command: bv login'
+      right:
+        - 'close'
+        - 'message: &c=============&b点击链接打开视频&c============='
+        - 'message: &ehttps://www.bilibili.com/video/第一个视频BV号/'
+        - 'message: &c======================================'
+        # 'message: 修改视频地址'
+        - 'sound: ENTITY_EXPERIENCE_ORB_PICKUP-1-2'
+  2:
+    update: 1
+    display:
+      mats: '<skull:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmViYWVmNjI5M2I2Yjk3ZTg5NjNhYzEwZWU2Y2ZhODIzM2RjZjAzZDQwNWY5MWY3YmE1Y2VlZjM0MmY0MTJiYSJ9fX0=>'
+      name: '&6第2期视频'
+      lore:
+      - ''
+      - '&F&m         &F&m        &F&m         &F&m        '
+      - ' &b▣ &f<&c左键&f> &a绑定账号 &b▣  '
+      - ''
+      - ' &b▣ &f<&d右键&f> &e打开三连视频链接 &b▣  ' 
+      - '&F&m         &F&m        &F&m         &F&m        '
+      - ''
+    actions:
+      left:
+        - 'close'
+        - 'command: bv login'
+      right:
+        - 'close'
+        - 'message: &c=============&b点击链接打开视频&c============='
+        - 'message: &ehttps://www.bilibili.com/video/第二个视频BV号/'
+        - 'message: &c======================================'
+        # 'message: 修改视频地址'
+        - 'sound: ENTITY_EXPERIENCE_ORB_PICKUP-1-2'
+  3:
+    update: 1
+    display:
+      mats: '<skull:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmViYWVmNjI5M2I2Yjk3ZTg5NjNhYzEwZWU2Y2ZhODIzM2RjZjAzZDQwNWY5MWY3YmE1Y2VlZjM0MmY0MTJiYSJ9fX0=>'
+      name: '&6第3期视频'
+      lore:
+      - ''
+      - '&F&m         &F&m        &F&m         &F&m        '
+      - ' &b▣ &f<&c左键&f> &a绑定账号 &b▣  '
+      - ''
+      - ' &b▣ &f<&d右键&f> &e打开三连视频链接 &b▣  ' 
+      - '&F&m         &F&m        &F&m         &F&m        '
+      - ''
+    actions:
+      left:
+        - 'close'
+        - 'command: bv login'
+      right:
+        - 'close'
+        - 'message: &c=============&b点击链接打开视频&c============='
+        - 'message: &ehttps://www.bilibili.com/video/第三个视频BV号/'
+        - 'message: &c======================================'
+        # 'message: 修改视频地址'
+        - 'sound: ENTITY_EXPERIENCE_ORB_PICKUP-1-2'
+  4:
+    update: 1
+    display:
+      mats: 'PIXELMON_GIFT_BOX'
+      name: '&6领取奖励'
+      lore:
+      - ''
+      - '&F&m         &F&m        '
+      - ' &b▣ &c点击领取 &b▣  '
+      - '&F&m         &F&m        '
+      - ''
+    actions:
+      left:
+        - 'command: bv receive 第1期视频BV号'
+  5:
+    update: 1
+    display:
+      mats: 'PIXELMON_GIFT_BOX'
+      name: '&6领取奖励'
+      lore:
+      - ''
+      - '&F&m         &F&m        '
+      - ' &b▣ &c点击领取 &b▣  '
+      - '&F&m         &F&m        '
+      - ''
+    actions:
+      left:
+        - 'command: bv receive 第2期视频BV号'
+  6:
+    update: 1
+    display:
+      mats: 'PIXELMON_GIFT_BOX'
+      name: '&6领取奖励'
+      lore:
+      - ''
+      - '&F&m         &F&m        '
+      - ' &b▣ &c点击领取 &b▣  '
+      - '&F&m         &F&m        '
+      - ''
+    actions:
+      left:
+        - 'command: bv receive 第3期视频BV号'

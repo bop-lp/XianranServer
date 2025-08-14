@@ -1,0 +1,5 @@
+name: 个体训练button
+text: 打开
+commands:
+- op:ptg
+permission: ''

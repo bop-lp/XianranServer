@@ -1,0 +1,11 @@
+
+随便一个名字:
+  # 监听的路径
+  Path: "plugins/DragonCore"
+  # 过滤器: 仅监听以.yml结尾的文件
+  Filter: ".yml"
+  # 是否包括子文件夹
+  SubDir: true
+  # 执行的指令
+  Commands:
+    - "dragoncore reload"

@@ -1,0 +1,15 @@
+UID13:
+  commands:
+  - pokegive %player% Butterfree s
+  - eco give %player% 5000
+  use: false
+  GetTime: 1639540980714
+  UseTime: 0
+UID32:
+  commands:
+  - pokegive %player% Galvantula s
+  - give %player% 4875 2
+  - eco give %player% 10000
+  use: false
+  GetTime: 1642219381541
+  UseTime: 0

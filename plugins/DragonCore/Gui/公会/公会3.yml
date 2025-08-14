@@ -1,0 +1,218 @@
+match: "捐赠"
+allowEscClose: false
+Functions:
+  keyPress: "(方法.取当前按下键=='E' || 方法.取当前按下键=='ESCAPE')?{方法.异步执行方法('关闭界面');}:10"
+  open: |-
+    方法.异步执行方法('每秒重新计算绘制起始点和更新变量');
+
+  关闭界面: |-
+    界面变量.关闭时间=方法.取当前时间;
+    方法.延时(100);
+    方法.关闭界面;
+    
+
+  每秒重新计算绘制起始点和更新变量: |-
+    界面变量.x=(方法.取屏幕宽度-方法.取组件值('背景_texture','width'))/2;
+    界面变量.y=(方法.取屏幕高度-方法.取组件值('背景_texture','height'))/2;
+    方法.更新变量值('vault_eco_balance_fixed');
+    方法.更新变量值('playerpoints_points');
+    方法.更新变量值('localtime_time');
+    方法.更新变量值('pokepapi_ndexfindpercent','vault_prefix','renamecard_name','vault_suffix','combatpower_me','combatpower_玩家排名','guild_name','guild_member_position','guild_member_donated_gmoney','guild_member_join_time','guild_ranking','guild_owner','guild_member_count','guild_max_member_count','guild_creation_time','guild_bank_gmoney','guild_online_member_count','ap_armor:max','ap_defense','ap_pvp_defense','ap_pve_defense','ap_crit_resist:max','ap_vampire_resist:max','ap_reflection:max','ap_reflection_rate:max','ap_dodge:max','ap_shield_block:max','ap_remote_immune:max','ap_health:max','ap_restore','ap_restore_ratio:max','ap_accumulate_addition:max','ap_accumulate_disturb:max','ap_moving:max','ap_exp_addition:max','ap_summon_intensity:max','ap_shoot_speed:max','ap_shoot_spread:max','ap_shoot_through:max','ap_combatpower');
+    方法.延时(1000);
+    方法.异步执行方法('每秒重新计算绘制起始点和更新变量');
+
+背景_texture:
+  x: "界面变量.x-1"
+  y: "界面变量.y-1"
+  alpha: "方法.取界面存活时间/300"
+  width: "500"
+  height: "265"
+  texture: "商城/ui_6.png"
+  actions:
+    preRender: "(界面变量.关闭时间>0) ? {界面变量.y = 界面变量.x+方法.取当前时间-界面变量.关闭时间;}:0;"
+  
+钻石_label:
+  x: "界面变量.x+400"
+  y: "界面变量.y+22"
+  texts: "方法.合并文本('§f',方法.取变量('playerpoints_points'))"
+  alpha: "方法.取界面存活时间/700"
+  tip:
+    - "钻石"
+  scale: 1.2
+充值_texture:
+  x: "界面变量.x+450"
+  y: "界面变量.y+20"
+  width: "15"
+  height: "15"
+  texture: "菜单/cz.png"
+  textureHovered: "菜单/czc.png"
+  actions:
+    click: "方法.关闭界面;方法.执行按键指令('充值')"
+  tip:
+    - "充值"
+
+金币_label:
+  x: "界面变量.x+290"
+  y: "界面变量.y+22"
+  texts: "方法.合并文本('§f',方法.取变量('vault_eco_balance_fixed'))"
+  alpha: "方法.取界面存活时间/700"
+  tip:
+    - "金币"
+  scale: 1.2
+返回按钮_texture:
+  x: "界面变量.x+466"
+  y: "界面变量.y+16"
+  texture: "商城/fh.png"
+  textureHovered: "商城/fhc.png"
+  width: "20"
+  height: "20"
+  tip:
+    - "&7返回"
+  actions:
+    click_left: "方法.聊天('/guild gui main')"
+    
+公会名_label:
+  x: "界面变量.x+54"
+  y: "界面变量.y+75"
+  texts: "方法.合并文本('§f',方法.取变量('guild_name'))"
+  alpha: "方法.取界面存活时间/700"
+公会主人_label:
+  x: "界面变量.x+38"
+  y: "界面变量.y+91"
+  texts: "方法.合并文本('§f',方法.取变量('guild_owner'))"
+  alpha: "方法.取界面存活时间/700"
+公会排名_label:
+  x: "界面变量.x+55"
+  y: "界面变量.y+107"
+  texts: "方法.合并文本('§f',方法.取变量('guild_ranking'))"
+  alpha: "方法.取界面存活时间/700"
+职位_label:
+  x: "界面变量.x+38"
+  y: "界面变量.y+122"
+  texts: "方法.合并文本('§f',方法.取变量('guild_member_position'))"
+  alpha: "方法.取界面存活时间/700"
+成员数量_label:
+  x: "界面变量.x+38"
+  y: "界面变量.y+138"
+  texts: "方法.合并文本('§f',方法.取变量('guild_member_count'))"
+  alpha: "方法.取界面存活时间/700"
+成员加入时间_label:
+  x: "界面变量.x+56"
+  y: "界面变量.y+154"
+  texts: "方法.合并文本('§f',方法.取变量('guild_member_join_time'))"
+  alpha: "方法.取界面存活时间/700"
+公会最大成员数量_label:
+  x: "界面变量.x+56"
+  y: "界面变量.y+169"
+  texts: "方法.合并文本('§f',方法.取变量('guild_max_member_count'))"
+  alpha: "方法.取界面存活时间/700"
+公会数量1_label:
+  x: "界面变量.x+56"
+  y: "界面变量.y+170"
+  texts: "方法.合并文本('§f',方法.取变量('guild_member_count'))"
+  alpha: "方法.取界面存活时间/700"
+公会最大成员数量_label:
+  x: "界面变量.x+56"
+  y: "界面变量.y+186"
+  texts: "方法.合并文本('§f',方法.取变量('guild_max_member_count'))"
+  alpha: "方法.取界面存活时间/700"
+公会创建时间_label:
+  x: "界面变量.x+56"
+  y: "界面变量.y+201"
+  texts: "方法.合并文本('§f',方法.取变量('guild_creation_time'))"
+  alpha: "方法.取界面存活时间/700"
+公会币储备_label:
+  x: "界面变量.x+63"
+  y: "界面变量.y+216"
+  texts: "方法.合并文本('§f',方法.取变量('guild_bank_gmoney'))"
+  alpha: "方法.取界面存活时间/700"
+公会在线成员数_label:
+  x: "界面变量.x+56"
+  y: "界面变量.y+232"
+  texts: "方法.合并文本('§f',方法.取变量('guild_online_member_count'))"
+  alpha: "方法.取界面存活时间/700"
+    
+    
+
+    
+    
+我的公会_slot:
+  x: "界面变量.x+241"
+  y: "界面变量.y+225"
+  identifier: "container_50"
+  alpha: "方法.取界面存活时间/700"
+  
+上一页_slot:
+  x: "界面变量.x+23.5"
+  y: "界面变量.y+225"
+  identifier: "container_45"
+  alpha: "方法.取界面存活时间/700"
+下一页_slot:
+  x: "界面变量.x+458.5"
+  y: "界面变量.y+225"
+  identifier: "container_53"
+  alpha: "方法.取界面存活时间/700"
+    
+    
+1-2_slot:
+  x: "界面变量.x+108.5"
+  y: "界面变量.y+47"
+  identifier: "container_11"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.8
+1-3_slot:
+  x: "界面变量.x+168.5"
+  y: "界面变量.y+47"
+  identifier: "container_12"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.8
+1-4_slot:
+  x: "界面变量.x+228.5"
+  y: "界面变量.y+47"
+  identifier: "container_13"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.8
+1-5_slot:
+  x: "界面变量.x+288.5"
+  y: "界面变量.y+47"
+  identifier: "container_14"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.8
+1-6_slot:
+  x: "界面变量.x+348.5"
+  y: "界面变量.y+47"
+  identifier: "container_15"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.8
+1-7_slot:
+  x: "界面变量.x+410.5"
+  y: "界面变量.y+47"
+  identifier: "container_16"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.8
+2-3_slot:
+  x: "界面变量.x+168.5"
+  y: "界面变量.y+97"
+  identifier: "container_10"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.8
+2-4_slot:
+  x: "界面变量.x+228.5"
+  y: "界面变量.y+97"
+  identifier: "container_21"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.8
+2-5_slot:
+  x: "界面变量.x+288.5"
+  y: "界面变量.y+97"
+  identifier: "container_22"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.8
+2-6_slot:
+  x: "界面变量.x+348.5"
+  y: "界面变量.y+97"
+  identifier: "container_23"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.8
+
+

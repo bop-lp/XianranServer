@@ -1,0 +1,308 @@
+
+
+
+
+
+
+
+
+
+Inventory:
+  size: 54
+  title: "&6&lPIXEL&E&LMON"
+Items:
+  head:
+    type: SKULL_ITEM
+    amount: 1
+    data: 3
+    name: "&a个人信息"
+    lore:
+      - " "
+      - " &e今日在线: &f%onlinereward_day%分钟 "
+      - " &e总在线: &f%onlinereward_all%分钟 "
+      - " "
+    slot: 4
+  fg:
+    type: STAINED_GLASS_PANE
+    amount: 1
+    data: 15
+    name: "&f"
+    lore: [ ]
+    slots: 0-3,5-9,17,18,26,27,35,36,44-53
+  30f:
+    type: PIXELMON_GIFT_BOX
+    data: 0
+    amount: 3
+    name: "&a30分钟"
+    lore:
+      - " "
+      - " &b奖励列表:"
+      - " &f ▣ 精灵球 x5 "
+      - " &f ▣ 金币 x300 "
+      - " &f ▣ 活跃度 x20 "
+      - " &f ▣ &e全复药x5 "
+      - " "
+      - " &a点击领取该奖励&f(%status%&f) "
+      - " "
+    slot: 11
+    online: 30
+    commands:
+      - "give %player% 5947 5"
+      - "eco give %player% 300"
+      - "give %player% 4435 5"
+      - "nye give %player% 活跃度 20"
+    permission: ""
+  60f:
+    type: PIXELMON_GIFT_BOX
+    data: 0
+    amount: 6
+    name: "&a60分钟"
+    lore:
+      - " "
+      - " &b奖励列表:"
+      - " &f ▣ 蛋糕x20 "
+      - " &f ▣ 金币 x500 "
+      - " &f ▣ 好伤药x16 "
+      - " &f ▣ 活跃度 x30 "
+      - " &f ▣ &e卡牌补充包 x1 "
+      - " "
+      - " &a点击领取该奖励&f(%status%&f) "
+      - " "
+    slot: 13
+    online: 60
+    commands:
+      - "give %player% 354 20"
+      - "eco give %player% 500"
+      - "give %player% 4442 16"
+      - "nye give %player% 活跃度 20"
+      - "give %player% 5749 1"
+  90f:
+    type: PIXELMON_GIFT_BOX
+    data: 0
+    amount: 9
+    name: "&a90分钟"
+    lore:
+      - " "
+      - " &b奖励列表:"
+      - " &f ▣ 奇迹汽水 x10 "
+      - " &f ▣ 金币 x500 "
+      - " &f ▣ 活跃度 x30 "
+      - " &f ▣ &ePP多项补全剂 x16 "
+      - " "
+      - " &a点击领取该奖励&f(%status%&f) "
+      - " "
+    slot: 15
+    online: 90
+    commands:
+      - "give %player% 5461 10"
+      - "eco give %player% 500"
+      - "give %player% 4432 16"
+      - "nye give %player% 活跃度 30"
+  120f:
+    type: PIXELMON_GIFT_BOX
+    data: 0
+    amount: 12
+    name: "&a120分钟"
+    lore:
+      - " "
+      - " &b奖励列表:"
+      - " &f ▣ 金币 x500 "
+      - " &f ▣ 神奇糖果x5 "
+      - " &f ▣ 活跃度 x50 "
+      - " &f ▣ &e高级球x30 "
+      - " "
+      - " &a点击领取该奖励&f(%status%&f) "
+      - " "
+    slot: 20
+    online: 120
+    commands:
+      - "eco give %player% 500"
+      - "give %player% 4415 30"
+      - "give %player% 5262 30"
+      - "nye give %player% 活跃度 50"
+  150f:
+    type: PIXELMON_GIFT_BOX
+    data: 0
+    amount: 15
+    name: "&a150分钟"
+    lore:
+      - " "
+      - " &b奖励列表:"
+      - " &f ▣ 金币 x500 "
+      - " &f ▣ 活跃度 x50 "
+      - " &f ▣ &b榴石果x30 "
+      - " &f ▣ &e银色沙漏 x 2"
+      - " "
+      - " &a点击领取该奖励&f(%status%&f) "
+      - " "
+    slot: 22
+    online: 150
+    commands:
+      - "eco give %player% 500"
+      - "give %player% 4471 30"
+      - "nye give %player% 活跃度 50"
+      - "give %player% 4595 2"
+  180f:
+    type: PIXELMON_GIFT_BOX
+    data: 0
+    amount: 18
+    name: "&a180分钟"
+    lore:
+      - " "
+      - " &b奖励列表:"
+      - " &f ▣ 精灵球 x10 "
+      - " &f ▣ 金币 x500 "
+      - " &f ▣ 活跃度 x50 "
+      - " &f ▣ &6白银喷雾x5 "
+      - " &f ▣ &e银色沙漏x2"
+      - " "
+      - " &a点击领取该奖励&f(%status%&f) "
+      - " "
+    slot: 24
+    online: 180
+    commands:
+      - "give %player% PIXELMON_POKE_BALL 10"
+      - "eco give %player% 500"
+      - "give %player% 4595 2"
+      - "nye give %player% 活跃度 50"
+      - "give %player% 4620 5"
+  250f:
+    type: PIXELMON_GIFT_BOX
+    data: 0
+    amount: 25
+    name: "&a250分钟"
+    lore:
+      - " "
+      - " &b奖励列表:"
+      - " &f ▣ 精灵球 x10 "
+      - " &f ▣ 金币 x500 "
+      - " &f ▣ 活跃度 x50 "
+      - " &f ▣ &6哞哞鲜奶x16 "
+      - " &f ▣ &e比巴果 x30 "
+      - " "
+      - " &a点击领取该奖励&f(%status%&f) "
+      - " "
+    slot: 29
+    online: 250
+    commands:
+      - "give %player% PIXELMON_POKE_BALL 10"
+      - "eco give %player% 1000"
+      - "give %player% 4428 16"
+      - "nye give %player% 活跃度 50"
+      - "give %player% 4473 30"
+  300f:
+    type: PIXELMON_GIFT_BOX
+    data: 0
+    amount: 30
+    name: "&a300分钟"
+    lore:
+      - " "
+      - " &b奖励列表:"
+      - " &f ▣ 精灵球 x10 "
+      - " &f ▣ 金币 x500 "
+      - " &f ▣ 活跃度 x50 "
+      - " &f ▣ &6银色沙漏 x2 "
+      - " &f ▣ &e哈密果 x30 "
+      - " "
+      - " &a点击领取该奖励&f(%status%&f) "
+      - " "
+    slot: 31
+    online: 300
+    commands:
+      - "give %player% PIXELMON_POKE_BALL 10"
+      - "eco give %player% 500"
+      - "nye give %player% 活跃度 50"
+      - "give %player% 4595 2"
+      - "give %player% 4474 30"
+  400f:
+    type: PIXELMON_GIFT_BOX
+    data: 0
+    amount: 40
+    name: "&a400分钟"
+    lore:
+      - " "
+      - " &b奖励列表:"
+      - " &f ▣ 精灵球 x10 "
+      - " &f ▣ 金币 x500 "
+      - " &f ▣ 活跃度 x50 "
+      - " &f ▣ &6金色沙漏 x1 "
+      - " &f ▣ &e萄葡果 x30 "
+      - " "
+      - " &a点击领取该奖励&f(%status%&f) "
+      - " "
+    slot: 33
+    online: 400
+    commands:
+      - "give %player% PIXELMON_POKE_BALL 10"
+      - "eco give %player% 500"
+      - "give %player% 4594 1"
+      - "give %player% 4475 30"
+      - "nye give %player% 活跃度 50"
+  450f:
+    type: PIXELMON_GIFT_BOX
+    data: 0
+    amount: 45
+    name: "&a450分钟"
+    lore:
+      - " "
+      - " &b奖励列表:"
+      - " &f ▣ 精灵球 x10 "
+      - " &f ▣ 金币 x500 "
+      - " &f ▣ 活跃度 x50 "
+      - " &f ▣ &6金色沙漏x1 "
+      - " &f ▣ &e茄番果x30 "
+      - " "
+      - " &a点击领取该奖励&f(%status%&f) "
+      - " "
+    slot: 38
+    online: 450
+    commands:
+      - "give %player% PIXELMON_POKE_BALL 10"
+      - "eco give %player% 500"
+      - "nye give %player% 活跃度 50"
+      - "give %player% 4594 1"
+      - "give %player% 4476 30"
+  550f:
+    type: PIXELMON_GIFT_BOX
+    data: 0
+    amount: 55
+    name: "&a550分钟"
+    lore:
+      - " "
+      - " &b奖励列表:"
+      - " &f ▣ 精灵球 x10 "
+      - " &f ▣ 金币 x500 "
+      - " &f ▣ 活跃度 x50 "
+      - " &f ▣ &6PP极限提升剂x1"
+      - " "
+      - " &a点击领取该奖励&f(%status%&f) "
+      - " "
+    slot: 40
+    online: 550
+    commands:
+      - "give %player% PIXELMON_POKE_BALL 10"
+      - "eco give %player% 500"
+      - "nye give %player% 活跃度 50"
+      - "give %player% 4434 1"
+  640f:
+    type: PIXELMON_GIFT_BOX
+    data: 0
+    amount: 64
+    name: "&a640分钟"
+    lore:
+      - " "
+      - " &b奖励列表:"
+      - " &f ▣ 精灵球 x10 "
+      - " &f ▣ 金币 x500 "
+      - " &f ▣ 活跃度 x80 "
+      - " &f ▣ &6闪光幸运方块x2"
+      - " "
+      - " &a点击领取该奖励&f(%status%&f) "
+      - " "
+    slot: 42
+    online: 640
+    commands:
+      - "give %player% PIXELMON_POKE_BALL 10"
+      - "eco give %player% 500"
+      - "tpl %player% S 2"
+      - "nye give %player% 活跃度 80"

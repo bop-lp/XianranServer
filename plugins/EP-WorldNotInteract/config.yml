@@ -1,0 +1,4 @@
+World:
+  - "spawn"
+  - "cs1"
+SendMessage: "§a你不能在这个世界右键或者左键展示框,或者右键盔甲架"

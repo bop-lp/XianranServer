@@ -1,0 +1,21 @@
+#提示信息
+message: "&c你没有执行该命令的权限！"
+
+#允许绕过(允许拥有nocommands.bypass权限或op玩家绕过被禁用的指令)
+bypass:
+  
+  #启用
+  enabled: true
+  
+  #白名单(禁用允许绕过后有效)
+  whitelist: []
+
+#禁用指令
+commands:
+- /pl
+- /plugins
+- /ver
+- /version
+- /?
+- /mv
+- /mv ^(.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.++)$^

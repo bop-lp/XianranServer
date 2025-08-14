@@ -1,0 +1,10 @@
+serverUUID: 3fc15169-2024-43fa-84e7-80fd1065e59c
+serverUuid: 6584b3b5-256e-4a98-9c69-0132a601d05f
+logFailedRequests: false
+logResponseStatusText: false
+logSentData: false
+# bStats collects some data for plugin authors like how many servers are using their plugins.
+# To honor their work, you should not disable it.
+# This has nearly no effect on the server performance!
+# Check out https://bStats.org/ to learn more :)
+enabled: true

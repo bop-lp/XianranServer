@@ -1,0 +1,46 @@
+#当前文件为定义格式的基础文件
+世界:
+  #文本 支持PAPI变量
+  text: 'パ&f[%multiverse_world_name_colored%&f]'
+  #悬浮提示 支持PAPI
+  tip: 
+  - '&6当前所在位置:'
+  - '&6世界: &d%multiverse_world_name_colored%'
+  - '&6坐标: &aX:%player_x% Y: %player_y% Z: %player_z%'
+  - ''
+  - '&c点击即可TP我!'
+  #点击操作
+  click:
+    #操作类型: [COMMAND,SUGGEST,OPENURL] 
+    #COMMAND代表执行命令
+    #SUGGEST代表命令补全
+    #OPENURL代表打开网址
+    type: 'COMMAND'
+    #命令或网址 支持PAPI
+    command: '/tpa %player_name%'
+公会: 
+  text: '  囕&f<&d%guild_name%&f>'
+  tip: 
+  - '&m-=-=-=-=-=-=-=-=-=-=-=-=-=-=-'
+  - '&6公会排名：&7%guild_ranking%'
+  - '&6创建时间：%guild_creation_time%'
+  - '&6成员数量：%guild_member_count%'
+  - '&6职位：&7%guild_member_position%'
+  - '&m-=-=-=-=-=-=-=-=-=-=-=-=-=-=-'
+名字: 
+  text: '  &b%vault_suffix%%vault_prefix%&f%renamecard_name%'
+  tip: 
+  - '&6该玩家所在位置:'
+  - '&6世界: &d%multiverse_world_name_colored%'
+  - '&6坐标: &aX:%player_x% Y: %player_y% Z: %player_z%'
+  - ''
+  - '&c点击即可TP我!'
+  #点击操作
+  click:
+    #操作类型: [COMMAND,SUGGEST,OPENURL] 
+    #COMMAND代表执行命令
+    #SUGGEST代表命令补全
+    #OPENURL代表打开网址
+    type: 'COMMAND'
+    #命令或网址 支持PAPI
+    command: '/tpa %player_name%'

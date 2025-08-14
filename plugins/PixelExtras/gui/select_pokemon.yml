@@ -1,0 +1,45 @@
+# 界面标题
+title: "&8请选择要操作的精灵"
+# 界面大小
+size: 45
+# 宝可梦状态
+pokemon_status:
+  air:
+    type: BARRIER
+    amount: 1
+    data: 0
+    name: "&c无精灵"
+    lore: [ ]
+  info:
+    name: "&f%pokemon%&f (%star%&f)"
+    lore:
+      - ""
+      - "&7 &k||&f 点击选择该精灵 "
+      - ""
+# 界面物品
+items:
+  fg:
+    type: STAINED_GLASS_PANE
+    amount: 1
+    data: 15
+    name: "&f"
+    lore: [ ]
+    slot: 0-10,12,14,16-28,30,32,34-44
+  pokemon_1:
+    action: 0
+    slot: 11
+  pokemon_2:
+    action: 1
+    slot: 13
+  pokemon_3:
+    action: 2
+    slot: 15
+  pokemon_4:
+    action: 3
+    slot: 29
+  pokemon_5:
+    action: 4
+    slot: 31
+  pokemon_6:
+    action: 5
+    slot: 33

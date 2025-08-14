@@ -1,0 +1,7 @@
+Version: 100
+AutoRefreshWorld:
+- world
+- DIM-1
+- DIM72
+- DIM1
+RefreshPeriodSecond: 1200

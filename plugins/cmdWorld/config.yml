@@ -1,0 +1,27 @@
+Message:
+  reload: §e进入世界执行指令 §f>> §a重载成功.
+  noMoney: §c你没有足够的钱，无法去该世界！
+  takeMoney: §a您成功花费%s元进入该世界
+World:
+  #变量说明 %player% 指向玩家
+  #       %playernowworld%指向玩家传送前的世界
+  #       %worldPerm%指向去该世界所需的权限
+  t2:
+    #世界名
+    worldPerm: pixelextras.pc
+    #去该世界所需的权限
+    money: 1000.00
+    #去该世界至少需要的钱
+    noMoneyCmd:
+      - msg %player% 你的金币不足进入修炼塔！
+      - mv tp %player% spawn
+    #将玩家传送回去，以达到不允许传送的目的
+    #当玩家钱不够而传送的时候
+    NoPerCmds:
+      - msg %player% 不好意思，您没有去修炼塔的权限！
+      - msg %player% 您需要VIP1才能去该修炼塔！
+      - mv tp %player% spawn
+    #没有权限时执行的指令
+    commands:
+      - msg %player% 成功进入修炼塔，扣除1000元！
+    #进入该世界执行的指令

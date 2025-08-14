@@ -1,0 +1,1435 @@
+Crate:
+  CrateType: Roulette
+  CrateName: 抽奖2
+  Preview-Name: '&8奖品预览-道具夺宝'
+  StartingKeys: 0
+  InGUI: true
+  Slot: 21
+  OpeningBroadCast: true
+  BroadCast: §6ル提示 §f>> &b%Player% §f开始了道具夺宝！
+  Item: CHEST
+  Glowing: false
+  Name: '&b道具夺宝'
+  Lore:
+  - '&7这个箱子里都有些什么呢？'
+  - '&7你拥有 &6%Keys% 把钥匙 &7来开启这个抽奖箱'
+  - '&7&l(&e&l!&7&l) 右键点击预览奖品'
+  PhysicalKey:
+    Name: '&b夺宝卷'
+    Lore:
+    - '&7用于在菜单商店【道具夺宝】'
+    Item: PAPER
+    Glowing: false
+  Prizes:
+    '1':
+      DisplayName: '&b强制锻炼器'
+      DisplayItem: PIXELMON_MACHO_BRACE
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PIXELMON_MACHO_BRACE
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '2':
+      DisplayName: '&b不变石'
+      DisplayItem: PIXELMON_EVER_STONE
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PIXELMON_EVER_STONE
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '3':
+      DisplayName: '&b幸运蛋'
+      DisplayItem: PIXELMON_LUCKY_EGG
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PIXELMON_LUCKY_EGG
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '4':
+      DisplayName: '&b学习装置'
+      DisplayItem: PIXELMON_EXP_SHARE
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PIXELMON_EXP_SHARE
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '5':
+      DisplayName: '&b讲究头带'
+      DisplayItem: PIXELMON_CHOICE_BAND
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PIXELMON_CHOICE_BAND
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '6':
+      DisplayName: '&b讲究围巾'
+      DisplayItem: PIXELMON_CHOICE_SCARF
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PIXELMON_CHOICE_SCARF
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '7':
+      DisplayName: '&b讲究眼镜'
+      DisplayItem: PIXELMON_CHOICE_SPECS
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PIXELMON_CHOICE_SPECS
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '8':
+      DisplayName: '&b护符金币'
+      DisplayItem: PIXELMON_AMULET_COIN
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PIXELMON_AMULET_COIN
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '9':
+      DisplayName: '&b红线'
+      DisplayItem: PIXELMON_DESTINY_KNOT
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PIXELMON_DESTINY_KNOT
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '10':
+      DisplayName: '&b强力香草'
+      DisplayItem: PIXELMON_POWER_HERB
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PIXELMON_POWER_HERB
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '11':
+      DisplayName: '&b碧绿石板'
+      DisplayItem: PIXELMON_MEADOW_PLATE
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PIXELMON_MEADOW_PLATE
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '12':
+      DisplayName: '&b火球石板'
+      DisplayItem: PIXELMON_FLAME_PLATE
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PIXELMON_FLAME_PLATE
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '13':
+      DisplayName: '&b水滴石板'
+      DisplayItem: PIXELMON_SPLASH_PLATE
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PIXELMON_SPLASH_PLATE
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '14':
+      DisplayName: '&b蓝天石板'
+      DisplayItem: PIXELMON_SKY_PLATE
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PIXELMON_SKY_PLATE
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '15':
+      DisplayName: '&b玉虫石板'
+      DisplayItem: PIXELMON_INSECT_PLATE
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PIXELMON_INSECT_PLATE
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '16':
+      DisplayName: '&b剧毒石板'
+      DisplayItem: PIXELMON_TOXIC_PLATE
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PIXELMON_TOXIC_PLATE
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '17':
+      DisplayName: '&b雷电石板'
+      DisplayItem: PIXELMON_ZAP_PLATE
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PIXELMON_ZAP_PLATE
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '18':
+      DisplayName: '&b神奇石板'
+      DisplayItem: PIXELMON_MIND_PLATE
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PIXELMON_MIND_PLATE
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '19':
+      DisplayName: '&b岩石石板'
+      DisplayItem: PIXELMON_STONE_PLATE
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PIXELMON_STONE_PLATE
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '20':
+      DisplayName: '&b大地石板'
+      DisplayItem: PIXELMON_EARTH_PLATE
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PIXELMON_EARTH_PLATE
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '21':
+      DisplayName: '&b恶颜石板'
+      DisplayItem: PIXELMON_DREAD_PLATE
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PIXELMON_DREAD_PLATE
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '22':
+      DisplayName: '&b妖怪石板'
+      DisplayItem: PIXELMON_SPOOKY_PLATE
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PIXELMON_SPOOKY_PLATE
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '23':
+      DisplayName: '&b钢铁石板'
+      DisplayItem: PIXELMON_IRON_PLATE
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PIXELMON_IRON_PLATE
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '24':
+      DisplayName: '&b拳头石板'
+      DisplayItem: PIXELMON_FIST_PLATE
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PIXELMON_FIST_PLATE
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '25':
+      DisplayName: '&b冰柱石板'
+      DisplayItem: PIXELMON_ICICLE_PLATE
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PIXELMON_ICICLE_PLATE
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '26':
+      DisplayName: '&b龙之石板'
+      DisplayItem: PIXELMON_DRACO_PLATE
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PIXELMON_DRACO_PLATE
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '27':
+      DisplayName: '&b妖精石板'
+      DisplayItem: PIXELMON_PIXIE_PLATE
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PIXELMON_PIXIE_PLATE
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '28':
+      DisplayName: '&b突击背心'
+      DisplayItem: PIXELMON_ASSAULT_VEST
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PIXELMON_ASSAULT_VEST
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '29':
+      DisplayName: '&b银色沙漏'
+      DisplayItem: PIXELMON_HOURGLASS_SILVER
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PIXELMON_HOURGLASS_SILVER
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '30':
+      DisplayName: '&b金色沙漏'
+      DisplayItem: PIXELMON_HOURGLASS_GOLD
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PIXELMON_HOURGLASS_GOLD
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '31':
+      DisplayName: '&b牧场方块'
+      DisplayItem: PIXELMON_RANCH
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PIXELMON_RANCH
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '32':
+      DisplayName: §b夺宝卷
+      DisplayItem: PAPER
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PAPER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §b夺宝卷
+          lore:
+          - §7用于在菜单商店【道具夺宝】
+          ItemFlags:
+          - HIDE_ATTRIBUTES
+          internal: H4sIAAAAAAAAAONiYOBgEAyO0HUsKSnKTCotSdX1S8xNZeB8umTX03Vzn/Zu52AQQpF2zklNLGJgr0wtLikqTeVgEEGR9Ugsds5PAerXNTQxMzM0NjTjZBCCS/vmp2SmZaYWFXMxMDAwMjNwhIZ6uvjmF5cwMDC/YGbgBHF9UhNBfD8FNgY2x9z80ryS/ZeNwYCDgSU4J7+EgSM3MTMvIzEvhYOBF2402NXC6al5qUWZyXqJJSWJydnBBampKUBj/QtSixJLMvPzQLYCTQGr5XZEqGFgAAAKv95pCAEAAA==
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '33':
+      DisplayName: §3召唤石
+      DisplayItem: PAPER
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PAPER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §3召唤石
+          lore:
+          - §7用于菜单商店【精灵召唤】
+          - §7概率召唤获得幻之宝可梦
+          ItemFlags:
+          - HIDE_ATTRIBUTES
+          internal: H4sIAAAAAAAAAONiYOBgEAyO0HUsKSnKTCotSdX1S8xNZeB82r/m6ZQlz+dv5mAQQpF2zklNLGJgr0wtLikqTeVgEEGR9Ugsds5PSWXgMDQxNrY0NjPnZBCCy/rmp2SmZaYWFXMxMDAwMjNwhIZ6uvjmF5cwMDC/YGbgBHF9UhNBfD8FNgY2x9z80ryS/ZeNwYCDgSU4J7+EgSM3MTMvIzEvhYOBF2402NHC6al5qUWZyXqJJSWJydnBBampKUBj/QtSixJLMvPzQLYCTQGr5XZEqGFgAACeM2FPBwEAAA==
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '34':
+      DisplayName: §e神唤石
+      DisplayItem: PAPER
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PAPER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §e神唤石
+          lore:
+          - §7用于菜单商店【神兽召唤】
+          - §7概率召唤获得传说宝可梦
+          ItemFlags:
+          - HIDE_ATTRIBUTES
+          internal: H4sIAAAAAAAAAONiYOBgEAyO0HUsKSnKTCotSdX1S8xNZeB8vnTe0ylLns/fzMEghCLtnJOaWMTAXplaXFJUmsrBIIIi65FY7JyfksrAbmphbmBgas7JIASX9M1PyUzLTC0q5mJgYGBkZuAIDfV08c0vLmFgYH7BzMAJ4vqkJoL4fgpsDGyOufmleSX7LxuDAQcDS3BOfgkDR25iZl5GYl4KBwMv3Giwm4XTU/NSizKT9RJLShKTs4MLUlNTgMb6F6QWJZZk5ueBbAWaAlbL7YhQw8AAAM+ZoIoGAQAA
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '35':
+      DisplayName: §e万幻Z晶石
+      DisplayItem: PAPER
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PAPER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §e万幻Z晶石
+          lore:
+          - §7用于在星光市商城3楼兑换Z晶石
+          ItemFlags:
+          - HIDE_ATTRIBUTES
+          internal: H4sIAAAAAAAAAONiYOBgEAyO0HUsKSnKTCotSdX1S8xNZWCPejZz2/P5mzkYhFAknXNSE4sY2CtTi0uKSlM5GERQZD0Si53zU4C6DS2NTEzNLTgZhOCSvvkpmWmZqUXFXAwMDIzMDByhoZ4uvvnFJQwMzC+YGThBXJ/URBDfT4GNgc0xN780r2T/ZWMw4GBgCc7JL2HgyE3MzMtIzEvhYOCFGw12sXB6al5qUWayXmJJSWJydnBBamoK0Fj/gtSixJLM/DyQrUBTwGq5HRFqGBgAxAPqGAQBAAA=
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '36':
+      DisplayName: §e万幻Mega进化石
+      DisplayItem: PAPER
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PAPER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §e万幻Mega进化石
+          lore:
+          - §7用于在星光市商城3楼兑换Mega进化石
+          ItemFlags:
+          - HIDE_ATTRIBUTES
+          internal: H4sIAAAAAAAAAONiYOBgEAyO0HUsKSnKTCotSdX1S8xNZRB+sqP96c7dvqnpiS/2z37aM+35/M0cDEIoCp1zUhOLGNgrU4tLikpTORhEUGQ9Eoud81NSGTh1jQxMjUwtTcw5GYTg0r75KZlpmalFxVwMDAyMzAwcoaGeLr75xSUMDMwvmBk4QVyf1EQQ30+BjYHNMTe/NK9k/2VjMOBgYAnOyS9h4MhNzMzLSMxL4WDghRsNcX96al5qUWayXmJJSWJydnBBamoK0Fj/gtSixJLM/DyQrUBTwGq5HRFqGBgAwSrHHBIBAAA=
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '37':
+      DisplayName: §e神器兑换卷
+      DisplayItem: PAPER
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PAPER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §e神器兑换卷
+          lore:
+          - §7用于在星光市商城4楼兑换与传说宝可梦有关的道具
+          ItemFlags:
+          - HIDE_ATTRIBUTES
+          internal: H4sIAAAAAAAAAONiYOBgEAyO0HUsKSnKTCotSdX1S8xNZeB/vnTe05krnrZOfNa76Gnvdg4GIRRFzjmpiUUM7JWpxSVFpakcDCIosh6Jxc75KakMHLpG5ubGZsamnAxCcFnf/JTMtMzUomIuBgYGRmYGjtBQTxff/OISBgbmF8wMnCCuT2oiiO+nwMbA5pibX5pXsv+yMRhwMLAE5+SXMHDkJmbmZSTmpXAw8MKNBjtdOD01L7UoM1kvsaQkMTk7uCA1NQVorH9BalFiSWZ+HshWoClgtdyOCDUMDADl+6ONDQEAAA==
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '38':
+      DisplayName: '&b超级球'
+      DisplayItem: PIXELMON_GREAT_BALL
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PIXELMON_GREAT_BALL
+        amount: 64
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '39':
+      DisplayName: '&b精灵球'
+      DisplayItem: PIXELMON_POKE_BALL
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PIXELMON_POKE_BALL
+        amount: 64
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '40':
+      DisplayName: §b技能回忆石
+      DisplayItem: PAPER
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PAPER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §b技能回忆石
+          lore:
+          - §7可在技能回忆师那使用
+          - §7回忆技能所需道具
+          ItemFlags:
+          - HIDE_ATTRIBUTES
+          internal: H4sIAAAAAAAAAONiYOBgEAyO0HUsKSnKTCotSdX1S8xNZeB/1tXwonnv09nznu5vez5/MweDEIoi55zUxCIG9srU4pKi0lQOBhEUWY/EYuf8lFQGdkMTIyNLYwtOBiG4pG9+SmZaZmpRMRcDAwMjMwNHaKini29+cQkDA/MLZgZOENcnNRHE91NgY2BzzM0vzSvZf9kYDDgYWIJz8ksYOHITM/MyEvNSOBh44UaDXS6cnpqXWpSZrJdYUpKYnB1ckJqaAjTWvyC1KLEkMz8PZCvQFLBabkeEGgYGAE05V7oMAQAA
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '41':
+      DisplayName: '&e神兽祈愿星块'
+      DisplayItem: PIXELMON_WATERDUDE_WISHING_PIECE
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PIXELMON_WATERDUDE_WISHING_PIECE
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '42':
+      DisplayName: '&b祈愿星块'
+      DisplayItem: PIXELMON_WISHING_PIECE
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PIXELMON_WISHING_PIECE
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '43':
+      DisplayName: '&b极巨糖果'
+      DisplayItem: PIXELMON_DYNAMAX_CANDY
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PIXELMON_DYNAMAX_CANDY
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '44':
+      DisplayName: '&b危险之汤'
+      DisplayItem: PIXELMON_PERILOUS_SOUP
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PIXELMON_PERILOUS_SOUP
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '45':
+      DisplayName: '&b特性胶囊'
+      DisplayItem: PIXELMON_ABILITY_CAPSULE
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PIXELMON_ABILITY_CAPSULE
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '46':
+      DisplayName: '&b特性膏药'
+      DisplayItem: PIXELMON_ABILITY_PATCH
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PIXELMON_ABILITY_PATCH
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '47':
+      DisplayName: '&b高级球'
+      DisplayItem: PIXELMON_ULTRA_BALL
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PIXELMON_ULTRA_BALL
+        amount: 64
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '48':
+      DisplayName: '&b究极球'
+      DisplayItem: PIXELMON_BEAST_BALL
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PIXELMON_BEAST_BALL
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '49':
+      DisplayName: '&b力量负重'
+      DisplayItem: PIXELMON_POWER_WEIGHT
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PIXELMON_POWER_WEIGHT
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '50':
+      DisplayName: '&b力量护腕'
+      DisplayItem: PIXELMON_POWER_BRACER
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PIXELMON_POWER_BRACER
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '51':
+      DisplayName: '&b力量腰带'
+      DisplayItem: PIXELMON_POWER_BELT
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PIXELMON_POWER_BELT
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '52':
+      DisplayName: '&b力量镜'
+      DisplayItem: PIXELMON_POWER_LENS
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PIXELMON_POWER_LENS
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '53':
+      DisplayName: '&b力量束带'
+      DisplayItem: PIXELMON_POWER_BAND
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PIXELMON_POWER_BAND
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '54':
+      DisplayName: '&b力量护踝'
+      DisplayItem: PIXELMON_POWER_ANKLET
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PIXELMON_POWER_ANKLET
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '55':
+      DisplayName: '&e公圆球'
+      DisplayItem: PIXELMON_PARK_BALL
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PIXELMON_PARK_BALL
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []
+    '56':
+      DisplayName: '&e大师球'
+      DisplayItem: PIXELMON_MASTER_BALL
+      DisplayAmount: 1
+      Lore: []
+      MaxRange: 100
+      Chance: 50
+      Firework: false
+      Glowing: false
+      Player: ''
+      Unbreakable: false
+      Items: []
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        type: PIXELMON_MASTER_BALL
+        forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+      Commands: []
+      Messages: []
+      BlackListed-Permissions: []
+      Alternative-Prize:
+        Toggle: false
+        Commands: []
+        Items: []
+        Messages: []

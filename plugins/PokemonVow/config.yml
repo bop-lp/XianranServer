@@ -1,0 +1,793 @@
+size: 45
+items:
+  fg:
+    type: STAINED_GLASS_PANE
+    name: "&f分割线"
+    data: 15
+    lore: []
+    slots:
+      - 36
+      - 37
+      - 38
+      - 39
+      - 40
+      - 41
+      - 42
+      - 43
+      - 44
+pokemons:
+  许愿池:
+    species: "Rattata"
+    exp: 5
+    money: 5000
+    Chance: 3.0
+    name: "&b阿罗拉许愿池"
+    lore:
+      - ""
+      - "&a通过虔诚的祈祷，求得上苍的祝福"
+      - "&b若神明显灵，可获得&3&n阿罗拉小拉达&b一只"
+      - "&c每次增加5点幸运值"
+      - "&d每次祈愿消费5000金币"
+      - ""
+      - "&f&l当前幸运值 &a<exp>&f/&c100"
+      - ""
+    command:
+      - "pokegive <player> Rattata f:1"
+      - "broadcast &a恭喜 &e玩家&f&l<player> &e得到神明的祝福 &b许愿神奇宝贝成功"
+    Message: "ル&a[系统]>> &c神明显灵"
+    slot: 0
+  许愿池2:
+    species: "Raichu"
+    exp: 5
+    money: 5000
+    Chance: 3.0
+    name: "&b阿罗拉许愿池"
+    lore:
+      - ""
+      - "&a通过虔诚的祈祷，求得上苍的祝福"
+      - "&b若神明显灵，可获得&3&n阿罗拉雷丘&b一只"
+      - "&c每次增加5点幸运值"
+      - "&d每次祈愿消费5000金币"
+      - ""
+      - "&f&l当前幸运值 &a<exp>&f/&c100"
+      - ""
+    command:
+      - "pokegive <player> Raichu f:1"
+      - "broadcast &a恭喜 &e玩家&f&l<player> &e得到神明的祝福 &b许愿神奇宝贝成功"
+    Message: "ル&a[系统]>> &f神明显灵"
+    slot: 1
+  许愿池3:
+    species: "Sandshrew"
+    exp: 5
+    money: 5000
+    point: 0
+    Chance: 3.0
+    name: "&b阿罗拉许愿池"
+    lore:
+      - ""
+      - "&a通过虔诚的祈祷，求得上苍的祝福"
+      - "&b若神明显灵，可获得&3&n阿罗拉穿山鼠&b一只"
+      - "&c每次增加5点幸运值"
+      - "&d每次祈愿消费5000金币"
+      - ""
+      - "&f&l当前幸运值 &a<exp>&f/&c100"
+      - ""
+    command:
+      - "pokegive <player> Sandshrew f:1"
+      - "broadcast &a恭喜 &e玩家&f&l<player> &e得到神明的祝福 &b许愿神奇宝贝成功"
+    Message: "ル&a[系统]>> &f神明显灵"
+    slot: 2
+  许愿池4:
+    species: "Meowth"
+    exp: 5
+    money: 5000
+    point: 0
+    Chance: 3.0
+    name: "&b阿罗拉许愿池"
+    lore:
+      - ""
+      - "&a通过虔诚的祈祷，求得上苍的祝福"
+      - "&b若神明显灵，可获得&3&n阿罗拉喵喵&b一只"
+      - "&c每次增加5点幸运值"
+      - "&d每次祈愿消费5000金币"
+      - ""
+      - "&f&l当前幸运值 &a<exp>&f/&c100"
+      - ""
+    command:
+      - "pokegive <player> Meowth f:1"
+      - "broadcast &a恭喜 &e玩家&f&l<player> &e得到神明的祝福 &b许愿神奇宝贝成功"
+    Message: "ル&a[系统]>> &f神明显灵"
+    slot: 3
+  许愿池5:
+    species: "Meowth"
+    exp: 5
+    money: 5000
+    point: 0
+    Chance: 3.0
+    name: "&b阿罗拉许愿池"
+    lore:
+      - ""
+      - "&a通过虔诚的祈祷，求得上苍的祝福"
+      - "&b若神明显灵，可获得&3&n阿罗拉喵喵&b一只"
+      - "&c每次增加5点幸运值"
+      - "&d每次祈愿消费5000金币"
+      - ""
+      - "&f&l当前幸运值 &a<exp>&f/&c100"
+      - ""
+    command:
+      - "pokegive <player> Meowth f:1"
+      - "broadcast &a恭喜 &e玩家&f&l<player> &e得到神明的祝福 &b许愿神奇宝贝成功"
+    Message: "ル&a[系统]>> &f神明显灵"
+    slot: 3
+  许愿池6:
+    species: "Vulpix"
+    exp: 5
+    money: 5000
+    point: 0
+    Chance: 3.0
+    name: "&b阿罗拉许愿池"
+    lore:
+      - ""
+      - "&a通过虔诚的祈祷，求得上苍的祝福"
+      - "&b若神明显灵，可获得&3&n阿罗拉九尾&b一只"
+      - "&c每次增加5点幸运值"
+      - "&d每次祈愿消费5000金币"
+      - ""
+      - "&f&l当前幸运值 &a<exp>&f/&c100"
+      - ""
+    command:
+      - "pokegive <player> Vulpix f:1"
+      - "broadcast &a恭喜 &e玩家&f&l<player> &e得到神明的祝福 &b许愿神奇宝贝成功"
+    Message: "ル&a[系统]>> &f神明显灵"
+    slot: 4
+  许愿池7:
+    species: "Diglett"
+    exp: 5
+    money: 5000
+    point: 0
+    Chance: 3.0
+    name: "&b阿罗拉许愿池"
+    lore:
+      - ""
+      - "&a通过虔诚的祈祷，求得上苍的祝福"
+      - "&b若神明显灵，可获得&3&n阿罗拉地鼠&b一只"
+      - "&c每次增加5点幸运值"
+      - "&d每次祈愿消费5000金币"
+      - ""
+      - "&f&l当前幸运值 &a<exp>&f/&c100"
+      - ""
+    command:
+      - "pokegive <player> Diglett f:1"
+      - "broadcast &a恭喜 &e玩家&f&l<player> &e得到神明的祝福 &b许愿神奇宝贝成功"
+    Message: "ル&a[系统]>> &f神明显灵"
+    slot: 5
+  许愿池8:
+    species: "Geodude"
+    exp: 5
+    money: 5000
+    point: 0
+    Chance: 3.0
+    name: "&b阿罗拉许愿池"
+    lore:
+      - ""
+      - "&a通过虔诚的祈祷，求得上苍的祝福"
+      - "&b若神明显灵，可获得&3&n阿罗拉小拳石&b一只"
+      - "&c每次增加5点幸运值"
+      - "&d每次祈愿消费5000金币"
+      - ""
+      - "&f&l当前幸运值 &a<exp>&f/&c100"
+      - ""
+    command:
+      - "pokegive <player> Geodude f:1"
+      - "broadcast &a恭喜 &e玩家&f&l<player> &e得到神明的祝福 &b许愿神奇宝贝成功"
+    Message: "ル&a[系统]>> &f神明显灵"
+    slot: 6
+  许愿池9:
+    species: "Grimer"
+    exp: 5
+    money: 5000
+    point: 0
+    Chance: 3.0
+    name: "&b阿罗拉许愿池"
+    lore:
+      - ""
+      - "&a通过虔诚的祈祷，求得上苍的祝福"
+      - "&b若神明显灵，可获得&3&n阿罗拉臭泥&b一只"
+      - "&c每次增加5点幸运值"
+      - "&d每次祈愿消费5000金币"
+      - ""
+      - "&f&l当前幸运值 &a<exp>&f/&c100"
+      - ""
+    command:
+      - "pokegive <player> Grimer f:1"
+      - "broadcast &a恭喜 &e玩家&f&l<player> &e得到神明的祝福 &b许愿神奇宝贝成功"
+    Message: "ル&a[系统]>> &f神明显灵"
+    slot: 7
+  许愿池10:
+    species: "Exeggutor"
+    exp: 5
+    money: 5000
+    point: 0
+    Chance: 3.0
+    name: "&b阿罗拉许愿池"
+    lore:
+      - ""
+      - "&a通过虔诚的祈祷，求得上苍的祝福"
+      - "&b若神明显灵，可获得&3&n阿罗拉椰蛋树&b一只"
+      - "&c每次增加5点幸运值"
+      - "&d每次祈愿消费5000金币"
+      - ""
+      - "&f&l当前幸运值 &a<exp>&f/&c100"
+      - ""
+    command:
+      - "pokegive <player> Exeggutor f:1"
+      - "broadcast &a恭喜 &e玩家&f&l<player> &e得到神明的祝福 &b许愿神奇宝贝成功"
+    Message: "ル&a[系统]>> &f神明显灵"
+    slot: 7
+  许愿池10:
+    species: "Exeggutor"
+    exp: 5
+    money: 5000
+    point: 0
+    Chance: 3.0
+    name: "&b阿罗拉许愿池"
+    lore:
+      - ""
+      - "&a通过虔诚的祈祷，求得上苍的祝福"
+      - "&b若神明显灵，可获得&3&n阿罗拉椰蛋树&b一只"
+      - "&c每次增加5点幸运值"
+      - "&d每次祈愿消费5000金币"
+      - ""
+      - "&f&l当前幸运值 &a<exp>&f/&c100"
+      - ""
+    command:
+      - "pokegive <player> Exeggutor f:1"
+      - "broadcast &a恭喜 &e玩家&f&l<player> &e得到神明的祝福 &b许愿神奇宝贝成功"
+    Message: "ル&a[系统]>> &f神明显灵"
+    slot: 8
+  许愿池11:
+    species: "Meowth"
+    exp: 5
+    money: 5000
+    point: 0
+    Chance: 3.0
+    name: "&e伽勒尔许愿池"
+    lore:
+      - ""
+      - "&a通过虔诚的祈祷，求得上苍的祝福"
+      - "&b若神明显灵，可获得&3&n伽勒尔喵喵&b一只"
+      - "&c每次增加5点幸运值"
+      - "&d每次祈愿消费5000金币"
+      - ""
+      - "&f&l当前幸运值 &a<exp>&f/&c100"
+      - ""
+    command:
+      - "pokegive <player> Meowth f:2"
+      - "broadcast &a恭喜 &e玩家&f&l<player> &e得到神明的祝福 &b许愿神奇宝贝成功"
+    Message: "ル&a[系统]>> &f神明显灵"
+    slot: 9
+  许愿池12:
+    species: "Ponyta"
+    exp: 5
+    money: 5000
+    point: 0
+    Chance: 3.0
+    name: "&e伽勒尔许愿池"
+    lore:
+      - ""
+      - "&a通过虔诚的祈祷，求得上苍的祝福"
+      - "&b若神明显灵，可获得&3&n伽勒尔小火马&b一只"
+      - "&c每次增加5点幸运值"
+      - "&d每次祈愿消费5000金币"
+      - ""
+      - "&f&l当前幸运值 &a<exp>&f/&c100"
+      - ""
+    command:
+      - "pokegive <player> Ponyta f:2"
+      - "broadcast &a恭喜 &e玩家&f&l<player> &e得到神明的祝福 &b许愿神奇宝贝成功"
+    Message: "ル&a[系统]>> &f神明显灵"
+    slot: 10
+  许愿池13:
+    species: "Slowpoke"
+    exp: 5
+    money: 5000
+    point: 0
+    Chance: 3.0
+    name: "&e伽勒尔许愿池"
+    lore:
+      - ""
+      - "&a通过虔诚的祈祷，求得上苍的祝福"
+      - "&b若神明显灵，可获得&3&n伽勒尔呆呆兽&b一只"
+      - "&c每次增加5点幸运值"
+      - "&d每次祈愿消费5000金币"
+      - ""
+      - "&f&l当前幸运值 &a<exp>&f/&c100"
+      - ""
+    command:
+      - "pokegive <player> Slowpoke f:1"
+      - "broadcast &a恭喜 &e玩家&f&l<player> &e得到神明的祝福 &b许愿神奇宝贝成功"
+    Message: "ル&a[系统]>> &f神明显灵"
+    slot: 11
+  许愿池14:
+    species: "Farfetchd"
+    exp: 5
+    money: 5000
+    point: 0
+    Chance: 3.0
+    name: "&e伽勒尔许愿池"
+    lore:
+      - ""
+      - "&a通过虔诚的祈祷，求得上苍的祝福"
+      - "&b若神明显灵，可获得&3&n伽勒尔呆呆兽&b一只"
+      - "&c每次增加5点幸运值"
+      - "&d每次祈愿消费5000金币"
+      - ""
+      - "&f&l当前幸运值 &a<exp>&f/&c100"
+      - ""
+    command:
+      - "pokegive <player> Farfetchd f:2"
+      - "broadcast &a恭喜 &e玩家&f&l<player> &e得到神明的祝福 &b许愿神奇宝贝成功"
+    Message: "ル&a[系统]>> &f神明显灵"
+    slot: 12
+  许愿池15:
+    species: "Weezing"
+    exp: 5
+    money: 5000
+    point: 0
+    Chance: 3.0
+    name: "&e伽勒尔许愿池"
+    lore:
+      - ""
+      - "&a通过虔诚的祈祷，求得上苍的祝福"
+      - "&b若神明显灵，可获得&3&n伽勒尔瓦斯蛋&b一只"
+      - "&c每次增加5点幸运值"
+      - "&d每次祈愿消费5000金币"
+      - ""
+      - "&f&l当前幸运值 &a<exp>&f/&c100"
+      - ""
+    command:
+      - "pokegive <player> Weezing f:2"
+      - "broadcast &a恭喜 &e玩家&f&l<player> &e得到神明的祝福 &b许愿神奇宝贝成功"
+    Message: "ル&a[系统]>> &f神明显灵"
+    slot: 13
+  许愿池16:
+    species: "MrMime"
+    exp: 5
+    money: 5000
+    point: 0
+    Chance: 3.0
+    name: "&e伽勒尔许愿池"
+    lore:
+      - ""
+      - "&a通过虔诚的祈祷，求得上苍的祝福"
+      - "&b若神明显灵，可获得&3&n伽勒尔魔墙人偶&b一只"
+      - "&c每次增加5点幸运值"
+      - "&d每次祈愿消费5000金币"
+      - ""
+      - "&f&l当前幸运值 &a<exp>&f/&c100"
+      - ""
+    command:
+      - "pokegive <player> MrMime f:2"
+      - "broadcast &a恭喜 &e玩家&f&l<player> &e得到神明的祝福 &b许愿神奇宝贝成功"
+    Message: "ル&a[系统]>> &f神明显灵"
+    slot: 14
+  许愿池17:
+    species: "Corsola"
+    exp: 5
+    money: 5000
+    point: 0
+    Chance: 3.0
+    name: "&e伽勒尔许愿池"
+    lore:
+      - ""
+      - "&a通过虔诚的祈祷，求得上苍的祝福"
+      - "&b若神明显灵，可获得&3&n伽勒尔太阳珊瑚&b一只"
+      - "&c每次增加5点幸运值"
+      - "&d每次祈愿消费5000金币"
+      - ""
+      - "&f&l当前幸运值 &a<exp>&f/&c100"
+      - ""
+    command:
+      - "pokegive <player> Corsola f:2"
+      - "broadcast &a恭喜 &e玩家&f&l<player> &e得到神明的祝福 &b许愿神奇宝贝成功"
+    Message: "ル&a[系统]>> &f神明显灵"
+    slot: 15
+  许愿池18:
+    species: "Zigzagoon"
+    exp: 5
+    money: 5000
+    point: 0
+    Chance: 3.0
+    name: "&e伽勒尔许愿池"
+    lore:
+      - ""
+      - "&a通过虔诚的祈祷，求得上苍的祝福"
+      - "&b若神明显灵，可获得&3&n伽勒尔蛇纹熊&b一只"
+      - "&c每次增加5点幸运值"
+      - "&d每次祈愿消费5000金币"
+      - ""
+      - "&f&l当前幸运值 &a<exp>&f/&c100"
+      - ""
+    command:
+      - "pokegive <player> Zigzagoon f:2"
+      - "broadcast &a恭喜 &e玩家&f&l<player> &e得到神明的祝福 &b许愿神奇宝贝成功"
+    Message: "ル&a[系统]>> &f神明显灵"
+    slot: 16
+  许愿池19:
+    species: "Darumaka"
+    exp: 5
+    money: 5000
+    point: 0
+    Chance: 3.0
+    name: "&e伽勒尔许愿池"
+    lore:
+      - ""
+      - "&a通过虔诚的祈祷，求得上苍的祝福"
+      - "&b若神明显灵，可获得&3&n伽勒尔火红不倒翁&b一只"
+      - "&c每次增加5点幸运值"
+      - "&d每次祈愿消费5000金币"
+      - ""
+      - "&f&l当前幸运值 &a<exp>&f/&c100"
+      - ""
+    command:
+      - "pokegive <player> Darumaka f:2"
+      - "broadcast &a恭喜 &e玩家&f&l<player> &e得到神明的祝福 &b许愿神奇宝贝成功"
+    Message: "ル&a[系统]>> &f神明显灵"
+    slot: 17
+  许愿池20:
+    species: "Yamask"
+    exp: 5
+    money: 5000
+    point: 0
+    Chance: 3.0
+    name: "&e伽勒尔许愿池"
+    lore:
+      - ""
+      - "&a通过虔诚的祈祷，求得上苍的祝福"
+      - "&b若神明显灵，可获得&3&n伽勒尔哭哭面具&b一只"
+      - "&c每次增加5点幸运值"
+      - "&d每次祈愿消费5000金币"
+      - ""
+      - "&f&l当前幸运值 &a<exp>&f/&c100"
+      - ""
+    command:
+      - "pokegive <player> Yamask f:2"
+      - "broadcast &a恭喜 &e玩家&f&l<player> &e得到神明的祝福 &b许愿神奇宝贝成功"
+    Message: "ル&a[系统]>> &f神明显灵"
+    slot: 18
+  许愿池21:
+    species: "Stunfisk"
+    exp: 5
+    money: 5000
+    point: 0
+    Chance: 3.0
+    name: "&e伽勒尔许愿池"
+    lore:
+      - ""
+      - "&a通过虔诚的祈祷，求得上苍的祝福"
+      - "&b若神明显灵，可获得&3&n伽勒尔泥巴鱼&b一只"
+      - "&c每次增加5点幸运值"
+      - "&d每次祈愿消费5000金币"
+      - ""
+      - "&f&l当前幸运值 &a<exp>&f/&c100"
+      - ""
+    command:
+      - "pokegive <player> Stunfisk f:2"
+      - "broadcast &a恭喜 &e玩家&f&l<player> &e得到神明的祝福 &b许愿神奇宝贝成功"
+    Message: "ル&a[系统]>> &f神明显灵"
+    slot: 19
+  许愿池22:
+    species: "Growlithe"
+    exp: 5
+    money: 5000
+    point: 0
+    Chance: 3.0
+    name: "&c洗翠许愿池"
+    lore:
+      - ""
+      - "&a通过虔诚的祈祷，求得上苍的祝福"
+      - "&b若神明显灵，可获得&3&n洗翠卡蒂狗&b一只"
+      - "&c每次增加5点幸运值"
+      - "&d每次祈愿消费5000金币"
+      - ""
+      - "&f&l当前幸运值 &a<exp>&f/&c100"
+      - ""
+    command:
+      - "pokegive <player> Growlithe f:3"
+      - "broadcast &a恭喜 &e玩家&f&l<player> &e得到神明的祝福 &b许愿神奇宝贝成功"
+    Message: "ル&a[系统]>> &f神明显灵"
+    slot: 21
+  许愿池23:
+    species: "Voltorb"
+    exp: 5
+    money: 5000
+    point: 0
+    Chance: 3.0
+    name: "&c洗翠许愿池"
+    lore:
+      - ""
+      - "&a通过虔诚的祈祷，求得上苍的祝福"
+      - "&b若神明显灵，可获得&3&n洗翠霹雳电球&b一只"
+      - "&c每次增加5点幸运值"
+      - "&d每次祈愿消费5000金币"
+      - ""
+      - "&f&l当前幸运值 &a<exp>&f/&c100"
+      - ""
+    command:
+      - "pokegive <player> Voltorb f:3"
+      - "broadcast &a恭喜 &e玩家&f&l<player> &e得到神明的祝福 &b许愿神奇宝贝成功"
+    Message: "ル&a[系统]>> &f神明显灵"
+    slot: 22
+  许愿池24:
+    species: "Typhlosion"
+    exp: 5
+    money: 5000
+    point: 0
+    Chance: 3.0
+    name: "&c洗翠许愿池"
+    lore:
+      - ""
+      - "&a通过虔诚的祈祷，求得上苍的祝福"
+      - "&b若神明显灵，可获得&3&n洗翠火暴兽&b一只"
+      - "&c每次增加5点幸运值"
+      - "&d每次祈愿消费5000金币"
+      - ""
+      - "&f&l当前幸运值 &a<exp>&f/&c100"
+      - ""
+    command:
+      - "pokegive <player> Typhlosion f:3"
+      - "broadcast &a恭喜 &e玩家&f&l<player> &e得到神明的祝福 &b许愿神奇宝贝成功"
+    Message: "ル&a[系统]>> &f神明显灵"
+    slot: 23
+  许愿池25:
+    species: "Qwilfish"
+    exp: 5
+    money: 5000
+    point: 0
+    Chance: 3.0
+    name: "&c洗翠许愿池"
+    lore:
+      - ""
+      - "&a通过虔诚的祈祷，求得上苍的祝福"
+      - "&b若神明显灵，可获得&3&n洗翠千针鱼&b一只"
+      - "&c每次增加5点幸运值"
+      - "&d每次祈愿消费5000金币"
+      - ""
+      - "&f&l当前幸运值 &a<exp>&f/&c100"
+      - ""
+    command:
+      - "pokegive <player> Qwilfish f:3"
+      - "broadcast &a恭喜 &e玩家&f&l<player> &e得到神明的祝福 &b许愿神奇宝贝成功"
+    Message: "ル&a[系统]>> &f神明显灵"
+    slot: 24
+  许愿池26:
+    species: "Sneasel"
+    exp: 5
+    money: 5000
+    point: 0
+    Chance: 3.0
+    name: "&c洗翠许愿池"
+    lore:
+      - ""
+      - "&a通过虔诚的祈祷，求得上苍的祝福"
+      - "&b若神明显灵，可获得&3&n洗翠狃拉&b一只"
+      - "&c每次增加5点幸运值"
+      - "&d每次祈愿消费5000金币"
+      - ""
+      - "&f&l当前幸运值 &a<exp>&f/&c100"
+      - ""
+    command:
+      - "pokegive <player> Sneasel f:3"
+      - "broadcast &a恭喜 &e玩家&f&l<player> &e得到神明的祝福 &b许愿神奇宝贝成功"
+    Message: "ル&a[系统]>> &f神明显灵"
+    slot: 24
+  许愿池27:
+    species: "Samurott"
+    exp: 5
+    money: 5000
+    point: 0
+    Chance: 3.0
+    name: "&c洗翠许愿池"
+    lore:
+      - ""
+      - "&a通过虔诚的祈祷，求得上苍的祝福"
+      - "&b若神明显灵，可获得&3&n洗翠大剑鬼&b一只"
+      - "&c每次增加5点幸运值"
+      - "&d每次祈愿消费5000金币"
+      - ""
+      - "&f&l当前幸运值 &a<exp>&f/&c100"
+      - ""
+    command:
+      - "pokegive <player> Samurott f:3"
+      - "broadcast &a恭喜 &e玩家&f&l<player> &e得到神明的祝福 &b许愿神奇宝贝成功"
+    Message: "ル&a[系统]>> &f神明显灵"
+    slot: 25
+  许愿池28:
+    species: "Lilligant"
+    exp: 5
+    money: 5000
+    point: 0
+    Chance: 3.0
+    name: "&c洗翠许愿池"
+    lore:
+      - ""
+      - "&a通过虔诚的祈祷，求得上苍的祝福"
+      - "&b若神明显灵，可获得&3&n洗翠裙儿小姐&b一只"
+      - "&c每次增加5点幸运值"
+      - "&d每次祈愿消费5000金币"
+      - ""
+      - "&f&l当前幸运值 &a<exp>&f/&c100"
+      - ""
+    command:
+      - "pokegive <player> Lilligant f:3"
+      - "broadcast &a恭喜 &e玩家&f&l<player> &e得到神明的祝福 &b许愿神奇宝贝成功"
+    Message: "ル&a[系统]>> &f神明显灵"
+    slot: 26
+  许愿池29:
+    species: "Zorua"
+    exp: 5
+    money: 5000
+    point: 0
+    Chance: 3.0
+    name: "&c洗翠许愿池"
+    lore:
+      - ""
+      - "&a通过虔诚的祈祷，求得上苍的祝福"
+      - "&b若神明显灵，可获得&3&n洗翠索罗亚&b一只"
+      - "&c每次增加5点幸运值"
+      - "&d每次祈愿消费5000金币"
+      - ""
+      - "&f&l当前幸运值 &a<exp>&f/&c100"
+      - ""
+    command:
+      - "pokegive <player> Zorua f:3"
+      - "broadcast &a恭喜 &e玩家&f&l<player> &e得到神明的祝福 &b许愿神奇宝贝成功"
+    Message: "ル&a[系统]>> &f神明显灵"
+    slot: 27
+  许愿池30:
+    species: "Braviary"
+    exp: 5
+    money: 5000
+    point: 0
+    Chance: 3.0
+    name: "&c洗翠许愿池"
+    lore:
+      - ""
+      - "&a通过虔诚的祈祷，求得上苍的祝福"
+      - "&b若神明显灵，可获得&3&n洗翠勇士熊鹰&b一只"
+      - "&c每次增加5点幸运值"
+      - "&d每次祈愿消费5000金币"
+      - ""
+      - "&f&l当前幸运值 &a<exp>&f/&c100"
+      - ""
+    command:
+      - "pokegive <player> Braviary f:3"
+      - "broadcast &a恭喜 &e玩家&f&l<player> &e得到神明的祝福 &b许愿神奇宝贝成功"
+    Message: "ル&a[系统]>> &f神明显灵"
+    slot: 28
+  许愿池31:
+    species: "Sliggoo"
+    exp: 5
+    money: 5000
+    point: 0
+    Chance: 3.0
+    name: "&c洗翠许愿池"
+    lore:
+      - ""
+      - "&a通过虔诚的祈祷，求得上苍的祝福"
+      - "&b若神明显灵，可获得&3&n洗翠黏美儿&b一只"
+      - "&c每次增加5点幸运值"
+      - "&d每次祈愿消费5000金币"
+      - ""
+      - "&f&l当前幸运值 &a<exp>&f/&c100"
+      - ""
+    command:
+      - "pokegive <player> Sliggoo f:3"
+      - "broadcast &a恭喜 &e玩家&f&l<player> &e得到神明的祝福 &b许愿神奇宝贝成功"
+    Message: "ル&a[系统]>> &f神明显灵"
+    slot: 28
+  许愿池32:
+    species: "Avalugg"
+    exp: 5
+    money: 5000
+    point: 0
+    Chance: 3.0
+    name: "&c洗翠许愿池"
+    lore:
+      - ""
+      - "&a通过虔诚的祈祷，求得上苍的祝福"
+      - "&b若神明显灵，可获得&3&n洗翠冰岩怪&b一只"
+      - "&c每次增加5点幸运值"
+      - "&d每次祈愿消费5000金币"
+      - ""
+      - "&f&l当前幸运值 &a<exp>&f/&c100"
+      - ""
+    command:
+      - "pokegive <player> Avalugg f:3"
+      - "broadcast &a恭喜 &e玩家&f&l<player> &e得到神明的祝福 &b许愿神奇宝贝成功"
+    Message: "ル&a[系统]>> &f神明显灵"
+    slot: 29
+  许愿池33:
+    species: "Decidueye"
+    exp: 5
+    money: 5000
+    point: 0
+    Chance: 3.0
+    name: "&c洗翠许愿池"
+    lore:
+      - ""
+      - "&a通过虔诚的祈祷，求得上苍的祝福"
+      - "&b若神明显灵，可获得&3&n洗翠狙射树枭&b一只"
+      - "&c每次增加5点幸运值"
+      - "&d每次祈愿消费5000金币"
+      - ""
+      - "&f&l当前幸运值 &a<exp>&f/&c100"
+      - ""
+    command:
+      - "pokegive <player> Decidueye f:3"
+      - "broadcast &a恭喜 &e玩家&f&l<player> &e得到神明的祝福 &b许愿神奇宝贝成功"
+    Message: "ル&a[系统]>> &f神明显灵"
+    slot: 30
+  许愿池34:
+    species: "Basculin"
+    exp: 5
+    money: 5000
+    point: 0
+    Chance: 3.0
+    name: "&c洗翠许愿池"
+    lore:
+      - ""
+      - "&a通过虔诚的祈祷，求得上苍的祝福"
+      - "&b若神明显灵，可获得&3&n洗翠野蛮鲈鱼蓝条纹&b一只"
+      - "&c每次增加5点幸运值"
+      - "&d每次祈愿消费5000金币"
+      - ""
+      - "&f&l当前幸运值 &a<exp>&f/&c100"
+      - ""
+    command:
+      - "pokegive <player> Basculin f:1"
+      - "broadcast &a恭喜 &e玩家&f&l<player> &e得到神明的祝福 &b许愿神奇宝贝成功"
+    Message: "ル&a[系统]>> &f神明显灵"
+    slot: 31
+  许愿池35:
+    species: "Basculin"
+    exp: 5
+    money: 5000
+    point: 0
+    Chance: 3.0
+    name: "&c洗翠许愿池"
+    lore:
+      - ""
+      - "&a通过虔诚的祈祷，求得上苍的祝福"
+      - "&b若神明显灵，可获得&3&n洗翠野蛮鲈鱼白条纹&b一只"
+      - "&c每次增加5点幸运值"
+      - "&d每次祈愿消费5000金币"
+      - ""
+      - "&f&l当前幸运值 &a<exp>&f/&c100"
+      - ""
+    command:
+      - "pokegive <player> Basculin f:2"
+      - "broadcast &a恭喜 &e玩家&f&l<player> &e得到神明的祝福 &b许愿神奇宝贝成功"
+    Message: "ル&a[系统]>> &f神明显灵"
+    slot: 32
+  许愿池36:
+    species: "Basculin"
+    exp: 5
+    money: 5000
+    point: 0
+    Chance: 3.0
+    name: "&c洗翠许愿池"
+    lore:
+      - ""
+      - "&a通过虔诚的祈祷，求得上苍的祝福"
+      - "&b若神明显灵，可获得&3&n洗翠野蛮鲈鱼红条纹&b一只"
+      - "&c每次增加5点幸运值"
+      - "&d每次祈愿消费5000金币"
+      - ""
+      - "&f&l当前幸运值 &a<exp>&f/&c100"
+      - ""
+    command:
+      - "pokegive <player> Basculin f:3"
+      - "broadcast &a恭喜 &e玩家&f&l<player> &e得到神明的祝福 &b许愿神奇宝贝成功"
+    Message: "ル&a[系统]>> &f神明显灵"
+    slot: 33

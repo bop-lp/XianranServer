@@ -1,0 +1,47 @@
+#战力计算冷却时间, 单位：秒
+Delay: 60
+#计算排行榜的间隔, 单位：秒
+ResetTime: 300
+#提示文本
+Message:
+  Prefix: "&b战力系统 &f// "
+  Delay: "&c战力计算冷却中, 冷却时间: 1分钟"
+  Reload: "&a插件配置重载完成！"
+#战力计算赋值
+Double:
+  #HP努力值
+  evhp: 1
+  #物攻努力值
+  evatk: 1
+  #物防努力值
+  evdef: 1
+  #特攻努力值
+  evsatk: 1
+  #特防努力值
+  evsdef: 1
+  #速度努力值
+  evspd: 1
+  #HP个体值
+  ivhp: 50
+  #物攻个体值
+  ivatk: 50
+  #物防个体值
+  ivdef: 50
+  #特攻个体值
+  ivsatk: 50
+  #特防个体值
+  ivsdef: 50
+  #速度个体值
+  ivspd: 50
+  #精灵等级
+  level: 200
+#精灵星级增加的额外战力
+StarPower:
+  1star: 1000
+  2star: 3000
+  3star: 6000
+  4star: 10000
+  5star: 15000
+  6star: 30000
+  7star: 50000
+  8star: 28000

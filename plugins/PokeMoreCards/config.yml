@@ -1,0 +1,108 @@
+prefix: "&7[&a系统&7]"
+info:
+  - '&b--- &f精灵个体 &b---'
+  - '&a攻击&f {pokemon_ivatk}   &a防御&f {pokemon_ivdef}'
+  - '&a特攻&f {pokemon_ivspatk}   &a特防&f {pokemon_ivspdef}'
+  - '&a血量&f {pokemon_ivhp}   &a速度&f {pokemon_ivspd}'
+  - '&b--- &f精灵努力 &b---'
+  - '&a攻击&f {pokemon_evatk}   &a防御&f {pokemon_evdef}'
+  - '&a特攻&f {pokemon_evspatk}   &a特防&f {pokemon_evspdef}'
+  - '&a血量&f {pokemon_evhp}   &a速度&f {pokemon_evspd}'
+  - '&b--- &f其他属性 &b---'
+  - '&e性格 &f{pokemon_nature} &e性别 &f{pokemon_gender}'
+  - '&e体型 &f{pokemon_growth} &e闪光 &f{pokemon_shiny}'
+  - '&e特性 &f{pokemon_ability} &e等级 &f{pokemon_level}'
+Cards:
+  ivcard:
+    title: "&b&n个体洗练&f 主菜单"
+    name: "&f个体洗练卡"
+    type: 339
+    data: 0
+    lore:
+      - '&a右键使用'
+      - '&f用途:'
+      - '&b可自定义更改背包精灵个体值'
+  evcard:
+    title: "&b&n努力洗练&f 主菜单"
+    name: "&f努力洗练卡"
+    type: 339
+    data: 0
+    lore:
+      - '&a右键使用'
+      - '&f用途:'
+      - '&b可自定义更改背包精灵努力值'
+  naturecard:
+    title: "&b性格置换"
+    name: "&b性格置换芯片"
+    type: 339
+    data: 0
+    lore:
+      - " "
+      - " &d⊱ &a芯片功能: "
+      - " &f ▣ &c设置指定精灵一项性格 "
+      - " &f ▣ &e右键使用, 打开选择界面 "
+      - " "
+  shinycard:
+    title: "&b&n闪光更改&f 主菜单"
+    name: "&f闪光洗练卡"
+    type: 339
+    data: 0
+    lore:
+      - '&a右键使用'
+      - '&f用途:'
+      - '&b可自定义更改背包精灵是否闪光'
+  growthcard:
+    title: "&b体型置换"
+    name: "&b体型置换芯片"
+    type: 339
+    data: 0
+    lore:
+      - " "
+      - " &d⊱ &a芯片功能: "
+      - " &f ▣ &c设置指定精灵一项任意大小体型 "
+      - " &f ▣ &e右键使用, 打开选择界面 "
+      - " "
+  gendercard:
+    title: "&b性别置换"
+    name: "&b性别置换芯片"
+    type: 339
+    data: 0
+    lore:
+      - " "
+      - " &d⊱ &a芯片功能: "
+      - " &f ▣ &c设置指定精灵一项性别 "
+      - " &f ▣ &e右键使用, 打开选择界面 "
+      - " "
+  ability:
+    title: "&b梦特置换"
+    name: "&b梦特置换芯片"
+    type: 339
+    data: 0
+    lore:
+      - " "
+      - " &d⊱ &a芯片功能: "
+      - " &f ▣ &c设置指定精灵特性为隐藏特性 "
+      - " &f ▣ &e右键使用, 打开选择界面 "
+      - " "
+  randomlegendary:
+    name: "&f随机神兽卡"
+    type: 339
+    data: 0
+    lore:
+      - '&a右键使用'
+      - '&f用途:'
+      - '&b随机获得一只神兽'
+    #blacklist中可填写黑名单精灵 首字母大写 必须是英文 例如 Pikachu
+    blacklist:
+      - 'Pikachu'
+  randomultra:
+    name: "&f随机异兽卡"
+    type: 339
+    data: 0
+    lore:
+      - '&a右键使用'
+      - '&f用途:'
+      - '&b随机获得一只异兽'
+    #blacklist中可填写黑名单精灵 首字母大写 必须是英文 例如 Pikachu
+    blacklist:
+      - 'Pikachu'

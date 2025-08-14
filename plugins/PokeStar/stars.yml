@@ -1,0 +1,35 @@
+一星:
+  star: 1
+  condition: "0-320,-Nihilego,-Buzzwole,-Pheromosa,-Xurkitree,-Celesteela,-Guzzlord,-Kartana,-Poipole,-Naganadel,-Stakataka,-Blacephalon,-Cosmog,-Cosmoem,-Solgaleo,-Lunala,-Zamazenta,-Zacian,-Calyrex,-MissingNo"
+  display: "&f一星精灵"
+二星:
+  star: 2
+  condition: "321-420,-Nihilego,-Buzzwole,-Pheromosa,-Xurkitree,-Celesteela,-Guzzlord,-Kartana,-Poipole,-Naganadel,-Stakataka,-Blacephalon,-Cosmog,-Cosmoem,-Solgaleo,-Lunala,-Zamazenta,-Zacian,-Calyrex"
+  display: "&a二星精灵"
+三星:
+  star: 3
+  condition: "421-500,-Nihilego,-Buzzwole,-Pheromosa,-Xurkitree,-Celesteela,-Guzzlord,-Kartana,-Poipole,-Naganadel,-Stakataka,-Blacephalon,-Cosmog,-Cosmoem,-Solgaleo,-Lunala,-Zamazenta,-Zacian,-Calyrex"
+  display: "&b三星精灵"
+四星:
+  star: 4
+  condition: "501-535,-Nihilego,-Buzzwole,-Pheromosa,-Xurkitree,-Celesteela,-Guzzlord,-Kartana,-Poipole,-Naganadel,-Stakataka,-Blacephalon,-Cosmog,-Cosmoem,-Solgaleo,-Lunala,-Zamazenta,-Zacian,-Calyrex,Arcanine,Magmortar,Archeops,Volcarona"
+  display: "&d四星精灵"
+五星:
+  star: 5
+  condition: "Registeel,Regice,Regirock,Metagross,Salamence,Milotic,Slaking,Articuno,Zapdos,Moltres,Dragonite,Raikou,Entei,Suicune,Unown,Uxie,Tyranitar,Shaymin,Jirachi,Meloetta,Diancie,Magearna,Urshifu,Zarude,Garchomp,Azelf,Ursaluna,Irontreads,
+Mesprit,Mesprit,Victini,Manaphy,Hydreigon,Cobalion,Terrakion,Virizion,Tornadus,Thundurus,Landorus,Keldeo,Goodra,Kommo-o,Zeraora,Melmetal,Dragapult,Regieleki,Regidrago,Glastrier,Spectrier,Enamorus,Kingambit,GreatTusk,IronHands,IronJugulis,SlitherWing,Sandy Shocks,SandyShocks,BruteBonnet,FlutterMane,ScreamTail,IronTreads,IronBundle,IronMoth,IronThorns,Baxcalibur,Gholdengo,RoaringMoon,IronValiant,Ogerpon,Fezandipiti,Munkidori,Okidogi"
+  display: "&e五星精灵"
+六星:
+  star: 6
+  condition: "Latias,Latios,Mew,Deoxys,Heatran,Cresselia,Darkrai,Kyurem,Genesect,Hoopa,Volcanion,Silvally,Tapu_Koko,Tapu_Lele,Tapu_Bulu,Tapu_Fini,Necrozma,
+Marshadow,Marshadow,WoChien,ChienPao,TingLu,ChiYu,WalkingWake,IronLeaves"
+  display: "&3六星精灵"
+七星:
+  star: 7
+  condition: "Giratina,Regigigas,Palkia,Dialga,Mewtwo,Lugia,Ho-Oh,Celebi,Kyogre,Groudon,Rayquaza,Cosmog,Cosmoem,Solgaleo,Lunala,Zamazenta,Zacian,Koraidon,
+Miraidon,Miraidon,Arceus,Reshiram,Zekrom,Xerneas,Yveltal,Zygarde,Eternatus,Calyrex,Hu01,Hu02,Hu03,Hu04,Hu05"
+  display: "&c七星精灵"
+奇异:
+  star: 8
+  condition: "Nihilego,Buzzwole,Pheromosa,Xurkitree,Celesteela,Guzzlord,Kartana,Poipole,Naganadel,Stakataka,Blacephalon,Naganadel"
+  display: "&3奇异精灵"

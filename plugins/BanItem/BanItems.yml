@@ -1,0 +1,91 @@
+version: '1.1'
+PIXELMON_ODD_INCENSE:
+  Confiscate: true
+  Reason: 该物品已经被禁用
+  CurrentId: 4797
+  damage@0:
+    CurrentName: 奇异薰香
+PIXELMON_LUCK_INCENSE:
+  Confiscate: true
+  Reason: 该物品已经被禁用
+  CurrentId: 4796
+  damage@0:
+    CurrentName: 幸运薰香
+PIXELMON_LAX_INCENSE:
+  Confiscate: true
+  Reason: 该物品已经被禁用
+  CurrentId: 4795
+  damage@0:
+    CurrentName: 悠闲薰香
+PIXELMON_PURE_INCENSE:
+  Confiscate: true
+  Reason: 该物品已经被禁用
+  CurrentId: 4798
+  damage@0:
+    CurrentName: 洁净薰香
+PIXELMON_ROCK_INCENSE:
+  Confiscate: true
+  Reason: 该物品已经被禁用
+  CurrentId: 4799
+  damage@0:
+    CurrentName: 岩石薰香
+PIXELMON_ROSE_INCENSE:
+  Confiscate: true
+  Reason: 该物品已经被禁用
+  CurrentId: 4800
+  damage@0:
+    CurrentName: 花朵薰香
+PIXELMON_SEA_INCENSE:
+  Confiscate: true
+  Reason: 该物品已经被禁用
+  CurrentId: 4801
+  damage@0:
+    CurrentName: 海潮薰香
+PIXELMON_FULL_INCENSE:
+  Confiscate: true
+  Reason: 该物品已经被禁用
+  CurrentId: 4794
+  damage@0:
+    CurrentName: 饱腹薰香
+PIXELMON_INCENSE_BURNER:
+  Confiscate: true
+  Reason: 该物品已经被禁用
+  CurrentId: 4636
+  damage@0:
+    CurrentName: 空薰香
+CUSTOMNPCS_NPCMOBCLONER:
+  Confiscate: true
+  Reason: 该物品已经被禁用
+  CurrentId: 5526
+  damage@0:
+    CurrentName: Mob Cloner
+CUSTOMNPCS_NPCSCRIPTER:
+  Confiscate: true
+  Reason: 该物品已经被禁用
+  CurrentId: 5527
+  damage@0:
+    CurrentName: Scripter
+CUSTOMNPCS_NPCMOVINGPATH:
+  Confiscate: true
+  Reason: 该物品已经被禁用
+  CurrentId: 5528
+  damage@0:
+    CurrentName: Npc Pather
+CUSTOMNPCS_NPCMOUNTER:
+  Confiscate: true
+  Reason: 该物品已经被禁用
+  CurrentId: 5529
+  damage@0:
+    CurrentName: Mounter
+CUSTOMNPCS_NPCWAND:
+  Confiscate: true
+  Reason: 该物品已经被禁用
+  CurrentId: 5525
+  damage@0:
+    CurrentName: Npc Wand
+CUSTOMNPCS_NBT_BOOK:
+  Confiscate: true
+  Reason: 该物品已经被禁用
+  CurrentId: 5535
+  damage@0:
+    CurrentName: NBT Tags Book

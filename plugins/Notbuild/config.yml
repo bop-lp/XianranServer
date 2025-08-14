@@ -1,0 +1,20 @@
+Notbuildworld:
+- spawn
+- f1
+- t3
+- t2
+- Pest
+Break:
+  switch: false
+  message: You don't have permission to break.
+Place:
+  switch: false
+  message: You don't have permission to place.
+LeavesDecayworld:
+- world
+- world_nether
+- world_the_end
+BlockFadeworld:
+- world
+- world_nether
+- world_the_end

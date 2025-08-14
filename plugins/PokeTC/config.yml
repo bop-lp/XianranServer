@@ -1,0 +1,28 @@
+Trainer:
+  测试大师1:
+    Win:
+      command:
+        - sudo %player% warp ttt2
+        - say %player%是帅哥！
+    lose:
+      command:
+        - sudo %player% warp ttt
+        - say %player%是丑逼！
+  测试大师2:
+    Win:
+      command:
+        - sudo %player% warp ttt2
+        - say %player%是帅哥！
+    lose:
+      command:
+        - sudo %player% warp ttt
+        - say %player%是丑逼！
+  测试大师3:
+    Win:
+      command:
+        - sudo %player% warp ttt2
+        - say %player%是帅哥！
+    lose:
+      command:
+        - sudo %player% warp ttt
+        - say %player%是丑逼！

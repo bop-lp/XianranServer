@@ -1,0 +1,35 @@
+#在这里，你可以单独开启某个Title
+#并设置相关内容和淡入淡出时间
+#同时开启效果同config.yml中一样
+MainTitle: 
+#开启普通Title功能请设置为true
+#你也可以在title.yml文件中设置动态title
+   use: true
+   Title: '欢迎回来！'
+   #淡入时间
+   fadein: 1 
+   #停留时间
+   stay: 3
+   #淡出时间
+   fadeout: 1
+SubTitle: 
+   use: false
+   Title: '这是第二行内容'
+   #淡入时间
+   fadein: 1 
+   #停留时间
+   stay: 3
+   #淡出时间
+   fadeout: 1
+#这是全服Title通告，你可以开启此选项
+#在玩家进服时全服都将收到Title消息（除玩家本人）
+GolbalTitle: 
+   use: false
+   Title: '这是第一行内容'
+   SubTitel: '这是第二行内容'
+   #淡入时间
+   fadein: 1 
+   #停留时间
+   stay: 3
+   #淡出时间
+   fadeout: 1

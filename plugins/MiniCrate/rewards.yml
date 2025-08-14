@@ -1,0 +1,91 @@
+# 例子
+ms1:
+  type: DIAMOND
+  data: 0
+  amount: 1
+  name: "&e阿尔宙斯"
+  show: "ms1"
+  display-name: "&e阿尔宙斯"
+  lore: []
+  commands:
+    - "broadcast 玩家 %player% 抽取到了 &b钻石"
+ms2:
+  type: DIAMOND
+  data: 0
+  amount: 1
+  name: "&f超级球"
+  show: "ms2"
+  display-name: "&f超级球"
+  lore: []
+  commands:
+    - "give %player% 5262 5"
+ms3:
+  type: DIAMOND
+  data: 0
+  amount: 1
+  name: "&f5000金币"
+  show: "ms3"
+  display-name: "&f5000金币"
+  lore: []
+  commands:
+    - "eco give %player% 5000"
+ms4:
+  type: DIAMOND
+  data: 0
+  amount: 1
+  name: "&b百变怪"
+  show: "ms4"
+  display-name: "&b百变怪"
+  lore: []
+  commands:
+    - "pokegive %player% Ditto"
+ms5:
+  type: DIAMOND
+  data: 0
+  amount: 1
+  name: "&f神奇糖果"
+  show: "ms5"
+  display-name: "&f神奇糖果"
+  lore: []
+  commands:
+    - "give %player% 4415 1"
+ms6:
+  type: DIAMOND
+  data: 0
+  amount: 1
+  name: "&b大师球"
+  show: "ms6"
+  display-name: "&b大师球"
+  lore: []
+  commands:
+    - "give %player% 5263 1"
+ms7:
+  type: DIAMOND
+  data: 0
+  amount: 1
+  name: "&b10000金币"
+  show: "ms3"
+  display-name: "&f10000金币"
+  lore: []
+  commands:
+    - "eco give %player% 10000"
+ms8:
+  type: DIAMOND
+  data: 0
+  amount: 1
+  name: "&b60星币"
+  show: "ms7"
+  display-name: "&f60星币"
+  lore: []
+  commands:
+    - "p give %player% 60"
+ms9:
+  type: DIAMOND
+  data: 0
+  amount: 1
+  name: "&b索罗亚"
+  show: "ms8"
+  display-name: "&b索罗亚"
+  lore: []
+  commands:
+    - "pokegive %player% Zorua"

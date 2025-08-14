@@ -1,0 +1,1350 @@
+# DeathMessages by Joshb_ (Original DeathMessagesPrime by CosmoConsole)
+# All configs from this plugin has an auto updater. Meaning if I add a value in the config from updates,
+# the value will be automatically added without regenerating the configs.
+#
+# Player Death Messages Config
+#
+#Placeholders:
+# %player% - returns the player name
+# %player_display% - returns the custom display name of the player
+# %weapon% - returns a tooltip of the item name, lore, and enchantments
+# %killer% - returns the entity's name. If there is no name set, it will be the entity type.
+# %killer_display% - if the killer is a player, returns the display name of the player
+# %killer_type% - returns the entity type from Mobs.<Mob> in Messages.yml
+# %biome% - returns the biome the player was in
+# %world% - returns the world name
+# %world_environment% - returns the environment of the world (normal, nether, the_end) (These are configurable in Messages.yml (Environment))
+# %x% - returns the x position the player died at.
+# %y% - returns the y position the player died at.
+# %z% - returns the z position the player died at.
+#
+#Text components:
+#
+# Using "::" in the messages will create text components.
+# Format as followed: Base text::Hover text::Action
+# Actions must start with either COMMAND:, or SUGGEST_COMMAND:
+# You can add lines in the hover messages like so "line one\nLine Two....."
+# Examples:
+# "%player% was killed by %killer%::&cLocations: X:%x%, Y:%y%, Z:%z%::COMMAND:tppos %x% %y% %z%"
+# "%player% was killed by %killer%::&cLocations: X:%x%, Y:%y%, Z:%z%"
+# "%player% was killed by %killer%::&cLocations: X:%x%, Y:%y%, Z:%z%::SUGGEST_COMMAND:msg %player% lol noob"
+#
+# Permissions Based Messages
+#
+# For victims that have a specific permission set, EX: deathmessages.premium, the death message
+# will be sent that is formatted as followed:
+# PERMISSION[YOUR.PERM.HERE]%player% dead lol
+#
+# For killers that have a specific permission set, EX: deathmessages.premium, the death message
+# will be sent that is formatted as followed:
+# PERMISSION_KILLER[YOUR.PERM.HERE]%killer% REKT %player%
+#
+# Players that are in a region (With WorldGuard hook enabled) and is defined below, will be sending a custom
+# region messages.
+# Formatted as followed: "REGION[REGION_NAME]%player% died in a region"
+# Example:
+#
+# Mobs:
+#   player:
+#     Melee:
+#       - "%player% was slain by %killer%"
+#       - "PERMISSION[deathmessages.premium]&6Premium %player% &fdied to %killer%
+#       - "REGION[spawn]Idiot %player% died in spawn lol"
+#       If the player has permission and in a region
+#       - "REGION[spawn]PERMISSION[deathmessages.premium]Idiot premium %player% died in spawn lol"
+#
+# To completely remove the message for a certain death. Configure as followed:
+# Natrual-Death:
+#   Bed: []
+# or
+# Mobs:
+#   Creeper:
+#     Solo:
+#       Explosion: []
+
+# Due for there being no cure for laziness, this option ignores everything in the Mobs section and makes all messages
+# appear the same.
+
+Basic-Mode:
+  Enabled: false
+  Solo:
+    Projectile-Arrow:
+    - '%player% was shot by a %killer% using %weapon%'
+    Explosion:
+    - '%player% was blown up by a %killer%'
+    Magic:
+    - '%player% was killed by a %killer% using magic'
+    Weapon:
+    - '%player% was slain by a %killer% using %weapon%'
+    Melee:
+    - '%player% was slain by a %killer%'
+  Gang:
+    Projectile-Arrow:
+    - '%player% was shot by a group of %killer%''s using %weapon%'
+    Magic:
+    - '%player% was killed by a group of %killer%''s using magic'
+    Weapon:
+    - '%player% was slain by a group of %killer%''s somehow using %weapon%'
+    Melee:
+    - '%player% was slain by a group of %killer%''s'
+# DeathMessages 作者：Joshb_ (DeathMessages 重置版 作者：CosmoConsole)
+# 该插件配置会自动更新，无需担心选项被覆盖，自动更新只会加入新选项！
+#
+# 玩家死亡信息配置
+#
+# 可用变量:
+# %player% - 玩家名称
+# %player_display% - 玩家自定义名称(如/nick)
+# %weapon% - 物品信息（名称、lore以及附魔）
+# %killer% - 实体名称，如果无名则为实体id
+# %killer_display% - (击杀者)玩家名称
+# %killer_type% - (击杀者)实体类型
+# %biome% - 玩家所在群系id
+# %world% - 玩家所在世界id
+# %world_environment% - 玩家所在世界信息(主世界、下界或末地) (信息可在Messages.yml内配置)
+# %x% - 玩家死亡坐标(X轴)
+# %y% - 玩家死亡坐标(Y轴)
+# %z% - 玩家死亡坐标(Z轴)
+#
+# 信息格式:
+#
+# 你可以在信息中加入 "::"(两个连着的英文冒号)以创建特殊格式
+# 特殊格式如下: 基础(显示)信息::隐藏(当鼠标放在基础信息时显示)信息::行为(当玩家点击基础信息时)
+# 行为类型有两种：COMMAND 或者 SUGGEST_COMMAND (前者为执行指令，后者为建议执行指令，即显示在玩家信息栏，玩家可以按enter以发送指令)
+# 如果想要在隐藏信息添加行数，请在两行之间加入\n，例如 "第一行\n第二行......"
+# 例子:
+# "%player% 被 %killer% 击杀::&c坐标: X:%x%, Y:%y%, Z:%z%::COMMAND:tppos %x% %y% %z%"
+# "%player% 被 %killer% 击杀::&c坐标: X:%x%, Y:%y%, Z:%z%"
+# "%player% 被 %killer% 击杀::&c坐标: X:%x%, Y:%y%, Z:%z%::SUGGEST_COMMAND:msg %player% 你个弟弟"
+#
+# 权限专属信息
+#
+# 你可以为玩家设置专属权限，并为他们设置专属的死亡信息
+# PERMISSIONS[YOUR.PERM.HERE]%player% 死了
+#
+# 在某个区域的玩家(需要启用WorldGuard 插件)也可以设置专属死亡信息
+# 格式: "REGION[REGION_NAME]%player% 在某区域死亡"
+# 例如:
+#
+# Mobs:
+#   player:
+#     Melee:
+#       - "%player% 被 %killer% 击杀"
+#       如玩家拥有deathmessages.premuim权限，则会显示死亡信息(&6高级 %player% &f被 %killer% 击杀)
+#       - "PERMISSION[deathmessages.premium]&6高级 %player% &f被 %killer% 击杀
+#       如玩家在Worldguard的spawn区域，则会显示死亡信息(%player% 死在了spawn区域)
+#       - "REGION[spawn]%player% 死在了spawn区域"
+#       两者可以一起使用
+#       - "REGION[spawn]PERMISSION[deathmessages.premium]高级 %player% 死在了spawn区域"
+#自然死亡
+Natural-Cause:
+  Bed:
+  - '%player% 尝试在 %world_environment% 睡觉'
+  Respawn-Anchor:
+  - '%player% 尝试在 %world_environment% 使用重生錨，被炸死了！'
+  Contact:
+  - '%player% 被扎死了'
+  Melee:
+  - '%player% 自杀了！'
+  Projectile-Unknown:
+  - '%player% 被射杀！'
+  Projectile-Arrow:
+  - '%player% 被射杀！'
+  Projectile-Egg:
+  - '%player% 被鸡蛋射杀！'
+  Projectile-EnderPearl:
+  - '%player% 使用珍珠时摔死了'
+  Projectile-Fireball:
+  - '%player% 被火球烧死了！'
+  Projectile-FishHook:
+  - '%player% 被钓鱼竿勾住了！'
+  Projectile-Snowball:
+  - '%player% 被雪球射杀！'
+  Projectile-Trident:
+  - '%player% 被三叉戟射杀！'
+  Suffocation:
+  - '%player% 被压扁了'
+  - PERMISSION[deathmessages.premium]%player% 被捣碎了
+  Fall:
+  - '%player% 从高处落下'
+  Climbable:
+  - '%player% 在攀爬%climbable%时不慎摔死'
+  Fire:
+  - '%player% 尝试站在火上'
+  Fire-Tick:
+  - '%player% 被烤焦了'
+  Melting:
+  - '%player% 被融化了'
+  Lava:
+  - '%player% 试图在岩浆里游泳'
+  Drowning:
+  - '%player% 以为他能一直呼吸'
+  Explosion:
+  - '%player% 爆炸了'
+  TNT:
+  - '%player% 尝试与tnt玩耍'
+  Firework:
+  - '%player% 被烟花炸死了'
+  End-Crystal:
+  - '%player% 试图与末影水晶打架'
+  Void:
+  - '%player% 掉入虚空'
+  Lightning:
+  - '%player% 被雷击死亡'
+  Suicide:
+  - '%player% 自杀了'
+  Starvation:
+  - '%player% 饿死了'
+  Poison:
+  - '%player% 被药水杀死了'
+  Magic:
+  - '%player% 被魔法杀死了'
+  Wither:
+  - '%player% 凋零了'
+  Falling-Block:
+  - '%player% 被%block%压死了'
+  Dragon-Breath:
+  - '%player% 被龙息杀死了'
+  Custom:
+  - '%player% 以特殊的方式死亡了'
+  Fly-Into-Wall:
+  - '%player% 死于动能'
+  Hot-Floor:
+  - '%player% 在岩浆块上站太久了'
+  Cramming:
+  - '%player% 被挤压致死'
+  Dryout:
+  - '%player% 干枯致死'
+  Freeze:
+  - '%player% did not put their snow suit on before they went to play.'
+  Unknown:
+  - '%player% 死了'
+Mobs:
+  elderguardian:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  witherskeleton:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  stray:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  husk:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  zombievillager:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  skeletonhorse:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  zombiehorse:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  armorstand:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  donkey:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  mule:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  evoker:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Magic:
+      - '%player% was killed by a %killer% using da magic'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  vex:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  vindicator:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  illusioner:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  creeper:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Explosion:
+      - '%player% was blown up by a %killer%'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  skeleton:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  spider:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  giant:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  zombie:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  slime:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  ghast:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  pigzombie:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  enderman:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  cavespider:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  silverfish:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  blaze:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  magmacube:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  enderdragon:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  wither:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Explosion:
+      - '%player% stood too close to a %killer% while it was spawning'
+      Projectile-Fireball:
+      - '%player% died to a wither skull'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  bat:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  witch:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  endermite:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  guardian:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  shulker:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  pig:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  sheep:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  cow:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  chicken:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  squid:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  wolf:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  mushroomcow:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  snowman:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  ocelot:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  irongolem:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  horse:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  rabbit:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  polarbear:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  llama:
+    Solo:
+      Projectile-LlamaSpit:
+      - '%player% was spat on by a %killer%'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  parrot:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  villager:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  turtle:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  phantom:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  cod:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  salmon:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  pufferfish:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  tropicalfish:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  drowned:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  dolphin:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  cat:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  panda:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  pillager:
+    Solo:
+      Contact:
+      - '%player% was pushed into a cactus by %killer%'
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  ravager:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  traderllama:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  wanderingtrader:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  fox:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  bee:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% was stung by a %killer% somehow using %weapon%'
+      Melee:
+      - '%player% was stung by a %killer%'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  hoglin:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  piglin:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  strider:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  zoglin:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  piglinbrute:
+    Solo:
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Weapon:
+      - '%player% 被 %killer% 使用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 杀死了'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+  player:
+    Solo:
+      Bed:
+      - '%player% 离 %killer% 的床太近了！(世界：%world_environment%)'
+      Respawn-Anchor:
+      - '%player% 离 %killer% 的重生錨太近了！(世界：%world_environment%)'
+      Contact:
+      - '%player% 在逃离 %killer% 时被仙人掌扎死了'
+      Projectile-Unknown:
+      - '%player% 被 %killer% 射杀'
+      Projectile-Arrow:
+      - '%player% 被 %killer% 使用 %weapon% 射杀'
+      Projectile-Fireball:
+      - '%player% 被 %killer% 用火球射杀'
+      Projectile-Snowball:
+      - '%player% 被 %killer% 用雪球爆头了！'
+      Weapon:
+      - '%player% 被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 击杀'
+      Suffocation:
+      - '%player% 在与 %killer_display% 战斗时窒息'
+      Fall:
+      - '%player% 被 %killer% 推落高空'
+      Lava:
+      - '%player% 被 %killer% 推进了岩浆'
+      Explosion:
+      - '%killer% 炸死了 %player%'
+      TNT:
+      - '%killer% 被 %player% 用tnt炸死了'
+      Firework:
+      - '%player% 离 %killer% 的烟花太近了！'
+      End-Crystal:
+      - '%killer% 被 %player% 用末影水晶炸死了！'
+      Void:
+      - '%player% 与 %killer% 不共戴天'
+      Wither:
+      - '%player% 被 %killer% 使用魔法凋零致死'
+      Thorns:
+      - '%player% 试图伤害 %killer% 时被荆棘致死'
+    Gang:
+      Projectile-Arrow:
+      - '%player% 打群架时被 %killer% 用 %weapon% 射杀'
+      Weapon:
+      - '%player% 打群架时被 %killer% 用 %weapon% 击杀'
+      Melee:
+      - '%player% 被 %killer% 群殴致死'
+Custom-Mobs:
+  Mythic-Mobs:
+    SkeletalMinion:
+      Solo:
+        Projectile-Arrow:
+        - '%player% was shot by %killer%'

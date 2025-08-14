@@ -1,0 +1,604 @@
+allowEscClose: false
+match: "建筑方块"
+Functions:
+  keyPress: "(方法.取当前按下键=='E' || 方法.取当前按下键=='ESCAPE')?{方法.异步执行方法('关闭界面');}:10"
+  open: |-
+    方法.异步执行方法('每秒重新计算绘制起始点和更新变量');
+
+  关闭界面: |-
+    界面变量.关闭时间=方法.取当前时间;
+    方法.延时(100);
+    方法.关闭界面;
+
+  每秒重新计算绘制起始点和更新变量: |-
+    界面变量.x=(方法.取屏幕宽度-方法.取组件值('背景_texture','width'))/2;
+    界面变量.y=(方法.取屏幕高度-方法.取组件值('背景_texture','height'))/2;
+    方法.更新变量值('vault_eco_balance_fixed');
+    方法.更新变量值('playerpoints_points');
+    方法.更新变量值('player_name');
+    方法.延时(1000);
+    方法.异步执行方法('每秒重新计算绘制起始点和更新变量');
+
+背景_texture:
+  x: "界面变量.x"
+  y: "界面变量.y"
+  width: "500"
+  height: "265"
+  texture: '商城/ui_1.png'
+  actions:
+    preRender: "(界面变量.关闭时间>0) ? {界面变量.y = 界面变量.x+方法.取当前时间-界面变量.关闭时间;}:0;"
+分类1按钮_texture:
+  x: "界面变量.x+11"
+  y: "界面变量.y+63"
+  texture: "0,0,0,0"
+  textureHovered: "商城/c1.png"
+  width: "74"
+  height: "30"
+  actions:
+    click_left: "方法.执行按键指令('时装1')"
+分类1_label:
+  x: "界面变量.x+72"
+  y: "界面变量.y+72"
+  texts: "§f时装"
+  center: true
+  scale: 1.3
+  actions:
+    click_left: "方法.执行按键指令('时装1')"
+分类2按钮_texture:
+  x: "界面变量.x+11"
+  y: "界面变量.y+93"
+  texture: "0,0,0,0"
+  textureHovered: "商城/c1.png"
+  width: "74"
+  height: "30"
+  actions:
+    click_left: "方法.执行按键指令('道具')"
+分类2_label:
+  x: "界面变量.x+72"
+  y: "界面变量.y+103"
+  texts: "&f道具"
+  center: true
+  scale: 1.3
+  actions:
+    click_left: "方法.执行按键指令('道具')"
+分类3按钮_texture:
+  x: "界面变量.x+11"
+  y: "界面变量.y+123"
+  texture: "0,0,0,0"
+  textureHovered: "商城/c1.png"
+  width: "74"
+  height: "30"
+  actions:
+    click_left: "方法.执行按键指令('神兽')"
+分类3_label:
+  x: "界面变量.x+72"
+  y: "界面变量.y+132"
+  texts: "&f神兽"
+  scale: 1.3
+  center: true
+  actions:
+    click_left: "方法.执行按键指令('神兽')"
+分类4按钮_texture:
+  x: "界面变量.x+11"
+  y: "界面变量.y+153"
+  texture: "商城/c1.png"
+  width: "74"
+  height: "30"
+分类4_label:
+  x: "界面变量.x+72"
+  y: "界面变量.y+162"
+  texts: "&f材料"
+  center: true
+  scale: 1.3
+  actions:
+分类5按钮_texture:
+  x: "界面变量.x+11"
+  y: "界面变量.y+183"
+  texture: "0,0,0,0"
+  textureHovered: "商城/c1.png"
+  width: "74"
+  height: "30"
+  actions:
+    click_left: "方法.执行按键指令('装饰')"
+分类5_label:
+  x: "界面变量.x+72"
+  y: "界面变量.y+192"
+  texts: "&f装饰"
+  center: true
+  scale: 1.3
+  actions:
+    click_left: "方法.执行按键指令('装饰')"
+分类6按钮_texture:
+  x: "界面变量.x+11"
+  y: "界面变量.y+213"
+  texture: "0,0,0,0"
+  textureHovered: "商城/c1.png"
+  width: "74"
+  height: "30"
+  actions:
+    click_left: "方法.聊天('/CrazyCrates')"
+分类6_label:
+  x: "界面变量.x+72"
+  y: "界面变量.y+222"
+  texts: "&f召唤"
+  center: true
+  scale: 1.3
+  actions:
+    click_left: "方法.聊天('/CrazyCrates')"
+返回按钮_texture:
+  x: "界面变量.x+50"
+  y: "界面变量.y+12"
+  texture: "商城/fh.png"
+  textureHovered: "商城/fhc.png"
+  width: "25"
+  height: "25"
+  tip:
+    - "&7返回菜单"
+  actions:
+    click_left: "方法.执行按键指令('菜单')"
+钻石_label:
+  x: "界面变量.x+400"
+  y: "界面变量.y+22"
+  texts: "方法.合并文本('§f',方法.取变量('playerpoints_points'))"
+  alpha: "方法.取界面存活时间/700"
+  tip:
+    - "钻石"
+  scale: 1.2
+充值_texture:
+  x: "界面变量.x+450"
+  y: "界面变量.y+20"
+  width: "15"
+  height: "15"
+  texture: "菜单/cz.png"
+  textureHovered: "菜单/czc.png"
+  actions:
+    click: "方法.关闭界面;方法.执行按键指令('充值')"
+  tip:
+    - "充值"
+
+金币_label:
+  x: "界面变量.x+290"
+  y: "界面变量.y+22"
+  texts: "方法.合并文本('§f',方法.取变量('vault_eco_balance_fixed'))"
+  alpha: "方法.取界面存活时间/700"
+  tip:
+    - "金币"
+  scale: 1.2
+    
+1-1_slot:
+  x: "界面变量.x+116.5"
+  y: "界面变量.y+44"
+  identifier: "container_0"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+1-2_slot:
+  x: "界面变量.x+156.5"
+  y: "界面变量.y+44"
+  identifier: "container_1"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+1-3_slot:
+  x: "界面变量.x+196.5"
+  y: "界面变量.y+44"
+  identifier: "container_2"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+1-4_slot:
+  x: "界面变量.x+236.5"
+  y: "界面变量.y+44"
+  identifier: "container_3"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+1-5_slot:
+  x: "界面变量.x+276.5"
+  y: "界面变量.y+44"
+  identifier: "container_4"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+1-6_slot:
+  x: "界面变量.x+316.5"
+  y: "界面变量.y+44"
+  identifier: "container_5"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+1-7_slot:
+  x: "界面变量.x+356.5"
+  y: "界面变量.y+44"
+  identifier: "container_6"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+1-8_slot:
+  x: "界面变量.x+396.5"
+  y: "界面变量.y+44"
+  identifier: "container_7"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+1-9_slot:
+  x: "界面变量.x+436.5"
+  y: "界面变量.y+44"
+  identifier: "container_8"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+    
+2-1_slot:
+  x: "界面变量.x+116.5"
+  y: "界面变量.y+79"
+  identifier: "container_9"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+2-2_slot:
+  x: "界面变量.x+156.5"
+  y: "界面变量.y+79"
+  identifier: "container_10"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+2-3_slot:
+  x: "界面变量.x+196.5"
+  y: "界面变量.y+79"
+  identifier: "container_11"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+2-4_slot:
+  x: "界面变量.x+236.5"
+  y: "界面变量.y+79"
+  identifier: "container_12"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+2-5_slot:
+  x: "界面变量.x+276.5"
+  y: "界面变量.y+79"
+  identifier: "container_13"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+2-6_slot:
+  x: "界面变量.x+316.5"
+  y: "界面变量.y+79"
+  identifier: "container_14"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+2-7_slot:
+  x: "界面变量.x+356.5"
+  y: "界面变量.y+79"
+  identifier: "container_15"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+2-8_slot:
+  x: "界面变量.x+396.5"
+  y: "界面变量.y+79"
+  identifier: "container_16"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+2-9_slot:
+  x: "界面变量.x+436.5"
+  y: "界面变量.y+79"
+  identifier: "container_17"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+    
+3-1_slot:
+  x: "界面变量.x+116.5"
+  y: "界面变量.y+114"
+  identifier: "container_18"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+3-2_slot:
+  x: "界面变量.x+156.5"
+  y: "界面变量.y+114"
+  identifier: "container_19"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+3-3_slot:
+  x: "界面变量.x+196.5"
+  y: "界面变量.y+114"
+  identifier: "container_20"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+3-4_slot:
+  x: "界面变量.x+236.5"
+  y: "界面变量.y+114"
+  identifier: "container_21"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+3-5_slot:
+  x: "界面变量.x+276.5"
+  y: "界面变量.y+114"
+  identifier: "container_22"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+3-6_slot:
+  x: "界面变量.x+316.5"
+  y: "界面变量.y+114"
+  identifier: "container_23"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+3-7_slot:
+  x: "界面变量.x+356.5"
+  y: "界面变量.y+114"
+  identifier: "container_24"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+3-8_slot:
+  x: "界面变量.x+396.5"
+  y: "界面变量.y+114"
+  identifier: "container_25"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+3-9_slot:
+  x: "界面变量.x+436.5"
+  y: "界面变量.y+114"
+  identifier: "container_26"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+    
+4-1_slot:
+  x: "界面变量.x+116.5"
+  y: "界面变量.y+149"
+  identifier: "container_27"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+4-2_slot:
+  x: "界面变量.x+156.5"
+  y: "界面变量.y+149"
+  identifier: "container_28"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+4-3_slot:
+  x: "界面变量.x+196.5"
+  y: "界面变量.y+149"
+  identifier: "container_29"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+4-4_slot:
+  x: "界面变量.x+236.5"
+  y: "界面变量.y+149"
+  identifier: "container_30"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+4-5_slot:
+  x: "界面变量.x+276.5"
+  y: "界面变量.y+149"
+  identifier: "container_31"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+4-6_slot:
+  x: "界面变量.x+316.5"
+  y: "界面变量.y+149"
+  identifier: "container_32"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+4-7_slot:
+  x: "界面变量.x+356.5"
+  y: "界面变量.y+149"
+  identifier: "container_33"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+4-8_slot:
+  x: "界面变量.x+396.5"
+  y: "界面变量.y+149"
+  identifier: "container_34"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+4-9_slot:
+  x: "界面变量.x+436.5"
+  y: "界面变量.y+149"
+  identifier: "container_35"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+    
+5-1_slot:
+  x: "界面变量.x+116.5"
+  y: "界面变量.y+184"
+  identifier: "container_36"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+5-2_slot:
+  x: "界面变量.x+156.5"
+  y: "界面变量.y+184"
+  identifier: "container_37"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+5-3_slot:
+  x: "界面变量.x+196.5"
+  y: "界面变量.y+184"
+  identifier: "container_38"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+5-4_slot:
+  x: "界面变量.x+236.5"
+  y: "界面变量.y+184"
+  identifier: "container_39"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+5-5_slot:
+  x: "界面变量.x+276.5"
+  y: "界面变量.y+184"
+  identifier: "container_40"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+5-6_slot:
+  x: "界面变量.x+316.5"
+  y: "界面变量.y+184"
+  identifier: "container_41"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+5-7_slot:
+  x: "界面变量.x+356.5"
+  y: "界面变量.y+184"
+  identifier: "container_42"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+5-8_slot:
+  x: "界面变量.x+396.5"
+  y: "界面变量.y+184"
+  identifier: "container_43"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+5-9_slot:
+  x: "界面变量.x+436.5"
+  y: "界面变量.y+184"
+  identifier: "container_44"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+    
+6-1_slot:
+  x: "界面变量.x+116.5"
+  y: "界面变量.y+219"
+  identifier: "container_45"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+6-2_slot:
+  x: "界面变量.x+156.5"
+  y: "界面变量.y+219"
+  identifier: "container_46"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+6-3_slot:
+  x: "界面变量.x+196.5"
+  y: "界面变量.y+219"
+  identifier: "container_47"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+6-4_slot:
+  x: "界面变量.x+236.5"
+  y: "界面变量.y+219"
+  identifier: "container_48"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+6-5_slot:
+  x: "界面变量.x+276.5"
+  y: "界面变量.y+219"
+  identifier: "container_49"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+6-6_slot:
+  x: "界面变量.x+316.5"
+  y: "界面变量.y+219"
+  identifier: "container_50"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+6-7_slot:
+  x: "界面变量.x+356.5"
+  y: "界面变量.y+219"
+  identifier: "container_51"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+6-8_slot:
+  x: "界面变量.x+396.5"
+  y: "界面变量.y+219"
+  identifier: "container_52"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"
+6-9_slot:
+  x: "界面变量.x+436.5"
+  y: "界面变量.y+219"
+  identifier: "container_53"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.3
+  tip:
+    - "&7空空如也"

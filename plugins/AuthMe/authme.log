@@ -1,0 +1,2751 @@
+[12-21 14:30:21]: [INFO] Created column 'regdate' and set the current timestamp, 1703140221146, to all 0 rows
+[12-21 14:30:21]: [INFO] SQLite Setup finished
+[12-21 14:30:21]: [INFO] Hooked into Vault!
+[12-21 14:30:21]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[12-21 14:30:21]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:572)
+	at java.base/java.net.Socket.connect(Socket.java:633)
+	at java.base/sun.net.NetworkClient.doConnect(NetworkClient.java:178)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:534)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:639)
+	at java.base/sun.net.www.http.HttpClient.<init>(HttpClient.java:282)
+	at java.base/sun.net.www.http.HttpClient.New(HttpClient.java:387)
+	at java.base/sun.net.www.http.HttpClient.New(HttpClient.java:409)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1309)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1242)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1128)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:1057)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+
+[12-21 14:30:21]: [INFO] Hooked successfully into Essentials
+[12-21 14:30:21]: [INFO] Hooked successfully into Multiverse-Core
+[12-21 14:30:22]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[12-21 14:30:22]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[12-21 14:30:22]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[12-21 14:33:13]: [FINE] Idc_bbs logged in!
+[12-21 14:44:27]: [INFO] SQLite Setup finished
+[12-21 14:44:27]: [INFO] Hooked into Vault!
+[12-21 14:44:27]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[12-21 14:44:27]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:572)
+	at java.base/java.net.Socket.connect(Socket.java:633)
+	at java.base/sun.net.NetworkClient.doConnect(NetworkClient.java:178)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:534)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:639)
+	at java.base/sun.net.www.http.HttpClient.<init>(HttpClient.java:282)
+	at java.base/sun.net.www.http.HttpClient.New(HttpClient.java:387)
+	at java.base/sun.net.www.http.HttpClient.New(HttpClient.java:409)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1309)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1242)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1128)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:1057)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+
+[12-21 14:44:27]: [INFO] Hooked successfully into Essentials
+[12-21 14:44:27]: [INFO] Hooked successfully into Multiverse-Core
+[12-21 14:44:28]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[12-21 14:44:28]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[12-21 14:44:28]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[12-21 14:45:49]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[12-21 14:47:01]: [INFO] SQLite Setup finished
+[12-21 14:47:01]: [INFO] Hooked into Vault!
+[12-21 14:47:01]: [INFO] Hooked successfully into Essentials
+[12-21 14:47:01]: [INFO] Hooked successfully into Multiverse-Core
+[12-21 14:47:01]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[12-21 14:47:01]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:572)
+	at java.base/java.net.Socket.connect(Socket.java:633)
+	at java.base/sun.net.NetworkClient.doConnect(NetworkClient.java:178)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:534)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:639)
+	at java.base/sun.net.www.http.HttpClient.<init>(HttpClient.java:282)
+	at java.base/sun.net.www.http.HttpClient.New(HttpClient.java:387)
+	at java.base/sun.net.www.http.HttpClient.New(HttpClient.java:409)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1309)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1242)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1128)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:1057)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+
+[12-21 14:47:02]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[12-21 14:47:02]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[12-21 14:47:02]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[12-21 14:50:31]: [FINE] sun_wy logged in!
+[12-21 15:09:57]: [FINE] sun_wy logged in!
+[12-21 19:14:30]: [FINE] sun_wy logged in!
+[12-21 19:45:04]: [FINE] sun_wy logged in!
+[12-21 22:57:58]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[12-22 13:21:07]: [INFO] SQLite Setup finished
+[12-22 13:21:07]: [INFO] Hooked into Vault!
+[12-22 13:21:07]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[12-22 13:21:07]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:572)
+	at java.base/java.net.Socket.connect(Socket.java:633)
+	at java.base/sun.net.NetworkClient.doConnect(NetworkClient.java:178)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:534)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:639)
+	at java.base/sun.net.www.http.HttpClient.<init>(HttpClient.java:282)
+	at java.base/sun.net.www.http.HttpClient.New(HttpClient.java:387)
+	at java.base/sun.net.www.http.HttpClient.New(HttpClient.java:409)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1309)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1242)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1128)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:1057)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+
+[12-22 13:21:07]: [INFO] Hooked successfully into Essentials
+[12-22 13:21:07]: [INFO] Hooked successfully into Multiverse-Core
+[12-22 13:21:08]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[12-22 13:21:08]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[12-22 13:21:08]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[12-22 13:22:20]: [FINE] sun_wy logged in!
+[12-22 17:43:52]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-03 19:21:03]: [INFO] SQLite Setup finished
+[01-03 19:21:03]: [INFO] Hooked into Vault!
+[01-03 19:21:03]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-03 19:21:03]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:572)
+	at java.base/java.net.Socket.connect(Socket.java:633)
+	at java.base/sun.net.NetworkClient.doConnect(NetworkClient.java:178)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:534)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:639)
+	at java.base/sun.net.www.http.HttpClient.<init>(HttpClient.java:282)
+	at java.base/sun.net.www.http.HttpClient.New(HttpClient.java:387)
+	at java.base/sun.net.www.http.HttpClient.New(HttpClient.java:409)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1309)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1242)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1128)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:1057)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+
+[01-03 19:21:03]: [INFO] Hooked successfully into Essentials
+[01-03 19:21:03]: [INFO] Hooked successfully into Multiverse-Core
+[01-03 19:21:04]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-03 19:21:04]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-03 19:21:04]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-03 19:23:56]: [FINE] sun_wy logged in!
+[01-03 19:38:39]: [FINE] sun_wy logged in!
+[01-03 19:40:42]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-03 19:42:34]: [INFO] SQLite Setup finished
+[01-03 19:42:35]: [INFO] Hooked into Vault!
+[01-03 19:42:35]: [INFO] Hooked successfully into Essentials
+[01-03 19:42:35]: [INFO] Hooked successfully into Multiverse-Core
+[01-03 19:42:35]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-03 19:42:35]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:572)
+	at java.base/java.net.Socket.connect(Socket.java:633)
+	at java.base/sun.net.NetworkClient.doConnect(NetworkClient.java:178)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:534)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:639)
+	at java.base/sun.net.www.http.HttpClient.<init>(HttpClient.java:282)
+	at java.base/sun.net.www.http.HttpClient.New(HttpClient.java:387)
+	at java.base/sun.net.www.http.HttpClient.New(HttpClient.java:409)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1309)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1242)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1128)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:1057)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+
+[01-03 19:42:35]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-03 19:42:35]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-03 19:42:35]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-03 19:43:13]: [FINE] sun_wy logged in!
+[01-03 19:45:12]: [INFO] SQLite Setup finished
+[01-03 19:45:13]: [INFO] Hooked into Vault!
+[01-03 19:45:13]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-03 19:45:13]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:572)
+	at java.base/java.net.Socket.connect(Socket.java:633)
+	at java.base/sun.net.NetworkClient.doConnect(NetworkClient.java:178)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:534)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:639)
+	at java.base/sun.net.www.http.HttpClient.<init>(HttpClient.java:282)
+	at java.base/sun.net.www.http.HttpClient.New(HttpClient.java:387)
+	at java.base/sun.net.www.http.HttpClient.New(HttpClient.java:409)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1309)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1242)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1128)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:1057)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+
+[01-03 19:45:13]: [INFO] Hooked successfully into Essentials
+[01-03 19:45:13]: [INFO] Hooked successfully into Multiverse-Core
+[01-03 19:45:13]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-03 19:45:13]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-03 19:45:13]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-03 19:45:47]: [FINE] sun_wy logged in!
+[01-03 19:53:22]: [INFO] SQLite Setup finished
+[01-03 19:53:22]: [INFO] Hooked into Vault!
+[01-03 19:53:22]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-03 19:53:22]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:572)
+	at java.base/java.net.Socket.connect(Socket.java:633)
+	at java.base/sun.net.NetworkClient.doConnect(NetworkClient.java:178)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:534)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:639)
+	at java.base/sun.net.www.http.HttpClient.<init>(HttpClient.java:282)
+	at java.base/sun.net.www.http.HttpClient.New(HttpClient.java:387)
+	at java.base/sun.net.www.http.HttpClient.New(HttpClient.java:409)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1309)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1242)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1128)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:1057)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+
+[01-03 19:53:22]: [INFO] Hooked successfully into Essentials
+[01-03 19:53:22]: [INFO] Hooked successfully into Multiverse-Core
+[01-03 19:53:22]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-03 19:53:22]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-03 19:53:22]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-03 20:01:26]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-03 20:04:18]: [INFO] SQLite Setup finished
+[01-03 20:04:19]: [INFO] Hooked into Vault!
+[01-03 20:04:19]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-03 20:04:19]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:572)
+	at java.base/java.net.Socket.connect(Socket.java:633)
+	at java.base/sun.net.NetworkClient.doConnect(NetworkClient.java:178)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:534)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:639)
+	at java.base/sun.net.www.http.HttpClient.<init>(HttpClient.java:282)
+	at java.base/sun.net.www.http.HttpClient.New(HttpClient.java:387)
+	at java.base/sun.net.www.http.HttpClient.New(HttpClient.java:409)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1309)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1242)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1128)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:1057)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+
+[01-03 20:04:19]: [INFO] Hooked successfully into Essentials
+[01-03 20:04:19]: [INFO] Hooked successfully into Multiverse-Core
+[01-03 20:04:19]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-03 20:04:19]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-03 20:04:19]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-03 20:04:43]: [FINE] sun_wy logged in!
+[01-03 20:09:21]: [FINE] sun_wy logged in!
+[01-03 20:11:42]: [INFO] SQLite Setup finished
+[01-03 20:11:43]: [INFO] Hooked into Vault!
+[01-03 20:11:43]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-03 20:11:43]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:572)
+	at java.base/java.net.Socket.connect(Socket.java:633)
+	at java.base/sun.net.NetworkClient.doConnect(NetworkClient.java:178)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:534)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:639)
+	at java.base/sun.net.www.http.HttpClient.<init>(HttpClient.java:282)
+	at java.base/sun.net.www.http.HttpClient.New(HttpClient.java:387)
+	at java.base/sun.net.www.http.HttpClient.New(HttpClient.java:409)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1309)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1242)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1128)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:1057)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+
+[01-03 20:11:43]: [INFO] Hooked successfully into Essentials
+[01-03 20:11:43]: [INFO] Hooked successfully into Multiverse-Core
+[01-03 20:11:43]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-03 20:11:43]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-03 20:11:43]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-03 20:12:57]: [FINE] sun_wy logged in!
+[01-03 20:33:37]: [FINE] sun_wy logged in!
+[01-03 20:41:00]: [INFO] SQLite Setup finished
+[01-03 20:41:01]: [INFO] Hooked into Vault!
+[01-03 20:41:01]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-03 20:41:01]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:572)
+	at java.base/java.net.Socket.connect(Socket.java:633)
+	at java.base/sun.net.NetworkClient.doConnect(NetworkClient.java:178)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:534)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:639)
+	at java.base/sun.net.www.http.HttpClient.<init>(HttpClient.java:282)
+	at java.base/sun.net.www.http.HttpClient.New(HttpClient.java:387)
+	at java.base/sun.net.www.http.HttpClient.New(HttpClient.java:409)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1309)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1242)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1128)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:1057)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+
+[01-03 20:41:01]: [INFO] Hooked successfully into Essentials
+[01-03 20:41:01]: [INFO] Hooked successfully into Multiverse-Core
+[01-03 20:41:02]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-03 20:41:02]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-03 20:41:02]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-03 20:41:29]: [FINE] sun_wy used the wrong password
+[01-03 20:41:35]: [FINE] sun_wy logged in!
+[01-03 20:50:52]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-03 20:51:59]: [INFO] SQLite Setup finished
+[01-03 20:51:59]: [INFO] Hooked into Vault!
+[01-03 20:51:59]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-03 20:51:59]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:572)
+	at java.base/java.net.Socket.connect(Socket.java:633)
+	at java.base/sun.net.NetworkClient.doConnect(NetworkClient.java:178)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:534)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:639)
+	at java.base/sun.net.www.http.HttpClient.<init>(HttpClient.java:282)
+	at java.base/sun.net.www.http.HttpClient.New(HttpClient.java:387)
+	at java.base/sun.net.www.http.HttpClient.New(HttpClient.java:409)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1309)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1242)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1128)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:1057)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+
+[01-03 20:51:59]: [INFO] Hooked successfully into Essentials
+[01-03 20:51:59]: [INFO] Hooked successfully into Multiverse-Core
+[01-03 20:52:00]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-03 20:52:00]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-03 20:52:00]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-03 20:53:21]: [FINE] sun_wy logged in!
+[01-03 20:55:45]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-03 20:57:24]: [INFO] SQLite Setup finished
+[01-03 20:57:24]: [INFO] Hooked into Vault!
+[01-03 20:57:24]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-03 20:57:24]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:572)
+	at java.base/java.net.Socket.connect(Socket.java:633)
+	at java.base/sun.net.NetworkClient.doConnect(NetworkClient.java:178)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:534)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:639)
+	at java.base/sun.net.www.http.HttpClient.<init>(HttpClient.java:282)
+	at java.base/sun.net.www.http.HttpClient.New(HttpClient.java:387)
+	at java.base/sun.net.www.http.HttpClient.New(HttpClient.java:409)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1309)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1242)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1128)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:1057)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+
+[01-03 20:57:24]: [INFO] Hooked successfully into Essentials
+[01-03 20:57:24]: [INFO] Hooked successfully into Multiverse-Core
+[01-03 20:57:25]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-03 20:57:25]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-03 20:57:25]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-03 20:57:51]: [FINE] sun_wy logged in!
+[01-03 21:00:34]: [INFO] SQLite Setup finished
+[01-03 21:00:34]: [INFO] Hooked into Vault!
+[01-03 21:00:34]: [INFO] Hooked successfully into Essentials
+[01-03 21:00:34]: [INFO] Hooked successfully into Multiverse-Core
+[01-03 21:00:35]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-03 21:00:35]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:572)
+	at java.base/java.net.Socket.connect(Socket.java:633)
+	at java.base/sun.net.NetworkClient.doConnect(NetworkClient.java:178)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:534)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:639)
+	at java.base/sun.net.www.http.HttpClient.<init>(HttpClient.java:282)
+	at java.base/sun.net.www.http.HttpClient.New(HttpClient.java:387)
+	at java.base/sun.net.www.http.HttpClient.New(HttpClient.java:409)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1309)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1242)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1128)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:1057)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+
+[01-03 21:00:35]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-03 21:00:35]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-03 21:00:35]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-03 21:00:47]: [FINE] sun_wy logged in!
+[01-03 21:06:14]: [INFO] SQLite Setup finished
+[01-03 21:06:15]: [INFO] Hooked into Vault!
+[01-03 21:06:15]: [INFO] Hooked successfully into Essentials
+[01-03 21:06:15]: [INFO] Hooked successfully into Multiverse-Core
+[01-03 21:06:15]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-03 21:06:15]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-03 21:06:16]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-03 21:06:16]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-03 21:06:16]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-03 21:07:08]: [FINE] sun_wy logged in!
+[01-03 21:43:52]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-03 21:48:49]: [INFO] SQLite Setup finished
+[01-03 21:48:49]: [INFO] Hooked into Vault!
+[01-03 21:48:49]: [INFO] Hooked successfully into Essentials
+[01-03 21:48:49]: [INFO] Hooked successfully into Multiverse-Core
+[01-03 21:48:50]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-03 21:48:50]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-03 21:48:50]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-03 21:48:50]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-03 21:48:50]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-03 21:49:10]: [FINE] sun_wy logged in!
+[01-03 22:45:41]: [FINE] sun_wy logged in!
+[01-04 02:00:00]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-04 02:01:14]: [INFO] SQLite Setup finished
+[01-04 02:01:15]: [INFO] Hooked into Vault!
+[01-04 02:01:15]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-04 02:01:15]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-04 02:01:15]: [INFO] Hooked successfully into Essentials
+[01-04 02:01:15]: [INFO] Hooked successfully into Multiverse-Core
+[01-04 02:01:16]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-04 02:01:16]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-04 02:01:16]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-04 18:26:56]: [FINE] sun_wy logged in!
+[01-04 18:38:43]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-04 18:41:16]: [INFO] SQLite Setup finished
+[01-04 18:41:16]: [INFO] Hooked into Vault!
+[01-04 18:41:16]: [INFO] Hooked successfully into Essentials
+[01-04 18:41:16]: [INFO] Hooked successfully into Multiverse-Core
+[01-04 18:41:17]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-04 18:41:17]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-04 18:41:17]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-04 18:41:17]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-04 18:41:17]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-04 18:43:52]: [FINE] sun_wy logged in!
+[01-04 19:06:53]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-04 19:16:07]: [INFO] SQLite Setup finished
+[01-04 19:16:07]: [INFO] Hooked into Vault!
+[01-04 19:16:07]: [INFO] Hooked successfully into Essentials
+[01-04 19:16:07]: [INFO] Hooked successfully into Multiverse-Core
+[01-04 19:16:07]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-04 19:16:07]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-04 19:16:08]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-04 19:16:08]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-04 19:16:08]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-04 19:17:03]: [FINE] sun_wy logged in!
+[01-04 21:01:07]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-04 21:02:43]: [INFO] SQLite Setup finished
+[01-04 21:02:44]: [INFO] Hooked into Vault!
+[01-04 21:02:44]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-04 21:02:44]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-04 21:02:44]: [INFO] Hooked successfully into Essentials
+[01-04 21:02:44]: [INFO] Hooked successfully into Multiverse-Core
+[01-04 21:02:45]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-04 21:02:45]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-04 21:02:45]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-04 21:03:02]: [FINE] sun_wy logged in!
+[01-04 21:21:29]: [FINE] sun_wy2 registered 122.96.90.251
+[01-04 21:21:29]: [FINE] sun_wy2 logged in!
+[01-04 22:37:36]: [FINE] sun_wy logged in!
+[01-05 02:00:01]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-05 02:01:35]: [INFO] SQLite Setup finished
+[01-05 02:01:36]: [INFO] Hooked into Vault!
+[01-05 02:01:36]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-05 02:01:36]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-05 02:01:36]: [INFO] Hooked successfully into Essentials
+[01-05 02:01:36]: [INFO] Hooked successfully into Multiverse-Core
+[01-05 02:01:37]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-05 02:01:37]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-05 02:01:37]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-05 11:40:52]: [FINE] sun_wy logged in!
+[01-05 14:55:42]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-05 14:57:18]: [INFO] SQLite Setup finished
+[01-05 14:57:18]: [INFO] Hooked into Vault!
+[01-05 14:57:18]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-05 14:57:18]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-05 14:57:18]: [INFO] Hooked successfully into Essentials
+[01-05 14:57:18]: [INFO] Hooked successfully into Multiverse-Core
+[01-05 14:57:19]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-05 14:57:19]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-05 14:57:19]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-05 14:58:00]: [FINE] sun_wy logged in!
+[01-05 14:58:23]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-05 14:59:57]: [INFO] SQLite Setup finished
+[01-05 14:59:58]: [INFO] Hooked into Vault!
+[01-05 14:59:58]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-05 14:59:58]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-05 14:59:58]: [INFO] Hooked successfully into Essentials
+[01-05 14:59:58]: [INFO] Hooked successfully into Multiverse-Core
+[01-05 14:59:59]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-05 14:59:59]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-05 14:59:59]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-05 15:00:16]: [FINE] sun_wy logged in!
+[01-05 15:28:24]: [FINE] sun_wy logged in!
+[01-05 15:57:12]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-05 16:01:11]: [INFO] SQLite Setup finished
+[01-05 16:01:12]: [INFO] Hooked into Vault!
+[01-05 16:01:12]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-05 16:01:12]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-05 16:01:12]: [INFO] Hooked successfully into Essentials
+[01-05 16:01:12]: [INFO] Hooked successfully into Multiverse-Core
+[01-05 16:01:13]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-05 16:01:13]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-05 16:01:13]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-05 16:02:09]: [FINE] sun_wy logged in!
+[01-05 19:17:49]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-05 19:19:27]: [INFO] SQLite Setup finished
+[01-05 19:19:28]: [INFO] Hooked into Vault!
+[01-05 19:19:28]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-05 19:19:28]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-05 19:19:28]: [INFO] Hooked successfully into Essentials
+[01-05 19:19:28]: [INFO] Hooked successfully into Multiverse-Core
+[01-05 19:19:29]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-05 19:19:29]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-05 19:19:29]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-05 19:31:27]: [FINE] sun_wy logged in!
+[01-05 20:01:33]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-05 20:08:40]: [INFO] SQLite Setup finished
+[01-05 20:08:40]: [INFO] Hooked into Vault!
+[01-05 20:08:41]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-05 20:08:41]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-05 20:08:41]: [INFO] Hooked successfully into Essentials
+[01-05 20:08:41]: [INFO] Hooked successfully into Multiverse-Core
+[01-05 20:08:41]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-05 20:08:41]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-05 20:08:41]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-05 21:41:59]: [FINE] sun_wy logged in!
+[01-05 22:26:30]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-05 22:33:15]: [INFO] SQLite Setup finished
+[01-05 22:33:16]: [INFO] Hooked into Vault!
+[01-05 22:33:16]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-05 22:33:16]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-05 22:33:16]: [INFO] Hooked successfully into Essentials
+[01-05 22:33:16]: [INFO] Hooked successfully into Multiverse-Core
+[01-05 22:33:17]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-05 22:33:17]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-05 22:33:17]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-05 22:33:49]: [FINE] sun_wy logged in!
+[01-05 23:20:49]: [FINE] sun_wy logged in!
+[01-06 00:11:11]: [FINE] sun_wy logged in!
+[01-06 00:30:28]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-06 00:39:03]: [INFO] SQLite Setup finished
+[01-06 00:39:03]: [INFO] Hooked into Vault!
+[01-06 00:39:03]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-06 00:39:03]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-06 00:39:03]: [INFO] Hooked successfully into Essentials
+[01-06 00:39:03]: [INFO] Hooked successfully into Multiverse-Core
+[01-06 00:39:04]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-06 00:39:04]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-06 00:39:04]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-06 00:50:21]: [FINE] sun_wy logged in!
+[01-06 01:05:35]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-06 01:07:25]: [INFO] SQLite Setup finished
+[01-06 01:07:25]: [INFO] Hooked into Vault!
+[01-06 01:07:26]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-06 01:07:26]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-06 01:07:26]: [INFO] Hooked successfully into Essentials
+[01-06 01:07:26]: [INFO] Hooked successfully into Multiverse-Core
+[01-06 01:07:26]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-06 01:07:26]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-06 01:07:26]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-06 01:07:41]: [FINE] sun_wy logged in!
+[01-06 01:17:57]: [FINE] sun_wy logged in!
+[01-06 01:19:51]: [FINE] sun_wy logged in!
+[01-06 01:20:52]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-06 01:23:29]: [INFO] SQLite Setup finished
+[01-06 01:23:30]: [INFO] Hooked into Vault!
+[01-06 01:23:30]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-06 01:23:30]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-06 01:23:30]: [INFO] Hooked successfully into Essentials
+[01-06 01:23:30]: [INFO] Hooked successfully into Multiverse-Core
+[01-06 01:23:31]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-06 01:23:31]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-06 01:23:31]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-06 01:23:41]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-06 01:25:05]: [INFO] SQLite Setup finished
+[01-06 01:25:05]: [INFO] Hooked into Vault!
+[01-06 01:25:06]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-06 01:25:06]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-06 01:25:06]: [INFO] Hooked successfully into Essentials
+[01-06 01:25:06]: [INFO] Hooked successfully into Multiverse-Core
+[01-06 01:25:07]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-06 01:25:07]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-06 01:25:07]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-06 01:25:15]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-06 01:26:41]: [INFO] SQLite Setup finished
+[01-06 01:26:42]: [INFO] Hooked into Vault!
+[01-06 01:26:42]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-06 01:26:42]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-06 01:26:42]: [INFO] Hooked successfully into Essentials
+[01-06 01:26:42]: [INFO] Hooked successfully into Multiverse-Core
+[01-06 01:26:43]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-06 01:26:43]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-06 01:26:43]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-06 01:26:51]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-06 01:28:15]: [INFO] SQLite Setup finished
+[01-06 01:28:15]: [INFO] Hooked into Vault!
+[01-06 01:28:16]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-06 01:28:16]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-06 01:28:16]: [INFO] Hooked successfully into Essentials
+[01-06 01:28:16]: [INFO] Hooked successfully into Multiverse-Core
+[01-06 01:28:17]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-06 01:28:17]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-06 01:28:17]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-06 01:28:25]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-06 01:29:49]: [INFO] SQLite Setup finished
+[01-06 01:29:50]: [INFO] Hooked into Vault!
+[01-06 01:29:50]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-06 01:29:50]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-06 01:29:50]: [INFO] Hooked successfully into Essentials
+[01-06 01:29:50]: [INFO] Hooked successfully into Multiverse-Core
+[01-06 01:29:51]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-06 01:29:51]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-06 01:29:51]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-06 01:29:59]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-06 01:31:26]: [INFO] SQLite Setup finished
+[01-06 01:31:27]: [INFO] Hooked into Vault!
+[01-06 01:31:27]: [INFO] Hooked successfully into Essentials
+[01-06 01:31:27]: [INFO] Hooked successfully into Multiverse-Core
+[01-06 01:31:27]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-06 01:31:27]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-06 01:31:28]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-06 01:31:28]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-06 01:31:28]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-06 01:32:00]: [FINE] sun_wy logged in!
+[01-06 01:36:21]: [FINE] sun_wy logged in!
+[01-06 02:00:00]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-06 02:01:28]: [INFO] SQLite Setup finished
+[01-06 02:01:28]: [INFO] Hooked into Vault!
+[01-06 02:01:29]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-06 02:01:29]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-06 02:01:29]: [INFO] Hooked successfully into Essentials
+[01-06 02:01:29]: [INFO] Hooked successfully into Multiverse-Core
+[01-06 02:01:30]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-06 02:01:30]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-06 02:01:30]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-06 02:03:59]: [FINE] sun_wy logged in!
+[01-06 02:05:43]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-06 02:07:21]: [INFO] SQLite Setup finished
+[01-06 02:07:22]: [INFO] Hooked into Vault!
+[01-06 02:07:22]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-06 02:07:22]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-06 02:07:22]: [INFO] Hooked successfully into Essentials
+[01-06 02:07:22]: [INFO] Hooked successfully into Multiverse-Core
+[01-06 02:07:23]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-06 02:07:23]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-06 02:07:23]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-06 02:07:31]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-06 02:08:59]: [INFO] SQLite Setup finished
+[01-06 02:09:00]: [INFO] Hooked into Vault!
+[01-06 02:09:00]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-06 02:09:00]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-06 02:09:00]: [INFO] Hooked successfully into Essentials
+[01-06 02:09:00]: [INFO] Hooked successfully into Multiverse-Core
+[01-06 02:09:01]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-06 02:09:01]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-06 02:09:01]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-06 02:09:09]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-06 02:10:41]: [INFO] SQLite Setup finished
+[01-06 02:10:41]: [INFO] Hooked into Vault!
+[01-06 02:10:41]: [INFO] Hooked successfully into Essentials
+[01-06 02:10:41]: [INFO] Hooked successfully into Multiverse-Core
+[01-06 02:10:42]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-06 02:10:42]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-06 02:10:42]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-06 02:10:42]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-06 02:10:42]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-06 02:12:54]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-06 02:26:01]: [INFO] SQLite Setup finished
+[01-06 02:26:02]: [INFO] Hooked into Vault!
+[01-06 02:26:02]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-06 02:26:02]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-06 02:26:02]: [INFO] Hooked successfully into Essentials
+[01-06 02:26:02]: [INFO] Hooked successfully into Multiverse-Core
+[01-06 02:26:03]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-06 02:26:03]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-06 02:26:03]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-06 02:32:00]: [INFO] SQLite Setup finished
+[01-06 02:32:01]: [INFO] Hooked into Vault!
+[01-06 02:32:01]: [INFO] Hooked successfully into Essentials
+[01-06 02:32:01]: [INFO] Hooked successfully into Multiverse-Core
+[01-06 02:32:01]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-06 02:32:01]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-06 02:32:02]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-06 02:32:02]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-06 02:32:02]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-06 02:32:50]: [FINE] sun_wy logged in!
+[01-06 02:43:35]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-06 02:45:25]: [INFO] SQLite Setup finished
+[01-06 02:45:26]: [INFO] Hooked into Vault!
+[01-06 02:45:26]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-06 02:45:26]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-06 02:45:26]: [INFO] Hooked successfully into Essentials
+[01-06 02:45:26]: [INFO] Hooked successfully into Multiverse-Core
+[01-06 02:45:27]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-06 02:45:27]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-06 02:45:27]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-06 02:45:50]: [FINE] sun_wy logged in!
+[01-06 02:50:07]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-06 02:51:30]: [INFO] SQLite Setup finished
+[01-06 02:51:31]: [INFO] Hooked into Vault!
+[01-06 02:51:31]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-06 02:51:31]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-06 02:51:31]: [INFO] Hooked successfully into Essentials
+[01-06 02:51:31]: [INFO] Hooked successfully into Multiverse-Core
+[01-06 02:51:32]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-06 02:51:32]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-06 02:51:32]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-06 02:51:52]: [FINE] sun_wy logged in!
+[01-06 02:52:14]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-06 02:55:14]: [INFO] SQLite Setup finished
+[01-06 02:55:15]: [INFO] Hooked into Vault!
+[01-06 02:55:15]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-06 02:55:15]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-06 02:55:15]: [INFO] Hooked successfully into Essentials
+[01-06 02:55:15]: [INFO] Hooked successfully into Multiverse-Core
+[01-06 02:55:16]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-06 02:55:16]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-06 02:55:16]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-06 02:55:41]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-06 02:57:32]: [INFO] SQLite Setup finished
+[01-06 02:57:33]: [INFO] Hooked into Vault!
+[01-06 02:57:33]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-06 02:57:33]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-06 02:57:33]: [INFO] Hooked successfully into Essentials
+[01-06 02:57:33]: [INFO] Hooked successfully into Multiverse-Core
+[01-06 02:57:34]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-06 02:57:34]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-06 02:57:34]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-06 02:57:58]: [FINE] sun_wy logged in!
+[01-06 02:58:16]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-06 16:48:08]: [INFO] SQLite Setup finished
+[01-06 16:48:09]: [INFO] Hooked into Vault!
+[01-06 16:48:09]: [INFO] Hooked successfully into Essentials
+[01-06 16:48:09]: [INFO] Hooked successfully into Multiverse-Core
+[01-06 16:48:09]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-06 16:48:09]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-06 16:48:10]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-06 16:48:10]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-06 16:48:10]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-06 16:48:35]: [FINE] sun_wy logged in!
+[01-06 16:52:11]: [INFO] SQLite Setup finished
+[01-06 16:52:11]: [INFO] Hooked into Vault!
+[01-06 16:52:11]: [INFO] Hooked successfully into Essentials
+[01-06 16:52:11]: [INFO] Hooked successfully into Multiverse-Core
+[01-06 16:52:12]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-06 16:52:12]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-06 16:52:12]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-06 16:52:12]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-06 16:52:12]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-06 16:52:50]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-06 16:54:16]: [INFO] SQLite Setup finished
+[01-06 16:54:16]: [INFO] Hooked into Vault!
+[01-06 16:54:16]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-06 16:54:17]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-06 16:54:17]: [INFO] Hooked successfully into Essentials
+[01-06 16:54:17]: [INFO] Hooked successfully into Multiverse-Core
+[01-06 16:54:17]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-06 16:54:17]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-06 16:54:17]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-06 16:54:44]: [FINE] sun_wy logged in!
+[01-06 16:57:15]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-06 16:58:42]: [INFO] SQLite Setup finished
+[01-06 16:58:42]: [INFO] Hooked into Vault!
+[01-06 16:58:42]: [INFO] Hooked successfully into Essentials
+[01-06 16:58:42]: [INFO] Hooked successfully into Multiverse-Core
+[01-06 16:58:42]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-06 16:58:42]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-06 16:58:43]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-06 16:58:43]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-06 16:58:43]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-06 16:59:57]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-06 17:04:26]: [INFO] SQLite Setup finished
+[01-06 17:04:27]: [INFO] Hooked into Vault!
+[01-06 17:04:27]: [INFO] Hooked successfully into Essentials
+[01-06 17:04:27]: [INFO] Hooked successfully into Multiverse-Core
+[01-06 17:04:27]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-06 17:04:27]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-06 17:04:28]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-06 17:04:28]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-06 17:04:28]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-06 17:07:12]: [FINE] sun_wy logged in!
+[01-06 17:07:52]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-06 17:13:08]: [INFO] SQLite Setup finished
+[01-06 17:13:08]: [INFO] Hooked into Vault!
+[01-06 17:13:09]: [INFO] Hooked successfully into Essentials
+[01-06 17:13:09]: [INFO] Hooked successfully into Multiverse-Core
+[01-06 17:13:09]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-06 17:13:09]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-06 17:13:10]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-06 17:13:10]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-06 17:13:10]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-06 17:13:53]: [FINE] sun_wy logged in!
+[01-06 18:08:42]: [INFO] SQLite Setup finished
+[01-06 18:08:42]: [INFO] Hooked into Vault!
+[01-06 18:08:43]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-06 18:08:43]: [INFO] Hooked successfully into Essentials
+[01-06 18:08:43]: [INFO] Hooked successfully into Multiverse-Core
+[01-06 18:08:43]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-06 18:08:44]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-06 18:08:44]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-06 18:08:44]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-06 18:09:23]: [FINE] sun_wy logged in!
+[01-06 20:12:17]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-06 20:14:09]: [INFO] SQLite Setup finished
+[01-06 20:14:09]: [INFO] Hooked into Vault!
+[01-06 20:14:10]: [INFO] Hooked successfully into Essentials
+[01-06 20:14:10]: [INFO] Hooked successfully into Multiverse-Core
+[01-06 20:14:10]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-06 20:14:10]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-06 20:14:11]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-06 20:14:11]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-06 20:14:11]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-06 20:14:29]: [FINE] sun_wy logged in!
+[01-06 21:57:13]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-06 22:00:47]: [INFO] SQLite Setup finished
+[01-06 22:00:48]: [INFO] Hooked into Vault!
+[01-06 22:00:48]: [INFO] Hooked successfully into Essentials
+[01-06 22:00:48]: [INFO] Hooked successfully into Multiverse-Core
+[01-06 22:00:48]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-06 22:00:48]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-06 22:00:49]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-06 22:00:49]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-06 22:00:49]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-06 22:08:18]: [FINE] sun_wy logged in!
+[01-06 22:18:27]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-06 22:21:27]: [INFO] SQLite Setup finished
+[01-06 22:21:28]: [INFO] Hooked into Vault!
+[01-06 22:21:28]: [INFO] Hooked successfully into Essentials
+[01-06 22:21:28]: [INFO] Hooked successfully into Multiverse-Core
+[01-06 22:21:28]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-06 22:21:28]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-06 22:21:29]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-06 22:21:29]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-06 22:21:29]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-06 22:26:32]: [FINE] sun_wy logged in!
+[01-06 23:06:39]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-07 22:34:00]: [INFO] SQLite Setup finished
+[01-07 22:34:01]: [INFO] Hooked into Vault!
+[01-07 22:34:01]: [INFO] Hooked successfully into Essentials
+[01-07 22:34:01]: [INFO] Hooked successfully into Multiverse-Core
+[01-07 22:34:01]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-07 22:34:01]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-07 22:34:02]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-07 22:34:02]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-07 22:34:02]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-07 22:34:54]: [FINE] sun_wy logged in!
+[01-07 22:38:29]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-07 22:39:54]: [INFO] SQLite Setup finished
+[01-07 22:39:55]: [INFO] Hooked into Vault!
+[01-07 22:39:55]: [INFO] Hooked successfully into Essentials
+[01-07 22:39:55]: [INFO] Hooked successfully into Multiverse-Core
+[01-07 22:39:55]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-07 22:39:55]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-07 22:39:56]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-07 22:39:56]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-07 22:39:56]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-07 22:42:09]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-07 22:43:40]: [INFO] SQLite Setup finished
+[01-07 22:43:41]: [INFO] Hooked into Vault!
+[01-07 22:43:41]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-07 22:43:41]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-07 22:43:41]: [INFO] Hooked successfully into Essentials
+[01-07 22:43:41]: [INFO] Hooked successfully into Multiverse-Core
+[01-07 22:43:42]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-07 22:43:42]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-07 22:43:42]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-07 22:45:11]: [INFO] SQLite Setup finished
+[01-07 22:45:12]: [INFO] Hooked into Vault!
+[01-07 22:45:12]: [INFO] Hooked successfully into Essentials
+[01-07 22:45:12]: [INFO] Hooked successfully into Multiverse-Core
+[01-07 22:45:12]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-07 22:45:12]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-07 22:45:13]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-07 22:45:13]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-07 22:45:13]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-07 22:48:05]: [FINE] sun_wy logged in!
+[01-07 22:48:40]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-07 22:50:11]: [INFO] SQLite Setup finished
+[01-07 22:50:11]: [INFO] Hooked into Vault!
+[01-07 22:50:12]: [INFO] Hooked successfully into Essentials
+[01-07 22:50:12]: [INFO] Hooked successfully into Multiverse-Core
+[01-07 22:50:12]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-07 22:50:12]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-07 22:50:13]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-07 22:50:13]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-07 22:50:13]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-07 22:50:32]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-07 22:52:03]: [INFO] SQLite Setup finished
+[01-07 22:52:03]: [INFO] Hooked into Vault!
+[01-07 22:52:03]: [INFO] Hooked successfully into Essentials
+[01-07 22:52:03]: [INFO] Hooked successfully into Multiverse-Core
+[01-07 22:52:03]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-07 22:52:03]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-07 22:52:04]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-07 22:52:04]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-07 22:52:04]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-07 22:52:10]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-07 22:53:43]: [INFO] SQLite Setup finished
+[01-07 22:53:44]: [INFO] Hooked into Vault!
+[01-07 22:53:44]: [INFO] Hooked successfully into Essentials
+[01-07 22:53:44]: [INFO] Hooked successfully into Multiverse-Core
+[01-07 22:53:44]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-07 22:53:44]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-07 22:53:45]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-07 22:53:45]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-07 22:53:45]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-07 22:53:53]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-07 22:55:25]: [INFO] SQLite Setup finished
+[01-07 22:55:25]: [INFO] Hooked into Vault!
+[01-07 22:55:25]: [INFO] Hooked successfully into Essentials
+[01-07 22:55:25]: [INFO] Hooked successfully into Multiverse-Core
+[01-07 22:55:25]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-07 22:55:25]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-07 22:55:26]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-07 22:55:26]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-07 22:55:26]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-07 22:55:53]: [FINE] sun_wy logged in!
+[01-07 23:01:19]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-07 23:02:57]: [INFO] SQLite Setup finished
+[01-07 23:02:58]: [INFO] Hooked into Vault!
+[01-07 23:02:58]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-07 23:02:58]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-07 23:02:58]: [INFO] Hooked successfully into Essentials
+[01-07 23:02:58]: [INFO] Hooked successfully into Multiverse-Core
+[01-07 23:02:59]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-07 23:02:59]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-07 23:02:59]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-07 23:03:39]: [FINE] sun_wy logged in!
+[01-07 23:24:26]: [FINE] sun_wy logged in!
+[01-07 23:43:43]: [FINE] sun_wy logged in!
+[01-08 00:15:22]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-08 00:18:00]: [INFO] SQLite Setup finished
+[01-08 00:18:01]: [INFO] Hooked into Vault!
+[01-08 00:18:01]: [INFO] Hooked successfully into Essentials
+[01-08 00:18:01]: [INFO] Hooked successfully into Multiverse-Core
+[01-08 00:18:01]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-08 00:18:01]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-08 00:18:02]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-08 00:18:02]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-08 00:18:02]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-08 00:21:25]: [FINE] sun_wy logged in!
+[01-08 01:04:59]: [FINE] sun_wy logged in!
+[01-08 01:13:15]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-08 01:18:29]: [INFO] SQLite Setup finished
+[01-08 01:18:29]: [INFO] Hooked into Vault!
+[01-08 01:18:30]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-08 01:18:30]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-08 01:18:30]: [INFO] Hooked successfully into Essentials
+[01-08 01:18:30]: [INFO] Hooked successfully into Multiverse-Core
+[01-08 01:18:30]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-08 01:18:30]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-08 01:18:30]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-08 01:18:53]: [FINE] sun_wy logged in!
+[01-08 02:00:01]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-08 02:01:59]: [INFO] SQLite Setup finished
+[01-08 02:02:00]: [INFO] Hooked into Vault!
+[01-08 02:02:00]: [INFO] Hooked successfully into Essentials
+[01-08 02:02:00]: [INFO] Hooked successfully into Multiverse-Core
+[01-08 02:02:00]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-08 02:02:00]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-08 02:02:01]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-08 02:02:01]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-08 02:02:01]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-08 02:02:47]: [FINE] sun_wy logged in!
+[01-08 02:40:34]: [FINE] sun_wy logged in!
+[01-08 03:09:59]: [FINE] sun_wy logged in!
+[01-08 10:27:48]: [FINE] sun_wy logged in!
+[01-08 10:39:28]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-08 10:41:25]: [INFO] SQLite Setup finished
+[01-08 10:41:25]: [INFO] Hooked into Vault!
+[01-08 10:41:25]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-08 10:41:25]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-08 10:41:26]: [INFO] Hooked successfully into Essentials
+[01-08 10:41:26]: [INFO] Hooked successfully into Multiverse-Core
+[01-08 10:41:27]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-08 10:41:27]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-08 10:41:27]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-08 10:41:56]: [FINE] sun_wy logged in!
+[01-08 10:44:37]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-08 10:50:04]: [INFO] SQLite Setup finished
+[01-08 10:50:05]: [INFO] Hooked into Vault!
+[01-08 10:50:05]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-08 10:50:05]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-08 10:50:05]: [INFO] Hooked successfully into Essentials
+[01-08 10:50:05]: [INFO] Hooked successfully into Multiverse-Core
+[01-08 10:50:06]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-08 10:50:06]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-08 10:50:06]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-08 10:51:46]: [FINE] sun_wy logged in!
+[01-08 11:04:49]: [FINE] sun_wy logged in!
+[01-08 11:30:32]: [FINE] luo__po registered 222.174.101.13
+[01-08 11:30:32]: [FINE] luo__po logged in!
+[01-08 11:51:19]: [FINE] MCcony_HG registered 61.136.240.240
+[01-08 11:51:19]: [FINE] MCcony_HG logged in!
+[01-08 11:55:54]: [FINE] canye registered 123.149.139.92
+[01-08 11:55:54]: [FINE] canye logged in!
+[01-08 12:25:25]: [FINE] TGDLM registered 117.13.12.111
+[01-08 12:25:25]: [FINE] TGDLM logged in!
+[01-08 12:26:29]: [FINE] huyinmo123 registered 101.227.56.23
+[01-08 12:26:29]: [FINE] huyinmo123 logged in!
+[01-08 13:45:22]: [FINE] shuanghuo registered 218.8.77.8
+[01-08 13:45:22]: [FINE] shuanghuo logged in!
+[01-08 13:45:41]: [FINE] mian__ registered 106.115.220.95
+[01-08 13:45:41]: [FINE] mian__ logged in!
+[01-08 14:40:17]: [FINE] lengyan registered 183.197.156.231
+[01-08 14:40:17]: [FINE] lengyan logged in!
+[01-08 14:42:03]: [FINE] An_neko registered 223.97.139.176
+[01-08 14:42:03]: [FINE] An_neko logged in!
+[01-08 15:14:27]: [FINE] sun_wy logged in!
+[01-08 17:14:29]: [FINE] canye logged in!
+[01-08 17:29:54]: [FINE] sun_wy logged in!
+[01-08 17:32:59]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-08 17:34:57]: [INFO] SQLite Setup finished
+[01-08 17:34:58]: [INFO] Hooked into Vault!
+[01-08 17:34:58]: [INFO] Hooked successfully into Essentials
+[01-08 17:34:58]: [INFO] Hooked successfully into Multiverse-Core
+[01-08 17:34:58]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-08 17:34:58]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-08 17:34:59]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-08 17:34:59]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-08 17:34:59]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-08 17:55:17]: [FINE] Juan_Liang registered 119.124.2.158
+[01-08 17:55:17]: [FINE] Juan_Liang logged in!
+[01-08 17:58:50]: [FINE] Luyeqvq registered 183.211.146.150
+[01-08 17:58:50]: [FINE] Luyeqvq logged in!
+[01-08 18:01:18]: [FINE] Juan_Liang logged in!
+[01-08 18:01:39]: [FINE] Juan_Liang logged in!
+[01-08 18:14:19]: [FINE] Luyeqvq logged in!
+[01-08 18:16:44]: [FINE] Kuzuimo registered 222.135.120.205
+[01-08 18:16:44]: [FINE] Kuzuimo logged in!
+[01-08 18:18:54]: [FINE] MC_WUZI registered 112.22.248.250
+[01-08 18:18:54]: [FINE] MC_WUZI logged in!
+[01-08 18:19:41]: [FINE] Kuzuimo logged in!
+[01-08 18:27:21]: [FINE] Kuzuimo used the wrong password
+[01-08 18:36:46]: [FINE] JC_GF registered 36.132.159.55
+[01-08 18:36:46]: [FINE] JC_GF logged in!
+[01-08 20:04:17]: [FINE] Juan_Liang logged in!
+[01-08 20:21:42]: [FINE] kukafei registered 223.74.18.133
+[01-08 20:21:42]: [FINE] kukafei logged in!
+[01-08 20:41:37]: [FINE] zqsdwm registered 183.253.131.189
+[01-08 20:41:37]: [FINE] zqsdwm logged in!
+[01-08 21:48:30]: [FINE] wojialisu registered 120.231.137.86
+[01-08 21:48:30]: [FINE] wojialisu logged in!
+[01-08 22:10:39]: [FINE] XWY registered 61.48.7.62
+[01-08 22:10:39]: [FINE] XWY logged in!
+[01-08 22:47:50]: [FINE] you_zi registered 42.184.161.84
+[01-08 22:47:50]: [FINE] you_zi logged in!
+[01-08 22:51:47]: [FINE] you_zi logged in!
+[01-08 22:52:42]: [FINE] XWY logged in!
+[01-08 23:10:47]: [FINE] sun_wy logged in!
+[01-09 00:12:09]: [FINE] Zmm registered 14.212.10.94
+[01-09 00:12:09]: [FINE] Zmm logged in!
+[01-09 00:38:35]: [FINE] sun_wy logged in!
+[01-09 02:00:00]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-09 02:01:35]: [INFO] SQLite Setup finished
+[01-09 02:01:35]: [INFO] Hooked into Vault!
+[01-09 02:01:35]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-09 02:01:35]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-09 02:01:35]: [INFO] Hooked successfully into Essentials
+[01-09 02:01:35]: [INFO] Hooked successfully into Multiverse-Core
+[01-09 02:01:36]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-09 02:01:36]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-09 02:01:36]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-09 02:05:22]: [FINE] sun_wy logged in!
+[01-09 02:22:26]: [FINE] sun_wy logged in!
+[01-09 02:27:47]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-09 02:40:01]: [INFO] SQLite Setup finished
+[01-09 02:40:01]: [INFO] Hooked into Vault!
+[01-09 02:40:02]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-09 02:40:02]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-09 02:40:02]: [INFO] Hooked successfully into Essentials
+[01-09 02:40:02]: [INFO] Hooked successfully into Multiverse-Core
+[01-09 02:40:03]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-09 02:40:03]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-09 02:40:03]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-09 02:40:28]: [FINE] sun_wy logged in!
+[01-09 02:53:12]: [FINE] sun_wy2 logged in!
+[01-09 03:03:25]: [FINE] Zmm used the wrong password
+[01-09 03:03:47]: [FINE] Zmm used the wrong password
+[01-09 03:04:04]: [FINE] Zmm logged in!
+[01-09 03:47:32]: [FINE] roys registered 219.136.10.21
+[01-09 03:47:32]: [FINE] roys logged in!
+[01-09 10:17:41]: [FINE] wuchen registered 61.134.212.243
+[01-09 10:17:41]: [FINE] wuchen logged in!
+[01-09 10:35:34]: [FINE] Gao_Steve registered 36.112.207.157
+[01-09 10:35:34]: [FINE] Gao_Steve logged in!
+[01-09 11:24:28]: [FINE] sun_wy2 logged in!
+[01-09 11:25:20]: [FINE] sun_wy logged in!
+[01-09 11:52:56]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-09 11:54:40]: [INFO] SQLite Setup finished
+[01-09 11:54:40]: [INFO] Hooked into Vault!
+[01-09 11:54:40]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-09 11:54:40]: [INFO] Hooked successfully into Essentials
+[01-09 11:54:40]: [INFO] Hooked successfully into Multiverse-Core
+[01-09 11:54:40]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-09 11:54:41]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-09 11:54:41]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-09 11:54:41]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-09 12:02:38]: [FINE] sun_wy used the wrong password
+[01-09 12:02:41]: [FINE] sun_wy logged in!
+[01-09 12:03:49]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-09 12:06:57]: [INFO] SQLite Setup finished
+[01-09 12:06:57]: [INFO] Hooked into Vault!
+[01-09 12:06:58]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-09 12:06:58]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-09 12:06:58]: [INFO] Hooked successfully into Essentials
+[01-09 12:06:58]: [INFO] Hooked successfully into Multiverse-Core
+[01-09 12:06:59]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-09 12:06:59]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-09 12:06:59]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-09 12:10:01]: [FINE] sun_wy logged in!
+[01-09 13:34:49]: [FINE] Gao_Steve logged in!
+[01-09 14:26:08]: [FINE] sun_wy used the wrong password
+[01-09 14:26:13]: [FINE] sun_wy logged in!
+[01-09 14:27:52]: [FINE] sun_wy logged in!
+[01-09 14:33:16]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-09 14:38:26]: [INFO] SQLite Setup finished
+[01-09 14:38:26]: [INFO] Hooked into Vault!
+[01-09 14:38:26]: [INFO] Hooked successfully into Essentials
+[01-09 14:38:26]: [INFO] Hooked successfully into Multiverse-Core
+[01-09 14:38:27]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-09 14:38:27]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-09 14:38:28]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-09 14:38:28]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-09 14:38:28]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-09 14:39:28]: [WARN] Error getting message with key 'login_msg'. Please update your config file 'messages_zhcn.yml' (or run /authme messages)
+[01-09 14:39:28]: [WARN] Error getting message with key 'timeout'. Please update your config file 'messages_zhcn.yml' (or run /authme messages)
+[01-09 14:39:41]: [FINE] sun_wy logged in!
+[01-09 14:40:01]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-09 14:43:16]: [INFO] SQLite Setup finished
+[01-09 14:43:16]: [INFO] Hooked into Vault!
+[01-09 14:43:16]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-09 14:43:16]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-09 14:43:16]: [INFO] Hooked successfully into Essentials
+[01-09 14:43:16]: [INFO] Hooked successfully into Multiverse-Core
+[01-09 14:43:18]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-09 14:43:18]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-09 14:43:18]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-09 14:43:36]: [FINE] sun_wy logged in!
+[01-09 14:48:53]: [FINE] sun_wy logged in!
+[01-09 16:06:11]: [FINE] AuroraIon logged in!
+[01-09 16:06:11]: [FINE] AuroraIon registered 1.182.231.131
+[01-09 16:06:20]: [FINE] Fiegonly registered 120.207.94.130
+[01-09 16:06:20]: [FINE] Fiegonly logged in!
+[01-09 16:06:30]: [FINE] SuperX registered 42.48.251.57
+[01-09 16:06:30]: [FINE] SuperX logged in!
+[01-09 16:57:38]: [FINE] sun_wy logged in!
+[01-09 17:13:40]: [FINE] sun_wy logged in!
+[01-09 17:29:33]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-09 17:37:35]: [INFO] Created column 'regdate' and set the current timestamp, 1704793055889, to all 0 rows
+[01-09 17:37:35]: [INFO] SQLite Setup finished
+[01-09 17:37:36]: [INFO] Hooked into Vault!
+[01-09 17:37:36]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-09 17:37:36]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-09 17:37:36]: [INFO] Hooked successfully into Essentials
+[01-09 17:37:36]: [INFO] Hooked successfully into Multiverse-Core
+[01-09 17:37:37]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-09 17:37:37]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-09 17:37:37]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-09 17:42:19]: [FINE] sun_wy logged in!
+[01-09 17:42:19]: [FINE] sun_wy registered 122.96.89.206
+[01-09 17:47:31]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-12 19:41:26]: [INFO] SQLite Setup finished
+[01-12 19:41:27]: [INFO] Hooked into Vault!
+[01-12 19:41:27]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-12 19:41:27]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-12 19:41:27]: [INFO] Hooked successfully into Essentials
+[01-12 19:41:27]: [INFO] Hooked successfully into Multiverse-Core
+[01-12 19:41:28]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-12 19:41:28]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-12 19:41:28]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-12 19:41:37]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-12 19:43:29]: [INFO] SQLite Setup finished
+[01-12 19:43:30]: [INFO] Hooked into Vault!
+[01-12 19:43:30]: [INFO] Hooked successfully into Essentials
+[01-12 19:43:30]: [INFO] Hooked successfully into Multiverse-Core
+[01-12 19:43:30]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-12 19:43:30]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:196)
+	at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:162)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:394)
+	at java.net.Socket.connect(Socket.java:606)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:463)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:558)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:339)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:357)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1240)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1167)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1061)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:995)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Thread.java:748)
+
+[01-12 19:43:31]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-12 19:43:31]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-12 19:43:31]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-12 19:44:05]: [FINE] sun_wy logged in!
+[01-12 21:22:48]: [FINE] Tenno registered 117.150.152.235
+[01-12 21:22:48]: [FINE] Tenno logged in!
+[01-12 22:00:16]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-20 18:29:37]: [INFO] Created column 'regdate' and set the current timestamp, 1737368977622, to all 0 rows
+[01-20 18:29:37]: [INFO] SQLite Setup finished
+[01-20 18:29:38]: [INFO] Hooked into Vault!
+[01-20 18:29:38]: [INFO] Hooked successfully into Essentials
+[01-20 18:29:38]: [INFO] Hooked successfully into Multiverse-Core
+[01-20 18:29:38]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-20 18:29:38]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(Unknown Source)
+	at java.net.PlainSocketImpl.connect(Unknown Source)
+	at java.net.SocksSocketImpl.connect(Unknown Source)
+	at java.net.Socket.connect(Unknown Source)
+	at sun.net.NetworkClient.doConnect(Unknown Source)
+	at sun.net.www.http.HttpClient.openServer(Unknown Source)
+	at sun.net.www.http.HttpClient.openServer(Unknown Source)
+	at sun.net.www.http.HttpClient.<init>(Unknown Source)
+	at sun.net.www.http.HttpClient.New(Unknown Source)
+	at sun.net.www.http.HttpClient.New(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(Unknown Source)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Unknown Source)
+
+[01-20 18:29:38]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-20 18:29:38]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-20 18:29:38]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-20 18:36:36]: [FINE] LJXXX registered 127.0.0.1
+[01-20 18:36:36]: [FINE] LJXXX logged in!
+[01-20 18:39:28]: [FINE] LJXXX logged in!
+[01-20 18:50:40]: [INFO] SQLite Setup finished
+[01-20 18:50:40]: [INFO] Hooked into Vault!
+[01-20 18:50:40]: [INFO] Hooked successfully into Essentials
+[01-20 18:50:40]: [INFO] Hooked successfully into Multiverse-Core
+[01-20 18:50:41]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-20 18:50:41]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(Unknown Source)
+	at java.net.PlainSocketImpl.connect(Unknown Source)
+	at java.net.SocksSocketImpl.connect(Unknown Source)
+	at java.net.Socket.connect(Unknown Source)
+	at sun.net.NetworkClient.doConnect(Unknown Source)
+	at sun.net.www.http.HttpClient.openServer(Unknown Source)
+	at sun.net.www.http.HttpClient.openServer(Unknown Source)
+	at sun.net.www.http.HttpClient.<init>(Unknown Source)
+	at sun.net.www.http.HttpClient.New(Unknown Source)
+	at sun.net.www.http.HttpClient.New(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(Unknown Source)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Unknown Source)
+
+[01-20 18:50:41]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-20 18:50:41]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-20 18:50:41]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-20 18:51:10]: [FINE] LJXXX logged in!
+[01-20 19:21:55]: [FINE] LJXXX logged in!
+[01-20 19:38:59]: [FINE] LJXXX logged in!
+[01-20 19:52:25]: [FINE] LJXX registered 127.0.0.1
+[01-20 19:52:25]: [FINE] LJXX logged in!
+[01-20 19:55:51]: [INFO] SQLite Setup finished
+[01-20 19:55:51]: [INFO] Hooked into Vault!
+[01-20 19:55:51]: [INFO] Hooked successfully into Essentials
+[01-20 19:55:51]: [INFO] Hooked successfully into Multiverse-Core
+[01-20 19:55:52]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-20 19:55:52]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(Unknown Source)
+	at java.net.PlainSocketImpl.connect(Unknown Source)
+	at java.net.SocksSocketImpl.connect(Unknown Source)
+	at java.net.Socket.connect(Unknown Source)
+	at sun.net.NetworkClient.doConnect(Unknown Source)
+	at sun.net.www.http.HttpClient.openServer(Unknown Source)
+	at sun.net.www.http.HttpClient.openServer(Unknown Source)
+	at sun.net.www.http.HttpClient.<init>(Unknown Source)
+	at sun.net.www.http.HttpClient.New(Unknown Source)
+	at sun.net.www.http.HttpClient.New(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(Unknown Source)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Unknown Source)
+
+[01-20 19:55:52]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-20 19:55:52]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-20 19:55:52]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-20 19:57:16]: [FINE] LJXX logged in!
+[01-20 20:12:21]: [INFO] SQLite Setup finished
+[01-20 20:12:21]: [INFO] Hooked into Vault!
+[01-20 20:12:21]: [INFO] Hooked successfully into Essentials
+[01-20 20:12:21]: [INFO] Hooked successfully into Multiverse-Core
+[01-20 20:12:21]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-20 20:12:21]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(Unknown Source)
+	at java.net.PlainSocketImpl.connect(Unknown Source)
+	at java.net.SocksSocketImpl.connect(Unknown Source)
+	at java.net.Socket.connect(Unknown Source)
+	at sun.net.NetworkClient.doConnect(Unknown Source)
+	at sun.net.www.http.HttpClient.openServer(Unknown Source)
+	at sun.net.www.http.HttpClient.openServer(Unknown Source)
+	at sun.net.www.http.HttpClient.<init>(Unknown Source)
+	at sun.net.www.http.HttpClient.New(Unknown Source)
+	at sun.net.www.http.HttpClient.New(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(Unknown Source)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Unknown Source)
+
+[01-20 20:12:22]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-20 20:12:22]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-20 20:12:22]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-20 20:44:28]: [INFO] SQLite Setup finished
+[01-20 20:44:28]: [INFO] Hooked into Vault!
+[01-20 20:44:28]: [INFO] Hooked successfully into Essentials
+[01-20 20:44:28]: [INFO] Hooked successfully into Multiverse-Core
+[01-20 20:44:29]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-20 20:44:29]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(Unknown Source)
+	at java.net.PlainSocketImpl.connect(Unknown Source)
+	at java.net.SocksSocketImpl.connect(Unknown Source)
+	at java.net.Socket.connect(Unknown Source)
+	at sun.net.NetworkClient.doConnect(Unknown Source)
+	at sun.net.www.http.HttpClient.openServer(Unknown Source)
+	at sun.net.www.http.HttpClient.openServer(Unknown Source)
+	at sun.net.www.http.HttpClient.<init>(Unknown Source)
+	at sun.net.www.http.HttpClient.New(Unknown Source)
+	at sun.net.www.http.HttpClient.New(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(Unknown Source)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Unknown Source)
+
+[01-20 20:44:29]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-20 20:44:29]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-20 20:44:29]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-20 20:46:03]: [FINE] LJXX logged in!
+[01-20 21:38:39]: [FINE] LJXX logged in!
+[01-20 22:53:49]: [FINE] LJXX logged in!
+[01-20 23:07:09]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[01-21 13:52:10]: [INFO] SQLite Setup finished
+[01-21 13:52:10]: [INFO] Hooked into Vault!
+[01-21 13:52:11]: [INFO] Hooked successfully into Essentials
+[01-21 13:52:11]: [INFO] Hooked successfully into Multiverse-Core
+[01-21 13:52:12]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-21 13:52:12]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-21 13:52:12]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[01-21 13:52:12]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-21 13:52:12]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(Unknown Source)
+	at java.net.PlainSocketImpl.connect(Unknown Source)
+	at java.net.SocksSocketImpl.connect(Unknown Source)
+	at java.net.Socket.connect(Unknown Source)
+	at sun.net.NetworkClient.doConnect(Unknown Source)
+	at sun.net.www.http.HttpClient.openServer(Unknown Source)
+	at sun.net.www.http.HttpClient.openServer(Unknown Source)
+	at sun.net.www.http.HttpClient.<init>(Unknown Source)
+	at sun.net.www.http.HttpClient.New(Unknown Source)
+	at sun.net.www.http.HttpClient.New(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(Unknown Source)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Unknown Source)
+
+[01-21 13:56:11]: [FINE] LJXX logged in!
+[01-21 13:58:35]: [FINE] LJXX logged in!
+[01-21 14:21:18]: [FINE] SHTXD registered 127.0.0.1
+[01-21 14:21:18]: [FINE] SHTXD logged in!
+[01-26 21:16:33]: [INFO] SQLite Setup finished
+[01-26 21:16:33]: [INFO] Hooked into Vault!
+[01-26 21:16:34]: [INFO] Hooked successfully into Essentials
+[01-26 21:16:34]: [INFO] Hooked successfully into Multiverse-Core
+[01-26 21:16:34]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[01-26 21:16:34]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(Unknown Source)
+	at java.net.PlainSocketImpl.connect(Unknown Source)
+	at java.net.SocksSocketImpl.connect(Unknown Source)
+	at java.net.Socket.connect(Unknown Source)
+	at sun.net.NetworkClient.doConnect(Unknown Source)
+	at sun.net.www.http.HttpClient.openServer(Unknown Source)
+	at sun.net.www.http.HttpClient.openServer(Unknown Source)
+	at sun.net.www.http.HttpClient.<init>(Unknown Source)
+	at sun.net.www.http.HttpClient.New(Unknown Source)
+	at sun.net.www.http.HttpClient.New(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(Unknown Source)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Unknown Source)
+
+[01-26 21:16:34]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[01-26 21:16:34]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[01-26 21:16:34]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[02-01 13:13:14]: [INFO] SQLite Setup finished
+[02-01 13:13:15]: [INFO] Hooked into Vault!
+[02-01 13:13:15]: [INFO] Hooked successfully into Essentials
+[02-01 13:13:15]: [INFO] Hooked successfully into Multiverse-Core
+[02-01 13:13:15]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[02-01 13:13:15]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(Unknown Source)
+	at java.net.PlainSocketImpl.connect(Unknown Source)
+	at java.net.SocksSocketImpl.connect(Unknown Source)
+	at java.net.Socket.connect(Unknown Source)
+	at sun.net.NetworkClient.doConnect(Unknown Source)
+	at sun.net.www.http.HttpClient.openServer(Unknown Source)
+	at sun.net.www.http.HttpClient.openServer(Unknown Source)
+	at sun.net.www.http.HttpClient.<init>(Unknown Source)
+	at sun.net.www.http.HttpClient.New(Unknown Source)
+	at sun.net.www.http.HttpClient.New(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(Unknown Source)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Unknown Source)
+
+[02-01 13:13:15]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[02-01 13:13:15]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[02-01 13:13:15]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[02-01 13:15:39]: [FINE] LJXXX logged in!
+[03-06 22:24:02]: [INFO] SQLite Setup finished
+[03-06 22:24:02]: [INFO] Hooked into Vault!
+[03-06 22:24:03]: [INFO] Hooked successfully into Essentials
+[03-06 22:24:03]: [INFO] Hooked successfully into Multiverse-Core
+[03-06 22:24:03]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[03-06 22:24:03]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(Unknown Source)
+	at java.net.PlainSocketImpl.connect(Unknown Source)
+	at java.net.SocksSocketImpl.connect(Unknown Source)
+	at java.net.Socket.connect(Unknown Source)
+	at sun.net.NetworkClient.doConnect(Unknown Source)
+	at sun.net.www.http.HttpClient.openServer(Unknown Source)
+	at sun.net.www.http.HttpClient.openServer(Unknown Source)
+	at sun.net.www.http.HttpClient.<init>(Unknown Source)
+	at sun.net.www.http.HttpClient.New(Unknown Source)
+	at sun.net.www.http.HttpClient.New(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(Unknown Source)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Unknown Source)
+
+[03-06 22:24:03]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[03-06 22:24:03]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[03-06 22:24:03]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[03-06 22:27:00]: [FINE] LJXX logged in!
+[03-06 22:30:31]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[03-06 22:33:08]: [INFO] SQLite Setup finished
+[03-06 22:33:08]: [INFO] Hooked into Vault!
+[03-06 22:33:09]: [INFO] Hooked successfully into Essentials
+[03-06 22:33:09]: [INFO] Hooked successfully into Multiverse-Core
+[03-06 22:33:09]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[03-06 22:33:09]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(Unknown Source)
+	at java.net.PlainSocketImpl.connect(Unknown Source)
+	at java.net.SocksSocketImpl.connect(Unknown Source)
+	at java.net.Socket.connect(Unknown Source)
+	at sun.net.NetworkClient.doConnect(Unknown Source)
+	at sun.net.www.http.HttpClient.openServer(Unknown Source)
+	at sun.net.www.http.HttpClient.openServer(Unknown Source)
+	at sun.net.www.http.HttpClient.<init>(Unknown Source)
+	at sun.net.www.http.HttpClient.New(Unknown Source)
+	at sun.net.www.http.HttpClient.New(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(Unknown Source)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Unknown Source)
+
+[03-06 22:33:09]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[03-06 22:33:09]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[03-06 22:33:09]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[03-06 22:34:29]: [FINE] LJXX logged in!
+[03-06 22:36:55]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[08-13 12:19:39]: [INFO] SQLite Setup finished
+[08-13 12:19:39]: [INFO] Hooked into Vault!
+[08-13 12:19:39]: [INFO] Hooked successfully into Essentials
+[08-13 12:19:39]: [INFO] Hooked successfully into Multiverse-Core
+[08-13 12:19:40]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[08-13 12:19:40]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(Unknown Source)
+	at java.net.PlainSocketImpl.connect(Unknown Source)
+	at java.net.SocksSocketImpl.connect(Unknown Source)
+	at java.net.Socket.connect(Unknown Source)
+	at sun.net.NetworkClient.doConnect(Unknown Source)
+	at sun.net.www.http.HttpClient.openServer(Unknown Source)
+	at sun.net.www.http.HttpClient.openServer(Unknown Source)
+	at sun.net.www.http.HttpClient.<init>(Unknown Source)
+	at sun.net.www.http.HttpClient.New(Unknown Source)
+	at sun.net.www.http.HttpClient.New(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(Unknown Source)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Unknown Source)
+
+[08-13 12:19:40]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[08-13 12:19:40]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[08-13 12:19:40]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[08-13 12:20:46]: [FINE] 78ya registered 127.0.0.1
+[08-13 12:20:46]: [FINE] 78ya logged in!
+[08-13 12:47:36]: [FINE] 78ya logged in!
+[08-13 13:32:46]: [FINE] 78ya logged in!
+[08-13 13:38:04]: [FINE] 78ya logged in!
+[08-13 13:40:04]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[08-13 13:41:20]: [INFO] SQLite Setup finished
+[08-13 13:41:20]: [INFO] Hooked into Vault!
+[08-13 13:41:20]: [INFO] Hooked successfully into Essentials
+[08-13 13:41:20]: [INFO] Hooked successfully into Multiverse-Core
+[08-13 13:41:20]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[08-13 13:41:20]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(Unknown Source)
+	at java.net.PlainSocketImpl.connect(Unknown Source)
+	at java.net.SocksSocketImpl.connect(Unknown Source)
+	at java.net.Socket.connect(Unknown Source)
+	at sun.net.NetworkClient.doConnect(Unknown Source)
+	at sun.net.www.http.HttpClient.openServer(Unknown Source)
+	at sun.net.www.http.HttpClient.openServer(Unknown Source)
+	at sun.net.www.http.HttpClient.<init>(Unknown Source)
+	at sun.net.www.http.HttpClient.New(Unknown Source)
+	at sun.net.www.http.HttpClient.New(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(Unknown Source)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Unknown Source)
+
+[08-13 13:41:21]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[08-13 13:41:21]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[08-13 13:41:21]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[08-13 13:43:09]: [FINE] 78ya logged in!
+[08-13 13:53:33]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[08-13 13:54:49]: [INFO] SQLite Setup finished
+[08-13 13:54:50]: [INFO] Hooked into Vault!
+[08-13 13:54:50]: [INFO] Hooked successfully into Essentials
+[08-13 13:54:50]: [INFO] Hooked successfully into Multiverse-Core
+[08-13 13:54:50]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[08-13 13:54:50]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(Unknown Source)
+	at java.net.PlainSocketImpl.connect(Unknown Source)
+	at java.net.SocksSocketImpl.connect(Unknown Source)
+	at java.net.Socket.connect(Unknown Source)
+	at sun.net.NetworkClient.doConnect(Unknown Source)
+	at sun.net.www.http.HttpClient.openServer(Unknown Source)
+	at sun.net.www.http.HttpClient.openServer(Unknown Source)
+	at sun.net.www.http.HttpClient.<init>(Unknown Source)
+	at sun.net.www.http.HttpClient.New(Unknown Source)
+	at sun.net.www.http.HttpClient.New(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(Unknown Source)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Unknown Source)
+
+[08-13 13:54:51]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[08-13 13:54:51]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[08-13 13:54:51]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[08-13 13:55:16]: [FINE] 78ya logged in!
+[08-13 14:01:44]: [FINE] 78ya logged in!
+[08-13 14:02:14]: [FINE] 78ya logged in!
+[08-13 17:12:15]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[08-13 17:13:33]: [INFO] SQLite Setup finished
+[08-13 17:13:33]: [INFO] Hooked into Vault!
+[08-13 17:13:33]: [INFO] Hooked successfully into Essentials
+[08-13 17:13:33]: [INFO] Hooked successfully into Multiverse-Core
+[08-13 17:13:34]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[08-13 17:13:34]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(Unknown Source)
+	at java.net.PlainSocketImpl.connect(Unknown Source)
+	at java.net.SocksSocketImpl.connect(Unknown Source)
+	at java.net.Socket.connect(Unknown Source)
+	at sun.net.NetworkClient.doConnect(Unknown Source)
+	at sun.net.www.http.HttpClient.openServer(Unknown Source)
+	at sun.net.www.http.HttpClient.openServer(Unknown Source)
+	at sun.net.www.http.HttpClient.<init>(Unknown Source)
+	at sun.net.www.http.HttpClient.New(Unknown Source)
+	at sun.net.www.http.HttpClient.New(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(Unknown Source)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Unknown Source)
+
+[08-13 17:13:34]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[08-13 17:13:34]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[08-13 17:13:34]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[08-13 17:14:09]: [FINE] 78ya logged in!
+[08-13 21:27:30]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[08-13 21:31:49]: [INFO] SQLite Setup finished
+[08-13 21:31:49]: [INFO] Hooked into Vault!
+[08-13 21:31:49]: [INFO] Hooked successfully into Essentials
+[08-13 21:31:49]: [INFO] Hooked successfully into Multiverse-Core
+[08-13 21:31:50]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[08-13 21:31:50]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(Unknown Source)
+	at java.net.PlainSocketImpl.connect(Unknown Source)
+	at java.net.SocksSocketImpl.connect(Unknown Source)
+	at java.net.Socket.connect(Unknown Source)
+	at sun.net.NetworkClient.doConnect(Unknown Source)
+	at sun.net.www.http.HttpClient.openServer(Unknown Source)
+	at sun.net.www.http.HttpClient.openServer(Unknown Source)
+	at sun.net.www.http.HttpClient.<init>(Unknown Source)
+	at sun.net.www.http.HttpClient.New(Unknown Source)
+	at sun.net.www.http.HttpClient.New(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(Unknown Source)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Unknown Source)
+
+[08-13 21:31:50]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[08-13 21:31:50]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[08-13 21:31:50]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[08-13 21:33:38]: [FINE] 78ya logged in!
+[08-14 01:15:03]: [FINE] 78ya logged in!
+[08-14 01:18:38]: [FINE] 78ya logged in!
+[08-14 01:24:03]: [INFO] AuthMe 5.4.0-b1877 disabled!
+[08-14 01:25:31]: [INFO] SQLite Setup finished
+[08-14 01:25:32]: [INFO] Hooked into Vault!
+[08-14 01:25:32]: [INFO] Hooked successfully into Essentials
+[08-14 01:25:32]: [INFO] Hooked successfully into Multiverse-Core
+[08-14 01:25:32]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[08-14 01:25:32]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(Unknown Source)
+	at java.net.PlainSocketImpl.connect(Unknown Source)
+	at java.net.SocksSocketImpl.connect(Unknown Source)
+	at java.net.Socket.connect(Unknown Source)
+	at sun.net.NetworkClient.doConnect(Unknown Source)
+	at sun.net.www.http.HttpClient.openServer(Unknown Source)
+	at sun.net.www.http.HttpClient.openServer(Unknown Source)
+	at sun.net.www.http.HttpClient.<init>(Unknown Source)
+	at sun.net.www.http.HttpClient.New(Unknown Source)
+	at sun.net.www.http.HttpClient.New(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(Unknown Source)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Unknown Source)
+
+[08-14 01:25:33]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[08-14 01:25:33]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[08-14 01:25:33]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[08-14 01:34:34]: [FINE] 78ya logged in!
+[08-14 10:48:55]: [INFO] SQLite Setup finished
+[08-14 10:48:55]: [INFO] Hooked into Vault!
+[08-14 10:48:55]: [INFO] Hooked successfully into Essentials
+[08-14 10:48:55]: [INFO] Hooked successfully into Multiverse-Core
+[08-14 10:48:55]: [WARN] Could not download GeoLiteAPI database [UnknownHostException]: geolite.maxmind.com
+[08-14 10:48:55]: java.net.UnknownHostException: geolite.maxmind.com
+	at java.net.AbstractPlainSocketImpl.connect(Unknown Source)
+	at java.net.PlainSocketImpl.connect(Unknown Source)
+	at java.net.SocksSocketImpl.connect(Unknown Source)
+	at java.net.Socket.connect(Unknown Source)
+	at sun.net.NetworkClient.doConnect(Unknown Source)
+	at sun.net.www.http.HttpClient.openServer(Unknown Source)
+	at sun.net.www.http.HttpClient.openServer(Unknown Source)
+	at sun.net.www.http.HttpClient.<init>(Unknown Source)
+	at sun.net.www.http.HttpClient.New(Unknown Source)
+	at sun.net.www.http.HttpClient.New(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(Unknown Source)
+	at fr.xephi.authme.service.GeoIpService$1.run(GeoIpService.java:93)
+	at java.lang.Thread.run(Unknown Source)
+
+[08-14 10:48:56]: [INFO] Development builds are available on our jenkins, thanks to f14stelt.
+[08-14 10:48:56]: [INFO] Do you want a good game server? Look at our sponsor GameHosting.it leader in Italy as Game Server Provider!
+[08-14 10:48:56]: [INFO] AuthMe 5.4.0 build n.1877 correctly enabled!
+[08-14 10:49:37]: [FINE] 78ya logged in!
+[08-14 18:07:58]: [FINE] 78ya logged in!
+[08-14 18:13:09]: [FINE] 78ya logged in!
+[08-14 18:59:05]: [INFO] AuthMe 5.4.0-b1877 disabled!

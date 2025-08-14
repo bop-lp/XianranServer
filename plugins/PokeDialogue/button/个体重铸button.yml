@@ -1,0 +1,5 @@
+name: 个体重铸button
+text: 打开
+commands:
+- op:prrg
+permission: ''

@@ -1,0 +1,1820 @@
+1:
+  default:
+    id: 5260
+    data: 0
+    name: "&a普通奖励 &61级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7精灵球*&b10 "
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "give %player% 5260 10"
+  vip:
+    id: 5263
+    data: 0
+    name: "&4高级通行证奖励 &c&l1级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7大师球*&b1 "
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "give %player% 5263 1"
+  level: 1
+2:
+  default:
+    id: 5155
+    data: 0
+    name: "&a普通奖励 &62级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7金币*&b1000 "
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "eco give %player% 1000"
+  vip:
+    id: 5155
+    data: 0
+    name: "&4高级通行证奖励 &c&l2级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7金币*&b200 "
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "eco give %player% 2000"
+  level: 2
+3:
+  default:
+    id: 5155
+    data: 0
+    name: "&a普通奖励 &63级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7金币*&b1000 "
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "eco give %player% 1000"
+  vip:
+    id: 399
+    data: 0
+    name: "&4高级通行证奖励 &c&l3级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7星币*&b50 "
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "points give %player% 50"
+  level: 3
+4:
+  default:
+    id: 4415
+    data: 0
+    name: "&a普通奖励 &64级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7奇异甜食*&b1 "
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "give %player% 4415 1"
+  vip:
+    id: 5262
+    data: 0
+    name: "&4高级通行证奖励 &c&l4级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7高级球*&b5 "
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "give %player% 5262 5"
+  level: 4
+5:
+  default:
+    id: 5261
+    data: 0
+    name: "&a普通奖励 &65级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7超级球*&b10 "
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "give %player% 5261 10"
+  vip:
+    id: 399
+    data: 0
+    name: "&4高级通行证奖励 &c&l5级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7星币*&b50 "
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "points give %player% 50"
+  level: 5
+6:
+  default:
+    id: 5155
+    data: 0
+    name: "&a普通奖励 &66级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7金币*&b2000 "
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "eco give %player% 2000"
+  vip:
+    id: 5155
+    data: 0
+    name: "&4高级通行证奖励 &c&l6级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7金币*&b2000 "
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "eco give %player% 2000"
+  level: 6
+7:
+  default:
+    id: 4607
+    data: 0
+    name: "&a普通奖励 &67级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7召唤石*&b1 "
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "sx give 召唤石 %player% 1"
+  vip:
+    id: 4607
+    data: 1
+    name: "&4高级通行证奖励 &c&l7级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7神唤石*&b1"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "sx give 神唤石 %player% 1"
+  level: 7
+8:
+  default:
+    id: 5155
+    data: 0
+    name: "&a普通奖励 &68级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7金币*&b1000 "
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "eco give %player% 1000"
+  vip:
+    id: 5155
+    data: 0
+    name: "&4高级通行证奖励 &c&l8级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7金币*&b2000"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "eco give %player% 2000"
+  level: 8
+9:
+  default:
+    id: 5155
+    data: 0
+    name: "&a普通奖励 &69级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7金币*&b1000 "
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "eco give %player% 1000"
+  vip:
+    id: 399
+    data: 0
+    name: "&4高级通行证奖励 &c&l9级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7星币*&b50"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "points give %player% 50"
+  level: 9
+10:
+  default:
+    id: 5260
+    data: 0
+    name: "&a普通奖励 &610级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7精灵球*&b10 "
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "give %player% 5260 10"
+  vip:
+    id: 4415
+    data: 0
+    name: "&4高级通行证奖励 &c&l10级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7奇异甜食*&b5"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "give %player% 4415 5"
+  level: 10
+11:
+  default:
+    id: 4415
+    data: 0
+    name: "&a普通奖励 &611级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7奇异甜食*&b1 "
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "give %player% 4415 1"
+  vip:
+    id: 5155
+    data: 0
+    name: "&4高级通行证奖励 &c&l11级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7金币*&b2000"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "eco give %player% 2000"
+  level: 11
+12:
+  default:
+    id: 5155
+    data: 0
+    name: "&a普通奖励 &612级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7金币*&b1000 "
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "eco give %player% 1000"
+  vip:
+    id: 399
+    data: 0
+    name: "&4高级通行证奖励 &c&l12级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7星币*&b50 "
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "p give %player% 50"
+  level: 12
+13:
+  default:
+    id: 5155
+    data: 0
+    name: "&a普通奖励 &613级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7金币*&b2000 "
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "eco give %player% 2000"
+  vip:
+    id: 5262
+    data: 0
+    name: "&4高级通行证奖励 &c&l13级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7高级球*&b5"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "give %player% 5262 5"
+  level: 13
+14:
+  default:
+    id: 4506
+    data: 0
+    name: "&a普通奖励 &614级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7技能回忆石*&b1 "
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "sx give 技能回忆石 %player% 1"
+  vip:
+    id: 5550
+    data: 0
+    name: "&4高级通行证奖励 &c&l14级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7夺宝卷*&b1"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "sx give 夺宝卷 %player% 1"
+  level: 14
+15:
+  default:
+    id: 5155
+    data: 0
+    name: "&a普通奖励 &615级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7金币*&b1000 "
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "eco give %player% 1000"
+  vip:
+    id: 5155
+    data: 0
+    name: "&4高级通行证奖励 &c&l15级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7金币*&b2000 "
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "eco give %player% 2000"
+  level: 15
+16:
+  default:
+    id: 5155
+    data: 0
+    name: "&a普通奖励 &616级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7金币*&b1000 "
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "eco give %player% 1000"
+  vip:
+    id: 399
+    data: 0
+    name: "&4高级通行证奖励 &c&l16级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7星币*&b50 "
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "p give %player% 50"
+  level: 16
+17:
+  default:
+    id: 5261
+    data: 0
+    name: "&a普通奖励 &617级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7超级球*&b10 "
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "give %player% 5261 10"
+  vip:
+    id: 4506
+    data: 0
+    name: "&4高级通行证奖励 &c&l17级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7技能回忆石*&b1"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "sx give 技能回忆石 %player% 1"
+  level: 17
+18:
+  default:
+    id: 4415
+    data: 0
+    name: "&a普通奖励 &618级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7奇异甜食*&b1 "
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "give %player% 4415 1"
+  vip:
+    id: 5155
+    data: 0
+    name: "&4高级通行证奖励 &c&l18级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7金币*&b2000 "
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "eco give %player% 2000"
+  level: 18
+19:
+  default:
+    id: 5261
+    data: 0
+    name: "&a普通奖励 &619级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7超级球*&b10 "
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "give %player% 5261 10"
+  vip:
+    id: 399
+    data: 0
+    name: "&4高级通行证奖励 &c&l19级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7星币*&b50 "
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "points give %player% 50"
+  level: 19
+20:
+  default:
+    id: 5155
+    data: 0
+    name: "&a普通奖励 &620级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7金币*&b2000 "
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "eco give %player% 2000"
+  vip:
+    id: 5262
+    data: 0
+    name: "&4高级通行证奖励 &c&l20级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7高级球*&b5"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "give %player% 5262 5"
+  level: 20
+21:
+  default:
+    id: 4607
+    data: 0
+    name: "&a普通奖励 &621级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7召唤石*&b1 "
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "sx give 召唤石 %player% 1"
+  vip:
+    id: 4607
+    data: 1
+    name: "&4高级通行证奖励 &c&l21级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7神唤石*&b1"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "sx give 神唤石 %player% 1"
+  level: 21
+22:
+  default:
+    id: 5155
+    data: 0
+    name: "&a普通奖励 &622级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7金币*&b1000"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "eco give %player% 1000"
+  vip:
+    id: 5155
+    data: 0
+    name: "&4高级通行证奖励 &c&l22级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7金币*&b2000"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "eco give %player% 2000"
+  level: 22
+23:
+  default:
+    id: 5155
+    data: 0
+    name: "&a普通奖励 &623级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7金币*&b1000"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "eco give %player% 1000"
+  vip:
+    id: 399
+    data: 0
+    name: "&4高级通行证奖励 &c&l23级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7星币*&b50"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "p give %player% 50"
+  level: 23
+24:
+  default:
+    id: 5261
+    data: 0
+    name: "&a普通奖励 &624级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7超级球*&b10"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "give %player% 5261 10"
+  vip:
+    id: 4415
+    data: 0
+    name: "&4高级通行证奖励 &c&l24级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7奇异甜食*&b5"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "give %player% 4415 5"
+  level: 24
+25:
+  default:
+    id: 4415
+    data: 0
+    name: "&a普通奖励 &625级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7奇异甜食*&b1"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "give %player% 4415 1"
+  vip:
+    id: 5155
+    data: 0
+    name: "&4高级通行证奖励 &c&l25级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7金币*&b2000"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "eco give %player% 2000"
+  level: 25
+26:
+  default:
+    id: 5262
+    data: 0
+    name: "&a普通奖励 &626级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7高级球*&b10"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "give %player% 5262 10"
+  vip:
+    id: 399
+    data: 0
+    name: "&4高级通行证奖励 &c&l26级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7星币*&b50"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "points give %player% 50"
+  level: 26
+27:
+  default:
+    id: 5155
+    data: 0
+    name: "&a普通奖励 &627级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7金币*&b2000"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "eco give %player% 2000"
+  vip:
+    id: 5262
+    data: 0
+    name: "&4高级通行证奖励 &c&l27级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7高级球*&b5"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "give %player% 5262 2"
+  level: 27
+28:
+  default:
+    id: 4506
+    data: 0
+    name: "&a普通奖励 &628级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7技能回忆石*&b1"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "sx give 技能回忆石 %player% 1"
+  vip:
+    id: 4606
+    data: 0
+    name: "&4高级通行证奖励 &c&l28级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7万化Z晶石*&b1"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "sx give Z晶石 %player% 1"
+  level: 28
+29:
+  default:
+    id: 5155
+    data: 0
+    name: "&a普通奖励 &629级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7金币*&b2000"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "eco give %player% 2000"
+  vip:
+    id: 5155
+    data: 0
+    name: "&4高级通行证奖励 &c29级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7金币*&b2000"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "eco give %player% 2000"
+  level: 29
+30:
+  default:
+    id: 5155
+    data: 0
+    name: "&a普通奖励 &630级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7金币*&b2000"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "eco give %player% 2000"
+  vip:
+    id: 399
+    data: 0
+    name: "&4高级通行证奖励 &c30级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7星币*&b50"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "p give %player% 50"
+  level: 30
+31:
+  default:
+    id: 5261
+    data: 0
+    name: "&a普通奖励 &631级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7超级球*&b10"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "give %player% 5261 10"
+  vip:
+    id: 4415
+    data: 0
+    name: "&4高级通行证奖励 &c31级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7奇异甜食*&b10"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "give %player% 4415 10"
+  level: 31
+32:
+  default:
+    id: 4415
+    data: 0
+    name: "&a普通奖励 &632级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7奇异甜食*&b1"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "give %player% 4415 1"
+  vip:
+    id: 5155
+    data: 0
+    name: "&4高级通行证奖励 &c32级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7金币*&b2000"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "eco give %player% 2000"
+  level: 32
+33:
+  default:
+    id: 5262
+    data: 0
+    name: "&a普通奖励 &633级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7高级球*&b10"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "give %player% 5262 10"
+  vip:
+    id: 399
+    data: 0
+    name: "&4高级通行证奖励 &c33级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7星币*&b50"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "p give %player% 50"
+  level: 33
+34:
+  default:
+    id: 5155
+    data: 0
+    name: "&a普通奖励 &634级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7金币*&b4000"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "eco give %player% 4000"
+  vip:
+    id: 5262
+    data: 0
+    name: "&4高级通行证奖励 &c34级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7高级球*&b5"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "give %player% 5262 5"
+  level: 34
+35:
+  default:
+    id: 4607
+    data: 0
+    name: "&a普通奖励 &635级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7召唤石*&b1"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "sx give 召唤石 %player% 1"
+  vip:
+    id: 4607
+    data: 1
+    name: "&4高级通行证奖励 &c35级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7神唤石*&b1"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "sx give 神唤石 %player% 1"
+  level: 35
+36:
+  default:
+    id: 5155
+    data: 0
+    name: "&a普通奖励 &636级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7金币*&b2000"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "eco give %player% 2000"
+  vip:
+    id: 5155
+    data: 0
+    name: "&4高级通行证奖励 &c36级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7金币*&b2000"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "eco give %player% 2000"
+  level: 36
+37:
+  default:
+    id: 5155
+    data: 0
+    name: "&a普通奖励 &637级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7金币*&b2000"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "eco give %player% 2000"
+  vip:
+    id: 399
+    data: 0
+    name: "&4高级通行证奖励 &c37级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7星币*&b50"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "p give %player% 50"
+  level: 37
+38:
+  default:
+    id: 5261
+    data: 0
+    name: "&a普通奖励 &638级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7超级球*&b10 "
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "give %player% 5261 10"
+  vip:
+    id: 4506
+    data: 0
+    name: "&4高级通行证奖励 &c&l38级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7技能回忆石*&b1"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "sx give 技能回忆石 %player% 1"
+  level: 38
+39:
+  default:
+    id: 4415
+    data: 0
+    name: "&a普通奖励 &639级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7奇异甜食*&b1"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "give %player% 4415 1"
+  vip:
+    id: 5155
+    data: 0
+    name: "&4高级通行证奖励 &c39级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7金币*&b2000"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "eco give %player% 2000"
+  level: 39
+40:
+  default:
+    id: 5262
+    data: 0
+    name: "&a普通奖励 &640级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7高级球*&b10"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "give %player% 5262 10"
+  vip:
+    id: 399
+    data: 0
+    name: "&4高级通行证奖励 &c40级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7星币*&b50"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "p give %player% 50"
+  level: 40
+41:
+  default:
+    id: 5155
+    data: 0
+    name: "&a普通奖励 &641级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7金币*&b4000"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "eco give %player% 4000"
+  vip:
+    id: 5262
+    data: 0
+    name: "&4高级通行证奖励 &c41级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7高级球*&b5"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "give %player% 5262 5"
+  level: 41
+42:
+  default:
+    id: 4506
+    data: 0
+    name: "&a普通奖励 &642级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7技能回忆石*&b1"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "sx give 技能回忆石 %player% 1"
+  vip:
+    id: 4606
+    data: 0
+    name: "&4高级通行证奖励 &c42级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7万化Megda进化石*&b1"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "sx give 万幻Mega进化石 %player% 1"
+  level: 42
+43:
+  default:
+    id: 5155
+    data: 0
+    name: "&a普通奖励 &643级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7金币*&b2000"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "eco give %player% 2000"
+  vip:
+    id: 5155
+    data: 0
+    name: "&4高级通行证奖励 &c43级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7金币*&b2000"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "eco give %player% 2000"
+  level: 43
+44:
+  default:
+    id: 5155
+    data: 0
+    name: "&a普通奖励 &644级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7金币*&b2000"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "eco give %player% 2000"
+  vip:
+    id: 399
+    data: 0
+    name: "&4高级通行证奖励 &c44级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7星币*&b50"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "p give %player% 50"
+  level: 44
+45:
+  default:
+    id: 5261
+    data: 0
+    name: "&a普通奖励 &645级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7超级球*&b10"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "give %player% 5261 10"
+  vip:
+    id: 4415
+    data: 0
+    name: "&4高级通行证奖励 &c45级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7奇异甜食*&b10"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "give %player% 4415 10"
+  level: 45
+46:
+  default:
+    id: 4415
+    data: 0
+    name: "&a普通奖励 &646级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7奇异甜食*&b1"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "give %player% 4415 1"
+  vip:
+    id: 5155
+    data: 0
+    name: "&4高级通行证奖励 &c46级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7金币*&b2000"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "eco give %player% 2000"
+  level: 46
+47:
+  default:
+    id: 5262
+    data: 0
+    name: "&a普通奖励 &647级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7高级球*&b10"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "give %player% 5262 10"
+  vip:
+    id: 399
+    data: 0
+    name: "&4高级通行证奖励 &c47级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7星币*&b50"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "p give %player% 50"
+  level: 47
+48:
+  default:
+    id: 5155
+    data: 0
+    name: "&a普通奖励 &648级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7金币*&b4000"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "eco give %player% 4000"
+  vip:
+    id: 5262
+    data: 0
+    name: "&4高级通行证奖励 &c48级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7高级球*&b5"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "give %player% 5262 5"
+  level: 48
+49:
+  default:
+    id: 4607
+    data: 0
+    name: "&a普通奖励 &649级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7召唤石*&b2"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "sx give 召唤石 %player% 2"
+  vip:
+    id: 4607
+    data: 1
+    name: "&4高级通行证奖励 &c49级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7神唤石*&b2"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "sx give 神唤石 %player% 2"
+  level: 49
+50:
+  default:
+    id: 5155
+    data: 0
+    name: "&a普通奖励 &650级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7金币*&b2000"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "eco give %player% 2000"
+  vip:
+    id: 5155
+    data: 0
+    name: "&4高级通行证奖励 &c50级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7金币*&b2000"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "eco give %player% 2000"
+  level: 50
+51:
+  default:
+    id: 5155
+    data: 0
+    name: "&a普通奖励 &651级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7金币*&b2000"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "eco give %player% 2000"
+  vip:
+    id: 399
+    data: 0
+    name: "&4高级通行证奖励 &c51级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7星币*&b50"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "p give %player% 50"
+  level: 51
+52:
+  default:
+    id: 5261
+    data: 0
+    name: "&a普通奖励 &652级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7超级球*&b10"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "give %player% 5261 10"
+  vip:
+    id: 4415
+    data: 0
+    name: "&4高级通行证奖励 &c52级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7奇异甜食*&b10"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "give %player% 4415 10"
+  level: 52
+53:
+  default:
+    id: 4415
+    data: 0
+    name: "&a普通奖励 &653级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7奇异甜食*&b1"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "give %player% 4415 1"
+  vip:
+    id: 5155
+    data: 0
+    name: "&4高级通行证奖励 &c53级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7金币*&b2000"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "eco give %player% 2000"
+  level: 53
+54:
+  default:
+    id: 5262
+    data: 0
+    name: "&a普通奖励 &654级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7高级球*&b10"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "give %player% 5262 10"
+  vip:
+    id: 399
+    data: 0
+    name: "&4高级通行证奖励 &c54级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7星币*&b50"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "p give %player% 50"
+  level: 54
+55:
+  default:
+    id: 5155
+    data: 0
+    name: "&a普通奖励 &655级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7金币*&b4000"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "eco give %player% 4000"
+  vip:
+    id: 5262
+    data: 0
+    name: "&4高级通行证奖励 &c55级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7高级球*&b5"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "give %player% 5262 5"
+  level: 55
+56:
+  default:
+    id: 5550
+    data: 0
+    name: "&a普通奖励 &656级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7夺宝卷*&b1"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "sx give 夺宝卷 %player% 1"
+  vip:
+    id: 5550
+    data: 0
+    name: "&4高级通行证奖励 &c56级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7神器兑换卷*&b1"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "sx give 神器兑换卷 %player% 1"
+  level: 56
+57:
+  default:
+    id: 5155
+    data: 0
+    name: "&a普通奖励 &657级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7金币*&b3000"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "eco give %player% 3000"
+  vip:
+    id: 5155
+    data: 0
+    name: "&4高级通行证奖励 &c57级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7金币*&b2000"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "eco give %player% 2000"
+  level: 57
+58:
+  default:
+    id: 5155
+    data: 0
+    name: "&a普通奖励 &658级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7金币*&b3000"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "eco give %player% 3000"
+  vip:
+    id: 399
+    data: 0
+    name: "&4高级通行证奖励 &c58级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7星币*&b50"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "points give %player% 50"
+  level: 58
+59:
+  default:
+    id: 5262
+    data: 0
+    name: "&a普通奖励 &659级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7高级球*&b20"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "give %player% 5262 20"
+  vip:
+    id: 4415
+    data: 0
+    name: "&4高级通行证奖励 &c59级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7奇异甜食*&b10"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "give %player% 4415 10"
+  level: 59
+60:
+  default:
+    id: 4415
+    data: 0
+    name: "&a普通奖励 &660级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7奇异甜食*&b1"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "give %player% 4415 1"
+  vip:
+    id: 5155
+    data: 0
+    name: "&4高级通行证奖励 &c60级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7金币*&b2000"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "eco give %player% 2000"
+  level: 60
+61:
+  default:
+    id: 5262
+    data: 0
+    name: "&a普通奖励 &661级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7高级球*&b20"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "give %player% 5262 20"
+  vip:
+    id: 399
+    data: 0
+    name: "&4高级通行证奖励 &c61级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7星币*&b50"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "p give %player% 50"
+  level: 61
+62:
+  default:
+    id: 5155
+    data: 0
+    name: "&a普通奖励 &662级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7金币*&b5000"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "eco give %player% 5000"
+  vip:
+    id: 5262
+    data: 0
+    name: "&4高级通行证奖励 &c62级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7高级球*&b5"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "give %player% 5262 5"
+  level: 62
+63:
+  default:
+    id: 4607
+    data: 0
+    name: "&a普通奖励 &663级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7召唤石*&b2"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "sx give 召唤石 %player% 2"
+  vip:
+    id: 4607
+    data: 1
+    name: "&4高级通行证奖励 &c63级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7神唤石*&b2"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "sx give 神唤石 %player% 2"
+  level: 63
+64:
+  default:
+    id: 5155
+    data: 0
+    name: "&a普通奖励 &664级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7金币*&b3000"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "eco give %player% 3000"
+  vip:
+    id: 5155
+    data: 0
+    name: "&4高级通行证奖励 &c64级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7金币*&b2000"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "eco give %player% 2000"
+  level: 64
+65:
+  default:
+    id: 5155
+    data: 0
+    name: "&a普通奖励 &665级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7金币*&b3000"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "eco give %player% 3000"
+  vip:
+    id: 399
+    data: 0
+    name: "&4高级通行证奖励 &c65级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7星币*&b50"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "p give %player% 50"
+  level: 65
+66:
+  default:
+    id: 5262
+    data: 0
+    name: "&a普通奖励 &666级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7高级球*&b20"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "give %player% 5262 20"
+  vip:
+    id: 4415
+    data: 0
+    name: "&4高级通行证奖励 &c66级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7奇异甜食*&b10"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "give %player% 4415 10"
+  level: 66
+67:
+  default:
+    id: 4415
+    data: 0
+    name: "&a普通奖励 &667级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7奇异甜食*&b1"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "give %player% 4415 1"
+  vip:
+    id: 5155
+    data: 0
+    name: "&4高级通行证奖励 &c67级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7金币*&b2000"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "eco give %player% 2000"
+  level: 67
+68:
+  default:
+    id: 5262
+    data: 0
+    name: "&a普通奖励 &668级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7高级球*&b20"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "give %player% 5262 20"
+  vip:
+    id: 399
+    data: 0
+    name: "&4高级通行证奖励 &c68级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7星币*&b50"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "p give %player% 50"
+  level: 68
+69:
+  default:
+    id: 5155
+    data: 0
+    name: "&a普通奖励 &669级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7金币*&b5000"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "eco give %player% 5000"
+  vip:
+    id: 5262
+    data: 0
+    name: "&4高级通行证奖励 &c69级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7高级球*&b5"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "give %player% 5262 5"
+  level: 69
+70:
+  default:
+    id: 4607
+    data: 0
+    name: "&a普通奖励 &670级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7召唤石*&b3"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "sx give 召唤石 %player% 3"
+  vip:
+    id: 383
+    data: 1
+    name: "&4高级通行证奖励 &c70级"
+    amount: 1
+    lore:
+      - " "
+      - "&f* &7五星精灵蛋*&b1"
+      - "  "
+      - "&2➜ %status%"
+    commands:
+      - "pe %player% 5 1"
+  level: 70

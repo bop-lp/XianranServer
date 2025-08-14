@@ -1,0 +1,351 @@
+Title:
+  - '&a&l管理传送点'
+
+Layout:
+  - - '#########'
+    - '123456789'
+    - 'qwertyuio' 
+    - '         '
+    - 'asdfghjkl'
+    - '####+####'
+
+    
+Events:
+  Open:
+    - 'sound: BLOCK_CHEST_OPEN-0.1-0'
+  Close:
+    - 'sound: BLOCK_CHEST_CLOSE-0.1-0'
+
+Button:
+  '#':
+    update: 1
+    display:
+      material: '160:15'
+      name: '&c&l我是分隔板呀！'
+      lore:
+      - '欢迎 %player_name% 欢迎回来'
+  '+':
+    update: 20
+    display:
+      material: 'FEATHER'
+      name:
+        - '&f「&a返回菜单&f」'
+    actions:
+      left: 
+        - 'op: pi' 
+  1:
+    update: 1
+    display:
+      material: 'head:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDQ5NjVmZDY5ZGQ2NzIwM2I0NjgxMmY0MjMxOWY0M2EyNDgzN2VmM2EyNDc2ZWQwNDAxZWQzZmY5NmNjMzNhYiJ9fX0='
+      name: '&c&l一号传送点 [左键设置]'
+      lore:
+      - ''
+      - ''
+    actions:
+      left:
+        - 'op: sethome home1'
+  2:
+    update: 1
+    display:
+      material: 'head:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDQ5NjVmZDY5ZGQ2NzIwM2I0NjgxMmY0MjMxOWY0M2EyNDgzN2VmM2EyNDc2ZWQwNDAxZWQzZmY5NmNjMzNhYiJ9fX0='
+      name: '&c&l二号传送点 [左键设置]'
+      lore:
+      - ''
+      - ''
+    actions:
+      left:
+        - 'op: sethome home2'
+  3:
+    update: 1
+    display:
+      material: 'head:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDQ5NjVmZDY5ZGQ2NzIwM2I0NjgxMmY0MjMxOWY0M2EyNDgzN2VmM2EyNDc2ZWQwNDAxZWQzZmY5NmNjMzNhYiJ9fX0='
+      name: '&c&l三号传送点 [左键设置]'
+      lore:
+      - ''
+      - ''
+    actions:
+      left:
+        - 'op: sethome home3'
+  4:
+    update: 1
+    display:
+      material: 'head:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDQ5NjVmZDY5ZGQ2NzIwM2I0NjgxMmY0MjMxOWY0M2EyNDgzN2VmM2EyNDc2ZWQwNDAxZWQzZmY5NmNjMzNhYiJ9fX0='
+      name: '&c&l四号传送点 [左键设置]'
+      lore:
+      - ''
+      - ''
+    actions:
+      left:
+        - 'op: sethome home4'
+
+  5:
+    update: 1
+    display:
+      material: 'head:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDQ5NjVmZDY5ZGQ2NzIwM2I0NjgxMmY0MjMxOWY0M2EyNDgzN2VmM2EyNDc2ZWQwNDAxZWQzZmY5NmNjMzNhYiJ9fX0='
+      name: '&c&l五号传送点 [左键设置]'
+      lore:
+      - ''
+      - ''
+    actions:
+      left:
+        - 'op: sethome home5'
+
+  6:
+    update: 1
+    display:
+      material: 'head:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDQ5NjVmZDY5ZGQ2NzIwM2I0NjgxMmY0MjMxOWY0M2EyNDgzN2VmM2EyNDc2ZWQwNDAxZWQzZmY5NmNjMzNhYiJ9fX0='
+      name: '&c&l六号传送点 [左键设置]'
+      lore:
+      - ''
+      - ''
+    actions:
+      left:
+        - 'op: sethome home6'
+
+  7:
+    update: 1
+    display:
+      material: 'head:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDQ5NjVmZDY5ZGQ2NzIwM2I0NjgxMmY0MjMxOWY0M2EyNDgzN2VmM2EyNDc2ZWQwNDAxZWQzZmY5NmNjMzNhYiJ9fX0='
+      name: '&c&l七号传送点 [左键设置]'
+      lore:
+      - ''
+      - ''
+    actions:
+      left:
+        - 'op: sethome home7'
+
+  8:
+    update: 1
+    display:
+      material: 'head:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDQ5NjVmZDY5ZGQ2NzIwM2I0NjgxMmY0MjMxOWY0M2EyNDgzN2VmM2EyNDc2ZWQwNDAxZWQzZmY5NmNjMzNhYiJ9fX0='
+      name: '&c&l八号传送点 [左键设置]'
+      lore:
+      - ''
+      - ''
+    actions:
+      left:
+        - 'op: sethome home8'
+
+  9:
+    update: 1
+    display:
+      material: 'head:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDQ5NjVmZDY5ZGQ2NzIwM2I0NjgxMmY0MjMxOWY0M2EyNDgzN2VmM2EyNDc2ZWQwNDAxZWQzZmY5NmNjMzNhYiJ9fX0='
+      name: '&c&l九号传送点 [左键设置]'
+      lore:
+      - ''
+      - ''
+    actions:
+      left:
+        - 'op: sethome home9'
+
+
+  q:
+    update: 1
+    display:
+      material: 'head:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmI3Y2ZiYjZhZjcwMGU0OWJmZGI2MDIzNjkyMGM1MjIwODRiYjgwOGFiNjEyNDc0ZmIxZjgzZWE0MTBkNTQ4NCJ9fX0='
+      name: '&c&l回到一号传送点 [左键回传送点]'
+      lore:
+      - ''
+      - ''
+    actions:
+      left:
+        - 'op: home home1'
+  w:
+    update: 1
+    display:
+      material: 'head:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmI3Y2ZiYjZhZjcwMGU0OWJmZGI2MDIzNjkyMGM1MjIwODRiYjgwOGFiNjEyNDc0ZmIxZjgzZWE0MTBkNTQ4NCJ9fX0='
+      name: '&c&l回到二号传送点 [左键回传送点]'
+      lore:
+      - ''
+      - ''
+    actions:
+      left:
+        - 'op: home home2'
+
+  e:
+    update: 1
+    display:
+      material: 'head:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmI3Y2ZiYjZhZjcwMGU0OWJmZGI2MDIzNjkyMGM1MjIwODRiYjgwOGFiNjEyNDc0ZmIxZjgzZWE0MTBkNTQ4NCJ9fX0='
+      name: '&c&l回到三号传送点 [左键回传送点]'
+      lore:
+      - ''
+      - ''
+    actions:
+      left:
+        - 'op: home home3'
+  r:
+    update: 1
+    display:
+      material: 'head:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmI3Y2ZiYjZhZjcwMGU0OWJmZGI2MDIzNjkyMGM1MjIwODRiYjgwOGFiNjEyNDc0ZmIxZjgzZWE0MTBkNTQ4NCJ9fX0='
+      name: '&c&l回到四号传送点 [左键回传送点]'
+      lore:
+      - ''
+      - ''
+    actions:
+      left:
+        - 'op: home home4'
+  t:
+    update: 1
+    display:
+      material: 'head:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmI3Y2ZiYjZhZjcwMGU0OWJmZGI2MDIzNjkyMGM1MjIwODRiYjgwOGFiNjEyNDc0ZmIxZjgzZWE0MTBkNTQ4NCJ9fX0='
+      name: '&c&l回到五号传送点 [左键回传送点]'
+      lore:
+      - ''
+      - ''
+    actions:
+      left:
+        - 'op: home home5'
+  y:
+    update: 1
+    display:
+      material: 'head:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmI3Y2ZiYjZhZjcwMGU0OWJmZGI2MDIzNjkyMGM1MjIwODRiYjgwOGFiNjEyNDc0ZmIxZjgzZWE0MTBkNTQ4NCJ9fX0='
+      name: '&c&l回到六号传送点 [左键回传送点]'
+      lore:
+      - ''
+      - ''
+    actions:
+      left:
+        - 'op: home home6'
+  u:
+    update: 1
+    display:
+      material: 'head:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmI3Y2ZiYjZhZjcwMGU0OWJmZGI2MDIzNjkyMGM1MjIwODRiYjgwOGFiNjEyNDc0ZmIxZjgzZWE0MTBkNTQ4NCJ9fX0='
+      name: '&c&l回到七号传送点 [左键回传送点]'
+      lore:
+      - ''
+      - ''
+    actions:
+      left:
+        - 'op: home home7'
+  i:
+    update: 1
+    display:
+      material: 'head:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmI3Y2ZiYjZhZjcwMGU0OWJmZGI2MDIzNjkyMGM1MjIwODRiYjgwOGFiNjEyNDc0ZmIxZjgzZWE0MTBkNTQ4NCJ9fX0='
+      name: '&c&l回到八号传送点 [左键回传送点]'
+      lore:
+      - ''
+      - ''
+    actions:
+      left:
+        - 'op: home home8'
+  o:
+    update: 1
+    display:
+      material: 'head:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmI3Y2ZiYjZhZjcwMGU0OWJmZGI2MDIzNjkyMGM1MjIwODRiYjgwOGFiNjEyNDc0ZmIxZjgzZWE0MTBkNTQ4NCJ9fX0='
+      name: '&c&l回到九号传送点 [左键回传送点]'
+      lore:
+      - ''
+      - ''
+    actions:
+      left:
+        - 'op: home home9'
+
+
+
+
+
+
+
+
+
+
+  a:
+    update: 1
+    display:
+      material: 'head:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDVmNWNhYjE5OTUwODcyNWVhMmJiZTNlZDJkODRiODkxYzVkOGI3ZWU3ZWFlZGM2OWU2NzE5NmRjNmZlZTNkOSJ9fX0='
+      name: '&c&l移除一号传送点 [左键移除]'
+      lore:
+      - ''
+      - ''
+    actions:
+      left:
+        - 'op: removehome home1'
+  s:
+    update: 1
+    display:
+      material: 'head:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDVmNWNhYjE5OTUwODcyNWVhMmJiZTNlZDJkODRiODkxYzVkOGI3ZWU3ZWFlZGM2OWU2NzE5NmRjNmZlZTNkOSJ9fX0='
+      name: '&c&l移除二号传送点 [左键移除]'
+      lore:
+      - ''
+      - ''
+    actions:
+      left:
+        - 'op: removehome home2'
+
+  d:
+    update: 1
+    display:
+      material: 'head:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDVmNWNhYjE5OTUwODcyNWVhMmJiZTNlZDJkODRiODkxYzVkOGI3ZWU3ZWFlZGM2OWU2NzE5NmRjNmZlZTNkOSJ9fX0='
+      name: '&c&l移除三号传送点 [左键移除]'
+      lore:
+      - ''
+      - ''
+    actions:
+      left:
+        - 'op: removehome home3'
+  f:
+    update: 1
+    display:
+      material: 'head:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDVmNWNhYjE5OTUwODcyNWVhMmJiZTNlZDJkODRiODkxYzVkOGI3ZWU3ZWFlZGM2OWU2NzE5NmRjNmZlZTNkOSJ9fX0='
+      name: '&c&l移除四号传送点 [左键移除]'
+      lore:
+      - ''
+      - ''
+    actions:
+      left:
+        - 'op: removehome home4'
+  g:
+    update: 1
+    display:
+      material: 'head:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDVmNWNhYjE5OTUwODcyNWVhMmJiZTNlZDJkODRiODkxYzVkOGI3ZWU3ZWFlZGM2OWU2NzE5NmRjNmZlZTNkOSJ9fX0='
+      name: '&c&l移除五号传送点 [左键移除]'
+      lore:
+      - ''
+      - ''
+    actions:
+      left:
+        - 'op: removehome home5'
+  h:
+    update: 1
+    display:
+      material: 'head:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDVmNWNhYjE5OTUwODcyNWVhMmJiZTNlZDJkODRiODkxYzVkOGI3ZWU3ZWFlZGM2OWU2NzE5NmRjNmZlZTNkOSJ9fX0='
+      name: '&c&l移除六号传送点 [左键移除]'
+      lore:
+      - ''
+      - ''
+    actions:
+      left:
+        - 'op: removehome home6'
+  j:
+    update: 1
+    display:
+      material: 'head:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDVmNWNhYjE5OTUwODcyNWVhMmJiZTNlZDJkODRiODkxYzVkOGI3ZWU3ZWFlZGM2OWU2NzE5NmRjNmZlZTNkOSJ9fX0='
+      name: '&c&l移除七号传送点 [左键移除]'
+      lore:
+      - ''
+      - ''
+    actions:
+      left:
+        - 'op: removehome home7'
+  k:
+    update: 1
+    display:
+      material: 'head:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDVmNWNhYjE5OTUwODcyNWVhMmJiZTNlZDJkODRiODkxYzVkOGI3ZWU3ZWFlZGM2OWU2NzE5NmRjNmZlZTNkOSJ9fX0='
+      name: '&c&l移除八号传送点 [左键移除]'
+      lore:
+      - ''
+      - ''
+    actions:
+      left:
+        - 'op: removehome home8'
+  l:
+    update: 1
+    display:
+      material: 'head:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDVmNWNhYjE5OTUwODcyNWVhMmJiZTNlZDJkODRiODkxYzVkOGI3ZWU3ZWFlZGM2OWU2NzE5NmRjNmZlZTNkOSJ9fX0='
+      name: '&c&l移除九号传送点 [左键移除]'
+      lore:
+      - ''
+      - ''
+    actions:
+      left:
+        - 'op: removehome home9'

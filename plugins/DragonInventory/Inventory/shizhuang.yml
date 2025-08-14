@@ -1,0 +1,233 @@
+# 将该文件丢到DragonInventory的Inventory文件夹内
+# 然后/di <该文件名>   即可打开界面（不需要写.yml）
+# 以及最好不要使用中文文件名
+
+
+# 背景虚化（有的客户端开启该选项会报错导致看不到无法打开界面）
+blur: false
+# 兼容时装，放在该界面的物品会显示玩家时装
+skin: true
+
+# 是否用于兼容属性
+attribute: true
+
+# 玩家需要有该权限才能主动打开界面
+permission: ""
+
+background: "pic.png"
+width: 193
+height: 212
+
+# 一旦使用不要随便修改节点名，储存数据是按节点名储存的，修改会导致找不到先前的数据
+inventory:
+#  开关槽1:
+#    # 显示的坐标
+#    location: "-8,33"
+#    # 注意，该选项内必须有配置，否则会当成普通槽位使用
+#    switch:
+#      - "套装槽1"
+#      - "套装槽2"
+#      - "头部槽1"
+#    # enable和disable可以删除，不填则为代码内的默认物品
+#    enable:
+#      ==: org.bukkit.inventory.ItemStack
+#      type: STAINED_GLASS_PANE
+#      damage: 14
+#      meta:
+#        ==: ItemMeta
+#        meta-type: UNSPECIFIC
+#        display-name: '§6当前状态: §a开启 §c(点击关闭)'
+#        lore:
+#          - "§a本开关是开关 套装槽1 套装槽2 套装槽3的开关"
+#    disable:
+#      ==: org.bukkit.inventory.ItemStack
+#      type: STAINED_GLASS_PANE
+#      damage: 5
+#      meta:
+#        ==: ItemMeta
+#        meta-type: UNSPECIFIC
+#        display-name: '§6当前状态: §a开启 §c(点击关闭)'
+  套装槽1:
+    location: "8,33"
+    emptytip:
+      - "该槽位用于放置套装类型时装"
+    limit:
+      - "skin<->outfit"
+      #- "permission<->vip.vip1"
+  套装槽2:
+    location: "8,53"
+    emptytip:
+      - "该槽位用于放置套装类型时装"
+    limit:
+      - "skin<->outfit"
+      #- "permission<->vip.vip2"
+  套装槽3:
+    location: "8,73"
+    emptytip:
+      - "该槽位用于放置套装类型时装"
+    limit:
+      - "skin<->outfit"
+      #- "permission<->vip.vip3"
+  套装槽4:
+    location: "8,93"
+    emptytip:
+      - "该槽位用于放置套装类型时装"
+    limit:
+      - "skin<->outfit"
+      #- "permission<->vip.vip4"
+      
+
+      
+  头部槽1:
+    location: "98,33"
+    emptytip:
+      - "该槽位用于放置头部类型时装"
+    limit:
+      - "skin<->head"
+  身体槽1:
+    location: "98,53"
+    emptytip:
+      - "该槽位用于放置身体类型时装"
+    limit:
+      - "skin<->chest"
+  腿部槽1:
+    location: "121,33"
+    emptytip:
+      - "该槽位用于放置腿部类型时装"
+    limit:
+      - "skin<->legs"
+  脚部槽1:
+    location: "121,53"
+    emptytip:
+      - "该槽位用于放置脚部类型时装"
+    limit:
+      - "skin<->feet"
+      
+      
+      
+  头部槽2:
+    location: "167,33"
+    emptytip:
+      - "该槽位用于放置头部类型时装"
+    limit:
+      - "skin<->head"
+  身体槽2:
+    location: "167,53"
+    emptytip:
+      - "该槽位用于放置身体类型时装"
+    limit:
+      - "skin<->chest"
+  腿部槽2:
+    location: "144,33"
+    emptytip:
+      - "该槽位用于放置腿部类型时装"
+    limit:
+      - "skin<->legs"
+  脚部槽2:
+    location: "144,53"
+    emptytip:
+      - "该槽位用于放置脚部类型时装"
+    limit:
+      - "skin<->feet"
+      
+  翅膀槽1:
+    location: "98,73"
+    emptytip:
+      - "该槽位用于放置翅膀类型时装"
+    limit:
+      - "skin<->wings"
+      #- "lore<->翅膀1"
+  翅膀槽2:
+    location: "121,73"
+    emptytip:
+      - "该槽位用于放置翅膀类型时装"
+    limit:
+      - "skin<->wings"
+      #- "lore<->翅膀2"
+  翅膀槽3:
+    location: "144,73"
+    emptytip:
+      - "该槽位用于放置翅膀类型时装"
+    limit:
+      - "skin<->wings"
+      #- "lore<->翅膀3"
+  翅膀槽4:
+    location: "167,73"
+    emptytip:
+      - "该槽位用于放置翅膀类型时装"
+    limit:
+      - "skin<->wings"
+      #- "lore<->翅膀4"
+
+  剑槽:
+    location: "109,93"
+    emptytip:
+      - "该槽位用于放置剑类型时装"
+    limit:
+      - "skin<->sword"
+  弓槽:
+    location: "132,93"
+    emptytip:
+      - "该槽位用于放置弓类型时装"
+    limit:
+      - "skin<->bow"
+  盾槽:
+    location: "155,93"
+    emptytip:
+      - "该槽位用于放置盾牌类型时装"
+    limit:
+      - "skin<->shield"
+# 是否显示玩家模型    
+model:
+  # 坐标
+  location: "60,108"
+  # 模型大小,E键背包那个就是30
+  scale: 30
+# 额外文本
+string: []
+    
+# 设置玩家槽位的坐标,所有坐标都是以图片左上角为基准点
+player:
+  # i是从0-8每行递增
+  # line1是玩家背包第一行
+  line1:
+    - "8,120"
+    - "8+20*i,120"
+    - "8+20*i,120"
+    - "8+20*i,120"
+    - "8+20*i,120"
+    - "8+20*i,120"
+    - "8+20*i,120"
+    - "8+20*i,120"
+    - "8+20*i,120"
+  line2:
+    - "8+20*i,140"
+    - "8+20*i,140"
+    - "8+20*i,140"
+    - "8+20*i,140"
+    - "8+20*i,140"
+    - "8+20*i,140"
+    - "8+20*i,140"
+    - "8+20*i,140"
+    - "8+20*i,140"
+  line3:
+    - "8+20*i,160"
+    - "8+20*i,160"
+    - "8+20*i,160"
+    - "8+20*i,160"
+    - "8+20*i,160"
+    - "8+20*i,160"
+    - "8+20*i,160"
+    - "8+20*i,160"
+    - "8+20*i,160"
+  # line4是玩家快捷栏那一行
+  line4:
+    - "8+20*i,180"
+    - "8+20*i,180"
+    - "8+20*i,180"
+    - "8+20*i,180"
+    - "8+20*i,180"
+    - "8+20*i,180"
+    - "8+20*i,180"
+    - "8+20*i,180"
+    - "8+20*i,180"

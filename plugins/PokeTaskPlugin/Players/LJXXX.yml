@@ -1,0 +1,26 @@
+每日任务5:
+  Amount: 0
+  Access: 1
+  In: false
+每日任务4:
+  Amount: 0
+  Access: 1
+  In: false
+新手任务一:
+  Amount: 0
+  Access: 1
+  In: true
+每周任务1:
+  Amount: 0
+  Access: 1
+  In: false
+每周任务2:
+  Amount: 1
+  Access: 1
+  In: false
+每周任务4:
+  Amount: 0
+  Access: 1
+  In: false
+reset-day: false
+reset-week: false

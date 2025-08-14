@@ -1,0 +1,36 @@
+Name: LJXXX
+UUID: 5c408705-0984-303a-8b5e-17abee48d805
+Item:
+  套装槽位1:
+    ==: org.bukkit.inventory.ItemStack
+    type: LEATHER
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: §d§l[时装]§e 新年玉藻前（套装）
+      lore:
+      - §7按 §aP §7键打开 §a衣柜
+      internal: H4sIAAAAAAAAAAEoANf/CgAACAAEc2tpbgAb5paw5bm0546J6Je75YmN77yI5aWX6KOF77yJAPRYZIcoAAAA
+    forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+  套装槽位2:
+    ==: org.bukkit.inventory.ItemStack
+    type: LEATHER
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: §d§l[时装]§e 修罗神（套装）
+      lore:
+      - §7按 §aP §7键打开 §a衣柜
+      internal: H4sIAAAAAAAAAAEiAN3/CgAACAAEc2tpbgAV5L+u572X56We77yI5aWX6KOF77yJANEkVAQiAAAA
+    forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==
+  套装槽位3:
+    ==: org.bukkit.inventory.ItemStack
+    type: LEATHER
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: §d§l[时装]§e 海神小舞-套装
+      lore:
+      - §7按 §aP §7键打开 §a衣柜
+      internal: H4sIAAAAAAAAAAEgAN//CgAACAAEc2tpbgAT5rW356We5bCP6IieLeWll+ijhQAlnNPMIAAAAA==
+    forgeCapNBT: H4sIAAAAAAAAAONiYOBikE4uLS7Jz80rSC62yixJzS1OLsosKElNSUksSWRgAAB/ZFwFIwAAAA==

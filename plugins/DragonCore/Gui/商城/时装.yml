@@ -1,0 +1,354 @@
+allowEscClose: false
+Functions:
+  keyPress: "(方法.取当前按下键=='E' || 方法.取当前按下键=='ESCAPE')?{方法.异步执行方法('关闭界面');}:10"
+  open: |-
+    方法.异步执行方法('每秒重新计算绘制起始点和更新变量');
+    
+  关闭界面: |-
+    界面变量.关闭时间=方法.取当前时间;
+    方法.延时(100);
+    方法.关闭界面;
+
+  每秒重新计算绘制起始点和更新变量: |-
+    界面变量.x=(方法.取屏幕宽度-方法.取组件值('背景_texture','width'))/2;
+    界面变量.y=(方法.取屏幕高度-方法.取组件值('背景_texture','height'))/2;
+    方法.更新变量值('vault_eco_balance_fixed');
+    方法.更新变量值('playerpoints_points');
+    方法.更新变量值('localtime_time');
+    方法.更新变量值('pokepapi_ndexfindpercent','vault_prefix','renamecard_name','vault_suffix','combatpower_me','combatpower_玩家排名','xiaosign_today','xiaosign_ex','xiaosign_monthex','xiaosign_weekex','ap_frozen:max','ap_frozen_intensity:max','ap_lightning:max','ap_lightning_damage','ap_sunder_armor:max','ap_see_through:max','ap_break_shield:max','ap_armor:max','ap_defense','ap_pvp_defense','ap_pve_defense','ap_crit_resist:max','ap_vampire_resist:max','ap_reflection:max','ap_reflection_rate:max','ap_dodge:max','ap_shield_block:max','ap_remote_immune:max','ap_health:max','ap_restore','ap_restore_ratio:max','ap_accumulate_addition:max','ap_accumulate_disturb:max','ap_moving:max','ap_exp_addition:max','ap_summon_intensity:max','ap_shoot_speed:max','ap_shoot_spread:max','ap_shoot_through:max','ap_combatpower');
+    方法.延时(1000);
+    方法.异步执行方法('每秒重新计算绘制起始点和更新变量');
+
+背景_texture:
+  x: "界面变量.x-1"
+  y: "界面变量.y-1"
+  alpha: "方法.取界面存活时间/300"
+  width: "500"
+  height: "265"
+  texture: "商城/ui_2.png"
+  actions:
+    preRender: "(界面变量.关闭时间>0) ? {界面变量.y = 界面变量.x+方法.取当前时间-界面变量.关闭时间;}:0;"
+  
+钻石_label:
+  x: "界面变量.x+400"
+  y: "界面变量.y+22"
+  texts: "方法.合并文本('§f',方法.取变量('playerpoints_points'))"
+  alpha: "方法.取界面存活时间/700"
+  tip:
+    - "钻石"
+  scale: 1.2
+充值_texture:
+  x: "界面变量.x+440"
+  y: "界面变量.y+18"
+  width: "15"
+  height: "15"
+  texture: "菜单/cz.png"
+  textureHovered: "菜单/czc.png"
+  actions:
+    click: "方法.关闭界面;方法.执行按键指令('充值')"
+  tip:
+    - "充值"
+
+金币_label:
+  x: "界面变量.x+290"
+  y: "界面变量.y+22"
+  texts: "方法.合并文本('§f',方法.取变量('vault_eco_balance_fixed'))"
+  alpha: "方法.取界面存活时间/700"
+  tip:
+    - "金币"
+  scale: 1.2
+    
+玩家模型_entity:
+  x: "界面变量.x+107"
+  y: "界面变量.y+170"
+  entity: "owner"
+  scale: 1.3
+  alpha: "方法.取界面存活时间/700"
+    
+
+  
+背包格子1-1_slot:
+  x: "界面变量.x+209.5"
+  y: "界面变量.y+135.5"
+  identifier: "container_9"
+  alpha: "方法.取界面存活时间/700"
+背包格子1-2_slot:
+  x: "界面变量.x+239.5"
+  y: "界面变量.y+135.5"
+  identifier: "container_10"
+  alpha: "方法.取界面存活时间/700"
+背包格子1-3_slot:
+  x: "界面变量.x+269.5"
+  y: "界面变量.y+135.5"
+  identifier: "container_11"
+  alpha: "方法.取界面存活时间/700"
+背包格子1-4_slot:
+  x: "界面变量.x+299.5"
+  y: "界面变量.y+135.5"
+  identifier: "container_12"
+  alpha: "方法.取界面存活时间/700"
+背包格子1-5_slot:
+  x: "界面变量.x+329.5"
+  y: "界面变量.y+135.5"
+  identifier: "container_13"
+  alpha: "方法.取界面存活时间/700"
+背包格子1-6_slot:
+  x: "界面变量.x+359.5"
+  y: "界面变量.y+135.5"
+  identifier: "container_14"
+  alpha: "方法.取界面存活时间/700"
+背包格子1-7_slot:
+  x: "界面变量.x+389.5"
+  y: "界面变量.y+135.5"
+  identifier: "container_15"
+  alpha: "方法.取界面存活时间/700"
+背包格子1-8_slot:
+  x: "界面变量.x+419.5"
+  y: "界面变量.y+135.5"
+  identifier: "container_16"
+  alpha: "方法.取界面存活时间/700"
+背包格子1-9_slot:
+  x: "界面变量.x+449.5"
+  y: "界面变量.y+135.5"
+  identifier: "container_17"
+  alpha: "方法.取界面存活时间/700"
+背包格子2-1_slot:
+  x: "界面变量.x+209.5"
+  y: "界面变量.y+160.5"
+  identifier: "container_18"
+  alpha: "方法.取界面存活时间/700"
+背包格子2-2_slot:
+  x: "界面变量.x+239.5"
+  y: "界面变量.y+160.5"
+  identifier: "container_19"
+  alpha: "方法.取界面存活时间/700"
+背包格子2-3_slot:
+  x: "界面变量.x+269.5"
+  y: "界面变量.y+160.5"
+  identifier: "container_20"
+  alpha: "方法.取界面存活时间/700"
+背包格子2-4_slot:
+  x: "界面变量.x+299.5"
+  y: "界面变量.y+160.5"
+  identifier: "container_21"
+  alpha: "方法.取界面存活时间/700"
+背包格子2-5_slot:
+  x: "界面变量.x+329.5"
+  y: "界面变量.y+160.5"
+  identifier: "container_22"
+  alpha: "方法.取界面存活时间/700"
+背包格子2-6_slot:
+  x: "界面变量.x+359.5"
+  y: "界面变量.y+160.5"
+  identifier: "container_23"
+  alpha: "方法.取界面存活时间/700"
+背包格子2-7_slot:
+  x: "界面变量.x+389.5"
+  y: "界面变量.y+160.5"
+  identifier: "container_24"
+  alpha: "方法.取界面存活时间/700"
+背包格子2-8_slot:
+  x: "界面变量.x+419.5"
+  y: "界面变量.y+160.5"
+  identifier: "container_25"
+  alpha: "方法.取界面存活时间/700"
+背包格子2-9_slot:
+  x: "界面变量.x+449.5"
+  y: "界面变量.y+160.5"
+  identifier: "container_26"
+  alpha: "方法.取界面存活时间/700"
+背包格子3-1_slot:
+  x: "界面变量.x+209.5"
+  y: "界面变量.y+185.5"
+  identifier: "container_27"
+  alpha: "方法.取界面存活时间/700"
+背包格子3-2_slot:
+  x: "界面变量.x+239.5"
+  y: "界面变量.y+185.5"
+  identifier: "container_28"
+  alpha: "方法.取界面存活时间/700"
+背包格子3-3_slot:
+  x: "界面变量.x+269.5"
+  y: "界面变量.y+185.5"
+  identifier: "container_29"
+  alpha: "方法.取界面存活时间/700"
+背包格子3-4_slot:
+  x: "界面变量.x+299.5"
+  y: "界面变量.y+185.5"
+  identifier: "container_30"
+  alpha: "方法.取界面存活时间/700"
+背包格子3-5_slot:
+  x: "界面变量.x+329.5"
+  y: "界面变量.y+185.5"
+  identifier: "container_31"
+  alpha: "方法.取界面存活时间/700"
+背包格子3-6_slot:
+  x: "界面变量.x+359.5"
+  y: "界面变量.y+185.5"
+  identifier: "container_32"
+  alpha: "方法.取界面存活时间/700"
+背包格子3-7_slot:
+  x: "界面变量.x+389.5"
+  y: "界面变量.y+185.5"
+  identifier: "container_33"
+  alpha: "方法.取界面存活时间/700"
+背包格子3-8_slot:
+  x: "界面变量.x+419.5"
+  y: "界面变量.y+185.5"
+  identifier: "container_34"
+  alpha: "方法.取界面存活时间/700"
+背包格子3-9_slot:
+  x: "界面变量.x+449.5"
+  y: "界面变量.y+185.5"
+  identifier: "container_35"
+  alpha: "方法.取界面存活时间/700"
+背包格子4-1_slot:
+  x: "界面变量.x+209.5"
+  y: "界面变量.y+215.5"
+  identifier: "container_36"
+  alpha: "方法.取界面存活时间/700"
+背包格子4-2_slot:
+  x: "界面变量.x+239.5"
+  y: "界面变量.y+215.5"
+  identifier: "container_37"
+  alpha: "方法.取界面存活时间/700"
+背包格子4-3_slot:
+  x: "界面变量.x+269.5"
+  y: "界面变量.y+215.5"
+  identifier: "container_38"
+  alpha: "方法.取界面存活时间/700"
+背包格子4-4_slot:
+  x: "界面变量.x+299.5"
+  y: "界面变量.y+215.5"
+  identifier: "container_39"
+  alpha: "方法.取界面存活时间/700"
+背包格子4-5_slot:
+  x: "界面变量.x+329.5"
+  y: "界面变量.y+215.5"
+  identifier: "container_40"
+  alpha: "方法.取界面存活时间/700"
+背包格子4-6_slot:
+  x: "界面变量.x+359.5"
+  y: "界面变量.y+215.5"
+  identifier: "container_41"
+  alpha: "方法.取界面存活时间/700"
+背包格子4-7_slot:
+  x: "界面变量.x+389.5"
+  y: "界面变量.y+215.5"
+  identifier: "container_42"
+  alpha: "方法.取界面存活时间/700"
+背包格子4-8_slot:
+  x: "界面变量.x+419.5"
+  y: "界面变量.y+215.5"
+  identifier: "container_43"
+  alpha: "方法.取界面存活时间/700"
+背包格子4-9_slot:
+  x: "界面变量.x+449.5"
+  y: "界面变量.y+215.5"
+  identifier: "container_44"
+  alpha: "方法.取界面存活时间/700"
+
+
+
+套装槽位1_slot:
+  x: "界面变量.x+29.5"
+  y: "界面变量.y+215.5"
+  alpha: "方法.取界面存活时间/700"
+  identifier: "套装槽位1"
+套装槽位2_slot:
+  x: "界面变量.x+64.5"
+  y: "界面变量.y+215.5"
+  alpha: "方法.取界面存活时间/700"
+  identifier: "套装槽位2"
+套装槽位3_slot:
+  x: "界面变量.x+99.5"
+  y: "界面变量.y+215.5"
+  alpha: "方法.取界面存活时间/700"
+  identifier: "套装槽位3"
+套装槽位4_slot:
+  x: "界面变量.x+134.5"
+  y: "界面变量.y+215.5"
+  alpha: "方法.取界面存活时间/700"
+  identifier: "套装槽位4"
+套装槽位5_slot:
+  x: "界面变量.x+169.5"
+  y: "界面变量.y+215.5"
+  alpha: "方法.取界面存活时间/700"
+  identifier: "套装槽位5"
+  
+头部槽位1_slot:
+  x: "界面变量.x+29.5"
+  y: "界面变量.y+60.5"
+  identifier: "头部槽位1"
+  alpha: "方法.取界面存活时间/700"
+胸部槽位1_slot:
+  x: "界面变量.x+29.5"
+  y: "界面变量.y+95.5"
+  identifier: "胸部槽位1"
+  alpha: "方法.取界面存活时间/700"
+腿部槽位1_slot:
+  x: "界面变量.x+29.5"
+  y: "界面变量.y+130.5"
+  identifier: "腿部槽位1"
+  alpha: "方法.取界面存活时间/700"
+脚部槽位1_slot:
+  x: "界面变量.x+29.5"
+  y: "界面变量.y+165.5"
+  identifier: "脚部槽位1"
+  alpha: "方法.取界面存活时间/700"
+  
+头部槽位2_slot:
+  x: "界面变量.x+169.5"
+  y: "界面变量.y+60.5"
+  identifier: "头部槽位2"
+  alpha: "方法.取界面存活时间/700"
+胸部槽位2_slot:
+  x: "界面变量.x+169.5"
+  y: "界面变量.y+95.5"
+  identifier: "胸部槽位2"
+  alpha: "方法.取界面存活时间/700"
+腿部槽位2_slot:
+  x: "界面变量.x+169.5"
+  y: "界面变量.y+130.5"
+  identifier: "腿部槽位2"
+  alpha: "方法.取界面存活时间/700"
+脚部槽位2_slot:
+  x: "界面变量.x+169.5"
+  y: "界面变量.y+165.5"
+  identifier: "脚部槽位2"
+  alpha: "方法.取界面存活时间/700"
+  
+翅膀槽位1_slot:
+  x: "界面变量.x+239.5"
+  y: "界面变量.y+60.5"
+  identifier: "翅膀槽位1"
+  alpha: "方法.取界面存活时间/700"
+翅膀槽位2_slot:
+  x: "界面变量.x+299.5"
+  y: "界面变量.y+60.5"
+  identifier: "翅膀槽位2"
+  alpha: "方法.取界面存活时间/700"
+翅膀槽位3_slot:
+  x: "界面变量.x+359.5"
+  y: "界面变量.y+60.5"
+  identifier: "翅膀槽位3"
+  alpha: "方法.取界面存活时间/700"
+翅膀槽位4_slot:
+  x: "界面变量.x+419.5"
+  y: "界面变量.y+60.5"
+  identifier: "翅膀槽位4"
+  alpha: "方法.取界面存活时间/700"
+
+
+    
+返回按钮_texture:
+  x: "界面变量.x+15"
+  y: "界面变量.y+12"
+  texture: "商城/fh.png"
+  textureHovered: "商城/fhc.png"
+  width: "25"
+  height: "25"
+  tip:
+    - "&7返回菜单"
+  actions:
+    click_left: "方法.执行按键指令('菜单')"

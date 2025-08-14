@@ -1,0 +1,441 @@
+每轮时间: 20000
+
+公告数: 9
+0: "服务器禁止外挂作弊，如发现将永久封禁，请珍稀游戏帐号！"
+1: "服务器禁止任何形式人民币交易，被骗与服务器无关！"
+2: "如发现BUG请及时反馈管理员，举报有奖励！"
+3: "有任何建议可以反馈管理员！"
+4: "觉得服务器好玩可以推荐小伙伴过来玩，联系管理员可获得奖励哦，祝君游戏愉快！"
+5: "服务器禁止私下交易，请使用市场方式交易，私下交易被骗与服务器无关！"
+6: "合理安排游玩时间，享受健康游戏生活，祝君游戏愉快！"
+7: "锻体岛开放（玩家可以在那里训练精灵的努力值）可通过拳斗市NPC前往"
+8: "玩家认真熟悉星辰大陆地图会大有帮助哦！"
+
+
+match: "精灵信息面板"
+allowEscClose: false
+Functions:
+  keyPress: "(方法.取当前按下键=='E' || 方法.取当前按下键=='ESCAPE')?{方法.异步执行方法('关闭界面');}:10"
+  open: |-
+    方法.异步执行方法('每秒重新计算绘制起始点和更新变量');
+    界面变量.时间=方法.取yaml值('每轮时间');
+    界面变量.公告数=方法.取yaml值('公告数')-1;
+    方法.异步执行方法('xxx')
+  ogg: |-
+    方法.播放声音('菜单/1.ogg');
+    方法.停止全部音乐();
+  xxx: |-
+    界面变量.文本=方法.取yaml值(方法.到整数(界面变量.计数));
+    界面变量.文本宽度 = 方法.取文本宽度(界面变量.文本)*方法.取组件值('公告栏_label','scale')+100;
+    界面变量.开始时间 = 方法.取当前时间;
+    方法.设置组件值('公告栏_label','x','(方法.取当前时间-界面变量.开始时间) * ((方法.取屏幕宽度+界面变量.文本宽度)/界面变量.时间) - 界面变量.文本宽度');
+    方法.延时(界面变量.时间);
+    界面变量.计数=界面变量.计数+1;
+    (界面变量.计数>界面变量.公告数) ? {界面变量.计数=0;}:0;
+    方法.异步执行方法('xxx');
+  关闭界面: |-
+    界面变量.关闭时间=方法.取当前时间;
+    方法.延时(100);
+    方法.关闭界面;
+    
+
+
+  每秒重新计算绘制起始点和更新变量: |-
+    界面变量.x=(方法.取屏幕宽度-方法.取组件值('背景_texture','width'))/2;
+    界面变量.y=(方法.取屏幕高度-方法.取组件值('背景_texture','height'))/2;
+    方法.更新变量值('vault_eco_balance_fixed');
+    方法.更新变量值('playerpoints_points');
+    方法.更新变量值('localtime_time');
+    方法.更新变量值('pokepapi_ndexfindpercent','vault_prefix','renamecard_name','vault_suffix','combatpower_me','combatpower_玩家排名','UserPrefix_prefix','deluxetags_tag','localtime','doomsdayverify_verified_是_不','ap_frozen:max','ap_frozen_intensity:max','ap_lightning:max','ap_lightning_damage','ap_sunder_armor:max','ap_see_through:max','ap_break_shield:max','ap_armor:max','ap_defense','ap_pvp_defense','ap_pve_defense','ap_crit_resist:max','ap_vampire_resist:max','ap_reflection:max','ap_reflection_rate:max','ap_dodge:max','ap_shield_block:max','ap_remote_immune:max','ap_health:max','ap_restore','ap_restore_ratio:max','ap_accumulate_addition:max','ap_accumulate_disturb:max','ap_moving:max','ap_exp_addition:max','ap_summon_intensity:max','ap_shoot_speed:max','ap_shoot_spread:max','ap_shoot_through:max','ap_combatpower');
+    方法.延时(1000);
+    方法.异步执行方法('每秒重新计算绘制起始点和更新变量');
+
+
+头像_label:
+  x: "界面变量.x+25"
+  y: "界面变量.y+40"
+  texts: "方法.合并文本('%deluxetags_tag%'))"
+  alpha: "方法.取界面存活时间/700"
+  scale: 0.65
+背景_texture:
+  x: "界面变量.x-1"
+  y: "界面变量.y-1"
+  width: "500"
+  height: "265"
+  texture: "菜单/1.png"
+  actions:
+    preRender: "(界面变量.关闭时间>0) ? {界面变量.y = 界面变量.x+方法.取当前时间-界面变量.关闭时间;}:0;"
+NPC_texture:
+  x: "界面变量.x+110"
+  y: "界面变量.y+150"
+  alpha: "方法.取界面存活时间/00"
+  width: "95"
+  height: "96.0"
+  texture: "GIF/4.gif"
+  scale: 1.0
+NPC2_texture:
+  x: "界面变量.x+30"
+  y: "界面变量.y+150"
+  alpha: "方法.取界面存活时间/00"
+  width: "95"
+  height: "96.0"
+  texture: "GIF/3.gif"
+  scale: 1.0
+
+头像框_texture:
+  x: "界面变量.x+21.7"
+  y: "界面变量.y+37"
+  alpha: "方法.取界面存活时间/00"
+  width: "55"
+  height: "55"
+  texture: "菜单/0.png"
+  textureHovered: "菜单/0.png"
+  actions:
+    click: "方法.关闭界面;方法.聊天('/tags')"
+  tip:
+    - "点击更换头像"
+
+称号_label:
+  x: "界面变量.x+75"
+  y: "界面变量.y+50"
+  texts: "方法.合并文本('%vault_prefix%'))"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.2
+用户_label:
+  x: "界面变量.x+75"
+  y: "界面变量.y+75"
+  texts: "方法.合并文本('&e玩家 %renamecard_name%'))"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.0
+战力_label:
+  x: "界面变量.x+75"
+  y: "界面变量.y+63"
+  texts: "方法.合并文本('&b战斗力 %combatpower_me%'))"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.0
+1-1_slot:
+  x: "界面变量.x+30"
+  y: "界面变量.y+96"
+  identifier: "container_10"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.2
+  tip:
+    - "&7不显示精灵请重新打开菜单"
+  drawBackground: false
+1-2_slot:
+  x: "界面变量.x+68"
+  y: "界面变量.y+96"
+  identifier: "container_13"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.2
+  tip:
+    - "&7不显示精灵请重新打开菜单"
+  drawBackground: false
+1-3_slot:
+  x: "界面变量.x+105"
+  y: "界面变量.y+96"
+  identifier: "container_16"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.2
+  tip:
+    - "&7不显示精灵请重新打开菜单"
+  drawBackground: false
+1-4_slot:
+  x: "界面变量.x+30"
+  y: "界面变量.y+123"
+  identifier: "container_28"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.2
+  tip:
+    - "&7不显示精灵请重新打开菜单"
+  drawBackground: false
+1-5_slot:
+  x: "界面变量.x+68"
+  y: "界面变量.y+123"
+  identifier: "container_31"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.2
+  tip:
+    - "&7不显示精灵请重新打开菜单"
+  drawBackground: false
+1-6_slot:
+  x: "界面变量.x+105"
+  y: "界面变量.y+123"
+  identifier: "container_34"
+  alpha: "方法.取界面存活时间/700"
+  scale: 1.2
+  tip:
+    - "&7不显示精灵请重新打开菜单"
+  drawBackground: false
+  
+栏:
+  type: texture
+  x: "界面变量.x+26"
+  y: "界面变量.y+213"
+  alpha: "方法.取界面存活时间/00"
+  width: "448"
+  height: "30"
+  texture: "菜单/2.png"
+公告栏_label:
+  x: 0
+  y: "界面变量.y+219"
+  texts: "界面变量.文本"
+  scale: 2
+  limitX: 界面变量.x+27
+  limitY: 栏.y
+  limitWidth: 444
+  limitHeight: 栏.height
+
+    
+
+    
+时间_label:
+  x: "界面变量.x+15"
+  y: "界面变量.y+16"
+  texts: "方法.合并文本('§f',方法.取变量('localtime_time'))"
+  alpha: "方法.取界面存活时间/700"
+
+钻石_label:
+  x: "界面变量.x+400"
+  y: "界面变量.y+22"
+  texts: "方法.合并文本('§f',方法.取变量('playerpoints_points'))"
+  alpha: "方法.取界面存活时间/700"
+  tip:
+    - "钻石"
+  scale: 1.2
+充值_texture:
+  x: "界面变量.x+445"
+  y: "界面变量.y+20"
+  width: "15"
+  height: "15"
+  texture: "菜单/cz.png"
+  textureHovered: "菜单/czc.png"
+  actions:
+    click: "方法.关闭界面;方法.执行按键指令('充值')"
+  tip:
+    - "充值"
+金币_label:
+  x: "界面变量.x+290"
+  y: "界面变量.y+22"
+  texts: "方法.合并文本('§f',方法.取变量('vault_eco_balance_fixed'))"
+  alpha: "方法.取界面存活时间/700"
+  tip:
+    - "金币"
+  scale: 1.2
+    
+退出游戏_texture:
+  x: "界面变量.x+469"
+  y: "界面变量.y+18"
+  width: "18"
+  height: "18"
+  texture: "菜单/t.png"
+  textureHovered: "菜单/tc.png"
+  actions:
+    click: "方法.退出游戏"
+  tip:
+    - "退出游戏"
+设置_texture:
+  x: "界面变量.x+464"
+  y: "界面变量.y+170"
+  width: "20"
+  height: "20"
+  texture: "菜单/x.png"
+  textureHovered: "菜单/xc.png"
+  actions:
+    click: "方法.关闭界面;方法.游戏选项"
+  tip:
+    - "设置"
+邮件_texture:
+  x: "界面变量.x+461"
+  y: "界面变量.y+75"
+  width: "25"
+  height: "20"
+  texture: "菜单/i.png"
+  textureHovered: "菜单/ic.png"
+  actions:
+    click: "方法.关闭界面;方法.聊天('/mail open')"
+  tip:
+    - "邮件"
+好友_texture:
+  x: "界面变量.x+463"
+  y: "界面变量.y+120"
+  width: "20"
+  height: "20"
+  texture: "菜单/h.png"
+  textureHovered: "菜单/hc.png"
+  actions:
+    click: "方法.关闭界面;方法.聊天('/Friends')"
+  tip:
+    - "好友"
+    
+
+    
+上一页_texture:
+  x: "界面变量.x+323"
+  y: "界面变量.y+200"
+  width: "15"
+  height: "15"
+  texture: "菜单/17.png"
+  textureHovered: "菜单/17c.png"
+  tip:
+    - "上一页"
+    
+下一页_texture:
+  x: "界面变量.x+350"
+  y: "界面变量.y+200"
+  width: "15"
+  height: "15"
+  texture: "菜单/18.png"
+  textureHovered: "菜单/18c.png"
+  actions:
+    click: "方法.关闭界面;方法.打开GUI('菜单2')"
+  tip:
+    - "下一页"
+    
+商店_texture:
+  x: "界面变量.x+249"
+  y: "界面变量.y+60"
+  width: "40"
+  height: "40"
+  texture: "菜单/3.png"
+  textureHovered: "菜单/3c.png"
+  actions:
+    click: "方法.关闭界面;方法.执行按键指令('时装1')"
+    enter: "方法.播放声音('菜单/2.ogg')"
+  tip:
+    - "&b&l商店"
+传送_texture:
+  x: "界面变量.x+298"
+  y: "界面变量.y+60"
+  width: "40"
+  height: "40"
+  texture: "菜单/4.png"
+  textureHovered: "菜单/4c.png"
+  actions:
+    click: "方法.关闭界面;方法.执行按键指令('地图')"
+    enter: "方法.播放声音('菜单/2.ogg')"
+  tip:
+    - "&b&l传送"
+排位_texture:
+  x: "界面变量.x+350"
+  y: "界面变量.y+60"
+  width: "40"
+  height: "40"
+  texture: "菜单/5.png"
+  textureHovered: "菜单/5c.png"
+  actions:
+    click: "方法.关闭界面;方法.执行按键指令('排位菜单')"
+    enter: "方法.播放声音('菜单/2.ogg')"
+  tip:
+    - "&b&l排位"
+交易行_texture:
+  x: "界面变量.x+403"
+  y: "界面变量.y+60"
+  width: "40"
+  height: "40"
+  texture: "菜单/6.png"
+  textureHovered: "菜单/6c.png"
+  actions:
+    click: "方法.关闭界面;方法.聊天('/ah')"
+    enter: "方法.播放声音('菜单/2.ogg')"
+  tip:
+    - "&b&l交易行"
+签到_texture:
+  x: "界面变量.x+249"
+  y: "界面变量.y+109"
+  width: "40"
+  height: "40"
+  texture: "菜单/7.png"
+  textureHovered: "菜单/7c.png"
+  actions:
+    click: "方法.关闭界面;方法.执行按键指令('签到')"
+    enter: "方法.播放声音('菜单/2.ogg')"
+  tip:
+    - "&b&l签到"
+战令_texture:
+  x: "界面变量.x+298"
+  y: "界面变量.y+109"
+  width: "40"
+  height: "40"
+  texture: "菜单/10.png"
+  textureHovered: "菜单/10c.png"
+  actions:
+    click: "方法.关闭界面;方法.聊天('/txz open')"
+    enter: "方法.播放声音('菜单/2.ogg')"
+  tip:
+    - "&b&l战令"
+公会_texture:
+  x: "界面变量.x+350"
+  y: "界面变量.y+109"
+  width: "40"
+  height: "40"
+  texture: "菜单/9.png"
+  textureHovered: "菜单/9c.png"
+  actions:
+    click: "方法.关闭界面;方法.执行按键指令('公会')"
+    enter: "方法.播放声音('菜单/2.ogg')"
+  tip:
+    - "&b&l公会"
+排行榜_texture:
+  x: "界面变量.x+403"
+  y: "界面变量.y+109"
+  width: "40"
+  height: "40"
+  texture: "菜单/8.png"
+  textureHovered: "菜单/8c.png"
+  actions:
+    click: "方法.关闭界面;方法.执行按键指令('排行榜')"
+    enter: "方法.播放声音('菜单/2.ogg')"
+  tip:
+    - "&b&l排行榜"
+治疗_texture:
+  x: "界面变量.x+298"
+  y: "界面变量.y+159"
+  width: "40"
+  height: "40"
+  texture: "菜单/11.png"
+  textureHovered: "菜单/11c.png"
+  actions:
+    click: "方法.关闭界面;方法.执行按键指令('功能菜单')"
+    enter: "方法.播放声音('菜单/2.ogg')"
+  tip:
+    - "&b&l功能菜单"
+会员_texture:
+  x: "界面变量.x+249"
+  y: "界面变量.y+159"
+  width: "40"
+  height: "40"
+  texture: "菜单/15.png"
+  textureHovered: "菜单/15c.png"
+  actions:
+    click: "方法.关闭界面;方法.打开GUI('充值系统/充值2')"
+    enter: "方法.播放声音('菜单/2.ogg')"
+  tip:
+    - "&b&l会员中心"
+音乐_texture:
+  x: "界面变量.x+350"
+  y: "界面变量.y+159"
+  width: "40"
+  height: "40"
+  texture: "菜单/12.png"
+  textureHovered: "菜单/12c.png"
+  actions:
+    click: "方法.关闭界面;方法.执行按键指令('音乐')"
+    enter: "方法.播放声音('菜单/2.ogg')"
+  tip:
+    - "&b&l音乐"
+衣柜_texture:
+  x: "界面变量.x+403"
+  y: "界面变量.y+159"
+  width: "40"
+  height: "40"
+  texture: "菜单/14.png"
+  textureHovered: "菜单/14c.png"
+  actions:
+    click: "方法.关闭界面;方法.打开GUI('商城/时装')"
+    enter: "方法.播放声音('菜单/2.ogg')"
+  tip:
+    - "&b&l时装"
+
+
+    

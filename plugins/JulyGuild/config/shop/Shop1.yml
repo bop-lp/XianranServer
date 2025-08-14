@@ -1,0 +1,210 @@
+name: Shop1
+title: '公会商店'
+row: 6
+other_items:
+  glass:
+    indexes: '47-49,51-53'
+    icon:
+      material: STAINED_GLASS_PANE
+      display_name: ''
+      lores:
+        - '&cby July_ss'
+simple_confirm_gui: &simple_confirm_gui
+  row: 3
+  title: '&c&l确认支付'
+  items:
+    confirm:
+      index: 14
+      icon:
+        material: NETHER_STAR
+        display_name: '&a确认'
+        lores:
+          - ' &e支付公会币: {price}'
+    cancel:
+      index: 27
+      icon:
+        material: ARROW
+        display_name: '&c返回'
+items:
+  '1':
+    index: 11
+    icon:
+      material: GRASS
+      display_name: '&f设置公会主城'
+      lores:
+        - ' &f花费公会币: {price}'
+        - ' &f位置为你现在所在的位置'
+    reward_type: GUILD_SET_SPAWN
+    sell:
+      price: 1000
+      success_message: '&f设置公会主城成功, 花费公会币: &ex{price}&f.'
+      ConfirmGUI: *simple_confirm_gui
+  '2':
+    unavailable:
+      index: 12
+      reward_type: GUILD_UPGRADE
+      icon:
+        material: EXP_BOTTLE
+        display_name: '&f公会升级'
+        lores:
+          - ' &c无法继续升级'
+    available:
+      index: 12
+      icon:
+        material: EXP_BOTTLE
+        display_name: '&f公会升级'
+        lores:
+          - ' &f花费公会币: {price}'
+          - ' &f公会人数: {old} -> {new}'
+    reward_type: GUILD_UPGRADE
+    sell:
+      price: 1000
+      success_message: '&f升级公会人数成功, 最大人数: {old} -> {new}, 花费公会币: x{price}.'
+      ConfirmGUI: *simple_confirm_gui
+  '3':
+    index: 13
+    icon:
+      material: FEATHER
+      display_name: '&f全员集结令'
+      lores:
+        - ' &f请求所有在线成员传送到你所在的位置'
+    reward_type: GUILD_TP_ALL
+    sell:
+      price: 1000
+      success_message: '&f发出全员集结令成功, 花费公会币: &ex{price}&f, 人数: x{count}.'
+      ConfirmGUI: *simple_confirm_gui
+  '4':
+    index: 20
+    icon:
+      material: GOLD_INGOT
+      display_name: ' &f购买金锭图标'
+      lores:
+        - ' &f花费公会币: {price}'
+    reward_type: GUILD_ICON
+    sell:
+      price: 1000
+      success_message: '&f购买公会图标 {display_name} &f成功, 花费公会币: x{price}.'
+      ConfirmGUI: *simple_confirm_gui
+      guild_icon:
+        material: GOLD_INGOT
+        display_name: '&e金锭'
+  '5':
+    index: 21
+    icon:
+      material: DIAMOND
+      display_name: ' &f购买钻石图标'
+      lores:
+        - ' &f花费公会币: {price}'
+    reward_type: GUILD_ICON
+    sell:
+      price: 1000
+      success_message: '&f购买公会图标 {display_name} &f成功, 花费公会币: x{price}.'
+      ConfirmGUI: *simple_confirm_gui
+      guild_icon:
+        material: DIAMOND
+        display_name: '&b钻石'
+  '6':
+    index: 22
+    icon:
+      material: TNT
+      display_name: ' &f购买TNT图标'
+      lores:
+        - ' &f花费公会币: {price}'
+    reward_type: GUILD_ICON
+    sell:
+      price: 1000
+      success_message: '&f购买公会图标 {display_name} &f成功, 花费公会币: x{price}.'
+      ConfirmGUI: *simple_confirm_gui
+      guild_icon:
+        material: TNT
+        display_name: '&bTNT'
+  '7':
+    index: 23
+    icon:
+      material: SKULL_ITEM
+      durability: 5
+      display_name: ' &f购买龙头图标'
+      lores:
+        - ' &f花费公会币: {price}'
+    reward_type: GUILD_ICON
+    sell:
+      price: 1000
+      success_message: '&f购买公会图标 {display_name} &f成功, 花费公会币: x{price}.'
+      ConfirmGUI: *simple_confirm_gui
+      guild_icon:
+        material: SKULL_ITEM
+        durability: 5
+        display_name: '&b龙头'
+  '8':
+    index: 24
+    icon:
+      material: PIXELMON_MASTER_BALL
+      durability: 0
+      display_name: ' &f购买大师球图标'
+      lores:
+        - ' &f花费公会币: {price}'
+    reward_type: GUILD_ICON
+    sell:
+      price: 1000
+      success_message: '&f购买公会图标 {display_name} &f成功, 花费公会币: x{price}.'
+      ConfirmGUI: *simple_confirm_gui
+      guild_icon:
+        material: PIXELMON_MASTER_BALL
+        durability: 0
+        display_name: '&b大师球'
+  '9':
+    index: 25
+    icon:
+      material: PIXELMON_TIMESPACE_ALTAR
+      durability: 0
+      display_name: ' &f购买时空祭坛图标'
+      lores:
+        - ' &f花费公会币: {price}'
+    reward_type: GUILD_ICON
+    sell:
+      price: 1000
+      success_message: '&f购买公会图标 {display_name} &f成功, 花费公会币: x{price}.'
+      ConfirmGUI: *simple_confirm_gui
+      guild_icon:
+        material: PIXELMON_TIMESPACE_ALTAR
+        durability: 0
+        display_name: '&b时空祭坛'
+  '10':
+    index: 26
+    icon:
+      material: PIXELMON_PLATEHOLDER
+      durability: 0
+      display_name: ' &f购买初始圣杯图标'
+      lores:
+        - ' &f花费公会币: {price}'
+    reward_type: GUILD_ICON
+    sell:
+      price: 1000
+      success_message: '&f购买公会图标 {display_name} &f成功, 花费公会币: x{price}.'
+      ConfirmGUI: *simple_confirm_gui
+      guild_icon:
+        material: PIXELMON_PLATEHOLDER
+        durability: 0
+        display_name: '&b初始圣杯'
+  '49':
+    index: 50
+    icon:
+      material: ARROW
+      display_name: '&c返回'
+    reward_type: BACK
+  '54':
+    index: 54
+    reward_type: NONE
+    icon:
+      material: BOOK
+      display_name: '&f下一页'
+      lores:
+        - ' &f无'
+  '46':
+    index: 46
+    reward_type: NONE
+    icon:
+      material: BOOK
+      display_name: '&f上一页'
+      lores:
+        - ' &f无'

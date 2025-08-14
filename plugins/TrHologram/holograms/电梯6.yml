@@ -1,0 +1,9 @@
+viewDistance: '30'
+viewCondition: 'null'
+location: spawn,143.961,107.7,240.3
+contents:
+- '&a3楼'
+- '&m               '
+- '&c跳跃键上升'
+- '&c下蹲键下降'
+- '&m               '

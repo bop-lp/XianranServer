@@ -1,0 +1,6 @@
+viewDistance: '30'
+viewCondition: 'null'
+location: spawn,116.473,70.7,287.459
+contents:
+- '&a金币超过100万请存入银行'
+- '&a金币存入银行后每小时会获得0.03%的利息'

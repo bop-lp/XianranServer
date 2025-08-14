@@ -1,0 +1,113 @@
+# 该名称随意
+贴图1:
+  # 当物品的 lore 或 name 或 某个nbt【包含】测试材质  -> 就会显示为xxx材质
+  match: "测试材质1"
+  # 贴图材质均需要放置在DragonCore/icon/文件夹内
+  texture: "amethyst_flail.png"
+  # 放大1倍（默认是1倍）
+  scale: 2
+  # 手持物品时，物品将处于屏幕正中间
+  center: true
+  # 调整手持模式，武器之类等图标需要打开该选项才行
+  held: true
+  # 指定物品ID为167,并且匹配match的物品才会修改贴图
+  #type: 167
+1:
+  match: "廛"
+  texture: "头像1.png"
+2:
+  match: "廜"
+  texture: "头像2.png"
+3:
+  match: "廞"
+  texture: "头像3.png"
+4:
+  match: "廤"
+  texture: "头像4.png"
+5:
+  match: "廥"
+  texture: "头像5.png"
+6:
+  match: "廭"
+  texture: "头像6.png"
+7:
+  match: "韎"
+  texture: "头像7.png"
+8:
+  match: "齵"
+  texture: "头像8.png"
+9:
+  match: "灄"
+  texture: "头像9.png"
+10:
+  match: "奰"
+  texture: "头像10.png"
+11:
+  match: "&c返回"
+  texture: "菜单/fh.png"
+13:
+  match: "&2下一页"
+  texture: "菜单/n1.png"
+14:
+  match: "&2上一页"
+  texture: "菜单/a1.png"
+21:
+  match: "&b技能回忆石"
+  texture: "0.png"
+22:
+  match: "&e神唤石"
+  texture: "1.png"
+23:
+  match: "&3召唤石"
+  texture: "2.png"
+24:
+  match: "&e万幻Z晶石"
+  texture: "7.png"
+25:
+  match: "&e万幻Mega进化石"
+  texture: "8.png"
+26:
+  match: "&b道具夺宝"
+  texture: "13.png"
+27:
+  match: "&b精灵召唤"
+  texture: "14.png"
+28:
+  match: "&b神兽召唤"
+  texture: "15.png"
+29:
+  match: "&b夺宝卷"
+  texture: "item8.png"
+30:
+  match: "&e神器兑换卷"
+  texture: "6db.png"
+31:
+  match: "&dVIP星尘时装兑换卷"
+  texture: "9.png"
+32:
+  match: "&eVIP星空时装兑换卷"
+  texture: "10.png"
+33:
+  match: "&eVIP星河时装兑换卷"
+  texture: "11.png"
+34:
+  match: "&c改名卡"
+  texture: "12.png"
+43:
+  match: "&e圣诞贺卡"
+  texture: "16.png"
+  type: 339
+44:
+  match: "&e圣诞铃铛"
+  texture: "17png"
+  type: 339
+45:
+  match: "&e圣诞袜子"
+  texture: "18.png"
+  type: 339
+46:
+  match: "&e2024新年卷"
+  texture: "20.png"
+47:
+  match: "&e2024新年币"
+  texture: "21.png"

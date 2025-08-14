@@ -1,0 +1,13 @@
+--- SHA-1 ---
+ef4c1db5b460552d687bbf4f862913bda740a392
+--- SHA-1 ---
+
+com.xbaimiao.taboolib.deathpenalty.DeathPenalty
+com.xbaimiao.taboolib.deathpenalty.Event
+com.xbaimiao.taboolib.deathpenalty.Penalty
+com.xbaimiao.taboolib.deathpenalty.boot.Plugin
+com.xbaimiao.taboolib.deathpenalty.boot.PluginBoot
+com.xbaimiao.taboolib.deathpenalty.boot.PluginHandle
+com.xbaimiao.taboolib.deathpenalty.boot.PluginLocale
+com.xbaimiao.taboolib.deathpenalty.boot.util.ILoader
+com.xbaimiao.taboolib.deathpenalty.boot.util.IO

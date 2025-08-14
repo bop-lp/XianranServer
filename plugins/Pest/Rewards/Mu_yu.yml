@@ -1,0 +1,20 @@
+UID24:
+  commands:
+  - eco give %player% 2000
+  use: false
+  GetTime: 1641009780352
+  UseTime: 0
+UID38:
+  commands:
+  - pokegive %player% Volcarona s
+  - give %player% 4875 3
+  - eco give %player% 20000
+  use: false
+  GetTime: 1643688180140
+  UseTime: 0
+UID17:
+  commands:
+  - eco give %player% 2000
+  use: false
+  GetTime: 1639540980717
+  UseTime: 0

@@ -1,0 +1,14 @@
+# This is the WBAF config file, do not change version id.
+version: 1
+enable-auto-fill: true
+padding-distance: 208
+enabled-worlds:
+- world
+- spawn
+- DIM1
+- DIM-1
+- Plotsquard
+- DIM72
+server-start-delay: 180
+player-quit-delay: 600
+fill-speed: 20

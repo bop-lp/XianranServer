@@ -1,0 +1,5 @@
+name: 捕虫大赛button
+text: 打开
+commands:
+- op:pest join
+permission: ''

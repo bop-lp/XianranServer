@@ -1,0 +1,91 @@
+interactHud: true
+Functions:
+  # 通过判断按键，异步执行下面的这个【延时关闭界面】，它会延时100毫秒后才关闭，延时的这段时间是用来做背包的关闭动画的
+  # 判断的格式是  (条件)?{达成执行;}:{否则执行;};  如果没有否则执行  可以用0代替 写成 (条件)?{达成执行;}:0;
+  # || 是或的意思，也就是说当 当前的按键为 E或ESC,就关闭界面   && 则是且的意思
+  keyPress: "(方法.取当前按下键=='ESCAPE')?{方法.关闭界面;}:0"
+  open: "方法.异步执行方法('每秒更新变量')"
+  # 由于功能完全是在客户端实现的，所以客户端并不能直接知道变量的值，我们需要通过【方法.更新变量值】来向服务端同步变量值到客户端内
+  # 文本内容需要用 ''包裹,不然mod无法识别这条公式
+  每秒更新变量: |-
+    方法.更新变量值('server_online');
+    方法.延时(1000);
+    方法.异步执行方法('每秒更新变量');
+
+
+
+
+主界面_texture:
+  x: "(w-背包背景_texture.width)/4.1"
+  y: "(h-背包背景_texture.height)/10"
+  # x: "(w-背包背景_texture.width)/2-314/4"
+  # y: "(h-背包背景_texture.height)/3"
+  alpha: "方法.取界面存活时间/700"
+  width: "210"
+  height: "200"
+  # width: "314/2"
+  # height: "378/2"
+  texture: "https://image.lolimi.cn/2025/08/13/689c6c077e55a.png" 
+
+红包金额文本框_textbox:
+  x: "主界面_texture.x+83"
+  y: "主界面_texture.y+66"
+  height: 10
+  width: 50
+  drawBackground: false
+  scale: 1
+  text: "§7红包金额"
+  length: 8
+  actions:
+     click: 
+        方法.设置组件值('红包金额文本框_textbox','text','');
+
+红包个数文本框_textbox:
+  x: "主界面_texture.x+83"
+  y: "主界面_texture.y+99"
+  height: 10
+  width: 50
+  drawBackground: false
+  scale: 1
+  text: "§7发送个数"
+  length: 6
+  actions:
+     click: 
+        方法.设置组件值('红包个数文本框_textbox','text','');
+
+口令文本框_textbox:
+  x: "主界面_texture.x+83"
+  y: "主界面_texture.y+132"
+  height: 10
+  width: 50
+  drawBackground: false
+  scale: 1
+  text: "§7红包口令"
+  length: 8
+  actions:
+     click: 
+        方法.设置组件值('口令文本框_textbox','text','');
+
+塞钱按钮_texture:
+  x: "(w-背包背景_texture.width)/2-31"
+  y: "(h-背包背景_texture.height)/8"
+  alpha: "方法.取界面存活时间/700"
+  width: "40"
+  height: "40"
+  scale: 1.1
+  texture: "https://image.lolimi.cn/2025/08/13/689c66a13e4a8.png"
+  # textureHovered: "http://www.s17mc.com/pixelmon8/FontConfig/ui2c.png"
+  actions:
+    click: 
+      方法.聊天(方法.合并文本('/fhb ',方法.取组件值('红包金额文本框_textbox','text'),' ',方法.取组件值('红包个数文本框_textbox','text'),' ',方法.取组件值('口令文本框_textbox','text')));
+      方法.关闭界面();
+    enter: "方法.播放声音"
+
+
+  tip:
+    - "&3红包金额最低为&21000&f金币&3，最大为&210w&f金币"
+    - "&3红包口令不允许出现粗口等字眼，口令长度最大值为&24"
+    - 方法.合并文本('&3红包个数最低为&21&3个，最高为&2',方法.取变量('server_online'),'&3个&7(服务器目前在线人数)')
+    - "&e"
+    - "                 &c确定设置无误"
+    - "                 &c点击发送红包"

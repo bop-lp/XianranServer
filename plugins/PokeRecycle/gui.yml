@@ -1,0 +1,19 @@
+# 界面标题
+title: "&8回收面板"
+# 精灵所在位置
+pokemon-item:
+  slot: 10,13,16,28,31,34
+  name: "&b%pokemon%"
+  lore:
+    - "%price% 金币"
+    - "&f点我开始回收."
+# 界面大小
+size: 45
+# 自定义物品
+items:
+  pane:
+    type: STAINED_GLASS_PANE
+    data: 15
+    name: "&f"
+    lore: []
+    slot: 0-9,11,12,14,15,17-27,29,30,32,33,35-44

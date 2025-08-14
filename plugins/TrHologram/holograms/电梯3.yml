@@ -1,0 +1,9 @@
+viewDistance: '30'
+viewCondition: 'null'
+location: spawn,65.592,91.7,206.354
+contents:
+- '&a电梯'
+- '&m               '
+- '&c跳跃键上升'
+- '&c下蹲键下降'
+- '&m               '

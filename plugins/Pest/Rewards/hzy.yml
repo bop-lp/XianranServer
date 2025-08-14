@@ -1,0 +1,6 @@
+UID5:
+  commands:
+  - eco give %player% 2000
+  use: false
+  GetTime: 1638331380135
+  UseTime: 0

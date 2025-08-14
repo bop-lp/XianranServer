@@ -1,0 +1,32 @@
+Commands:
+  reload: '&b&l[月卡系统] &a➠ &f/mc reload 重载插件'
+  give: '&b&l[月卡系统] &a➠ &f/mc give <玩家> <月卡种类> <天数> 给予玩家指定期限的月卡' #如/mc give player 黄金月卡 30
+
+Messages:
+  give: '&b&l[月卡系统] &a➠ &f天数给予成功！'
+  reload: '&b&l[月卡系统] &a➠ &f插件重载成功'
+
+#每日什么时候重置 重置时请保证服务器开着
+times: "5:00:00"
+
+#第一行主标题
+JoinMessage: '&c&l尊贵的%Cards%用户 已发放今日奖励'
+#副标题
+daysMessage: '&b&l您的月卡天数还剩%days%'
+
+Settings:
+  #是否开启月卡天数根据现实时间减少？ 否的话则为当玩家上线天数才会减少
+  cost: true
+  #通知消息显示几秒？
+  s: 3
+
+#根据不同月卡的种类发放不同奖励
+Cards:
+  黄金周卡:
+    - 'p give %player% 800'
+    - 'give %player% 4595 2'
+    - 'lucky give %player% lucky1 1'
+  钻石月卡:
+    - 'p give %player% 500'
+    - 'give %player% 4594 2'
+    - 'lucky give %player% lucky1 2'

@@ -1,0 +1,6439 @@
+customtextures:
+  abyss:
+    customname: §b星辰
+    item: 'mewtwo:0'
+    pokes:
+      naganadel:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:四颚针龙
+      palkia:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:帕路奇亚
+      suicune:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:水君
+      togekiss:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:波克基斯
+      wailord:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:吼鲸王
+  alluring:
+    customname: §c情人节
+    item: 'mewtwo:0'
+    pokes:
+      beautifly:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:狩猎凤蝶
+      cascoon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:盾甲茧
+      dustox:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:毒粉蝶
+      falinks:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:列阵兵
+      floette:
+        pokespec: ''
+        shop: vault:0:vault:0:3:花叶蒂
+      gastrodon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:1:海兔兽
+      goodra:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:黏美龙
+      goomy:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:黏黏宝
+      greninja:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:甲贺忍蛙
+      hatterene:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:布莉姆温
+      ho-oh:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:凤王
+      jirachi:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:基拉祈
+      kecleon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:变隐龙
+      lugia:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:洛奇亚
+      magearna:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:玛机雅娜
+      marshadow:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:玛夏多
+      meloetta:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:美洛耶塔
+      nidoqueen:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:尼多后
+      pikachu:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:皮卡丘
+      raichu:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:雷丘
+      primarina:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:西狮海壬
+      roselia:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:毒蔷薇
+      roserade:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:罗丝雷朵
+      shellos:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:1:无壳海兔
+      silcoon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:甲壳茧
+      sliggoo:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:黏美儿
+      spinda:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:晃晃斑
+      teddiursa:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:熊宝宝
+      tsareena:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:甜冷美后
+      ursaring:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:圈圈熊
+      wurmple:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:刺尾虫
+  angelic:
+    customname: §b胜利荣誉
+    item: 'mewtwo:0'
+    pokes:
+      absol:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:阿勃梭鲁
+      aerodactyl:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:化石翼龙
+      druddigon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:赤面龙
+      gabite:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:尖牙陆鲨
+      gallade:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:艾路雷朵
+      garchomp:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:烈咬陆鲨
+      gardevoir:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:沙奈朵
+      gible:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:圆陆鲨
+      glaceon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:冰伊布
+      gyarados:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:暴鲤龙
+      jirachi:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:基拉祈
+      lapras:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:拉普拉斯
+      larvitar:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:幼基拉斯
+      metagross:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:巨金怪
+      pupitar:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:沙基拉斯
+      tyranitar:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:班基拉斯
+  animalistic:
+    customname: §a史前生物
+    item: 'mewtwo:0'
+    pokes:
+      aipom:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:长尾怪手
+      ambipom:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:双尾怪手
+      ariados:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:阿利多斯
+      carracosta:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:肋骨海龟
+      dragalge:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:毒藻龙
+      kyogre:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:盖欧卡
+      luvdisc:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:爱心鱼
+      persian:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:猫老大
+      pyukumuku:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:拳海参
+      sharpedo:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:巨牙鲨
+      staraptor:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:姆克鹰
+      staravia:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:姆克鸟
+      starly:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:姆克儿
+      tauros:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:肯泰罗
+      tirtouga:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:原盖海龟
+      toxicroak:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:毒骷蛙
+  anubis:
+    customname: §e法老王
+    item: 'mewtwo:0'
+    pokes:
+      arbok:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:阿柏怪
+      arctozolt:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雷鸟海兽
+      cofagrigus:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:死神棺
+      dusknoir:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:黑夜魔灵
+      eternatus:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:无极汰那
+      glaceon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:冰伊布
+      glameow:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:魅力喵
+      heracross:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:赫拉克罗斯
+      houndoom:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:黑鲁加
+      ledian:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:安瓢虫
+      ledyba:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:芭瓢虫
+      lucario:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:路卡利欧
+      luxray:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:1:伦琴猫
+      mewtwo:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:超梦
+      omanyte:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:菊石兽
+      omastar:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:多刺菊石兽
+      pinsir:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:凯罗斯
+      polteageist:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:怖思壶
+      purugly:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:东施喵
+      scizor:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:巨钳螳螂
+      sinistea:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:来悲茶
+      starmie:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:宝石海星
+      tapubulu:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:卡璞·哞哞
+      tapufini:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:卡璞·鳍鳍
+      tapukoko:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:卡璞·鸣鸣
+      tapulele:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:卡璞·蝶蝶
+  arctic:
+    customname: §b极冻冰原
+    item: 'mewtwo:0'
+    pokes:
+      aerodactyl:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:化石翼龙
+      arcanine:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:风速狗
+      archeops:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:始祖大鸟
+      beedrill:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:大针蜂
+      butterfree:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:巴大蝶
+      camerupt:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:喷火驼
+      celebi:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:时拉比
+      chandelure:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:水晶灯火灵
+      cloyster:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:刺甲贝
+      coalossal:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:巨炭山
+      cresselia:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:克雷色利亚
+      diancie:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:蒂安希
+      dragonite:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:快龙
+      espeon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:太阳伊布
+      ferrothorn:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:坚果哑铃
+      galvantula:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:电蜘蛛
+      garchomp:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:烈咬陆鲨
+      golem:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:隆隆岩
+      greninja:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:甲贺忍蛙
+      heatran:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:席多蓝恩
+      ho-oh:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:凤王
+      incineroar:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:炽焰咆哮虎
+      kartana:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:纸御剑
+      lapras:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:拉普拉斯
+      lycanroc:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:鬃岩狼人
+      mamoswine:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:象牙猪
+      mightyena:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:大狼犬
+      moltres:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:火焰鸟
+      noctowl:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:猫头夜鹰
+      oricorio:
+        pokespec: ''
+        shop: vault:0:vault:0:2:花舞鸟
+      rapidash:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:烈焰马
+      rhyperior:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:超甲狂犀
+      snorlax:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:卡比兽
+      staraptor:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:姆克鹰
+      stonjourner:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:巨石丁
+      suicune:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:水君
+      tyranitar:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:班基拉斯
+      ursaring:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:圈圈熊
+      weavile:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:玛狃拉
+      zoroark:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:索罗亚克
+  athletic:
+    customname: §a足球之星
+    item: 'mewtwo:0'
+    pokes:
+      golem:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:隆隆岩
+      lopunny:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:长耳兔
+      zangoose:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:猫鼬斩
+  autumn:
+    customname: §6丰收之子
+    item: 'mewtwo:0'
+    pokes:
+      aegislash:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:坚盾剑怪
+      altaria:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:七夕青鸟
+      appletun:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:丰蜜龙
+      applin:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:啃果虫
+      bulbasaur:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:妙蛙种子
+      burmy:
+        pokespec: ''
+        shop: vault:0:vault:0:2:结草儿
+      celebi:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:时拉比
+      coalossal:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:巨炭山
+      flapple:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:苹裹龙
+      frosmoth:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雪绒蛾
+      gogoat:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:坐骑山羊
+      ivysaur:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:妙蛙草
+      leafeon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:叶伊布
+      luxray:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:1:伦琴猫
+      meganium:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:大竺葵
+      mothim:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:绅士蛾
+      regigigas:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雷吉奇卡斯
+      rillaboom:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:轰擂金刚猩
+      roserade:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:罗丝雷朵
+      serperior:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:君主蛇
+      shaymin:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:谢米
+      shiftry:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:狡猾天狗
+      tapufini:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:卡璞·鳍鳍
+      torterra:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:土台龟
+      tropius:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:热带龙
+      typhlosion:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:火暴兽
+      unfezant:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:高傲雉鸡
+      venusaur:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:妙蛙花
+      victreebel:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:大食花
+      volcarona:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:火神蛾
+      wormadam:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:1:结草贵妇
+      xerneas:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:哲尔尼亚斯
+      zarude:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:萨戮德
+  carnival:
+    customname: §e狂欢日
+    item: 'mewtwo:0'
+    pokes:
+      blacephalon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:砰头小丑
+      clefable:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:皮可西
+      conkeldurr:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:修建老匠
+      drifblim:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:随风球
+      drifloon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:飘飘球
+      dugtrio:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:三地鼠
+      mrmime:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:魔墙人偶
+      raichu:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:雷丘
+      togedemaru:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:托戈德玛尔
+  charged:
+    customname: §b雷霆机械
+    item: 'mewtwo:0'
+    pokes:
+      arctozolt:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雷鸟海兽
+      electivire:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:电击魔兽
+      haxorus:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:双斧战龙
+      luxray:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:1:伦琴猫
+      melmetal:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:美录梅塔
+      pachirisu:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:帕奇利兹
+      raikou:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雷公
+      slowking:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:呆呆王
+      stantler:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:惊角鹿
+      typhlosion:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:火暴兽
+      vigoroth:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:过动猿
+      volcarona:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:火神蛾
+      zapdos:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:闪电鸟
+      zekrom:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:捷克罗姆
+      zeraora:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:捷拉奥拉
+  christmas:
+    customname: §b圣诞节
+    item: 'mewtwo:0'
+    pokes:
+      abomasnow:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:暴雪王
+      arceus:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:阿尔宙斯
+      azumarill:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:玛力露丽
+      bastiodon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:护城龙
+      beedrill:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:大针蜂
+      boltund:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:逐电犬
+      cacturne:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:梦歌仙人掌
+      celesteela:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:铁火辉夜
+      cryogonal:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:几何雪花
+      darkrai:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:达克莱伊
+      ditto:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:百变怪
+      druddigon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:赤面龙
+      flareon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:火伊布
+      giratina:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:骑拉帝纳
+      gogoat:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:坐骑山羊
+      haxorus:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:双斧战龙
+      kartana:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:纸御剑
+      kirlia:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:奇鲁莉安
+      landorus:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:土地云
+      lilligant:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:裙儿小姐
+      marshadow:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:玛夏多
+      meloetta:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:美洛耶塔
+      misdreavus:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:梦妖
+      mismagius:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:梦妖魔
+      noctowl:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:猫头夜鹰
+      noivern:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:音波龙
+      regigigas:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雷吉奇卡斯
+      shuckle:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:壶壶
+      sinistea:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:1:来悲茶
+      slaking:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:请假王
+      thundurus:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:雷电云
+      tornadus:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:龙卷云
+      toxicroak:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:毒骷蛙
+      xerneas:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:哲尔尼亚斯
+      yveltal:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:伊裴尔塔尔
+  cinematic:
+    customname: §8电影
+    item: 'mewtwo:0'
+    pokes:
+      bisharp:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:劈斩司令
+      inteleon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:千面避役
+      sirfetchd:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:葱游兵
+      ursaring:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:圈圈熊
+  circuit:
+    customname: §b科技树
+    item: 'mewtwo:0'
+    pokes:
+      arceus:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:阿尔宙斯
+      buzzwole:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:爆肌蚊
+      durant:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:铁蚁
+      machamp:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:怪力
+      metagross:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:巨金怪
+      xerneas:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:哲尔尼亚斯
+      yveltal:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:伊裴尔塔尔
+  city:
+    customname: §b都市之星
+    item: 'mewtwo:0'
+    pokes:
+      arbok:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:阿柏怪
+      arcanine:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:风速狗
+      chansey:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:吉利蛋
+      conkeldurr:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:修建老匠
+      emboar:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:炎武王
+      exploud:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:爆音怪
+      feraligatr:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:大力鳄
+      gardevoir:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:沙奈朵
+      indeedee:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:爱管侍
+      kangaskhan:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:袋兽
+      loudred:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:吼爆弹
+      machamp:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:怪力
+      machoke:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:豪力
+      magearna:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:玛机雅娜
+      pelipper:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:大嘴鸥
+      smeargle:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:图图犬
+      sylveon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:仙子伊布
+  clone:
+    customname: §8邪恶-一代
+    item: 'mewtwo:0'
+    pokes:
+      blastoise:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:水箭龟
+      magearna:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:玛机雅娜
+  coral-reef:
+    customname: §3珊瑚海洋
+    item: 'mewtwo:0'
+    pokes:
+      bronzong:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:青铜钟
+      bulbasaur:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:妙蛙种子
+      cyndaquil:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:火球鼠
+      dhelmise:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:破破舵轮
+      ivysaur:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:妙蛙草
+      mareanie:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:好坏星
+      pyukumuku:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:拳海参
+      quilava:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:火岩鼠
+      toxapex:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:超坏星
+      typhlosion:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:火暴兽
+      venusaur:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:妙蛙花
+  corrupted:
+    customname: §8邪恶-二代
+    item: 'mewtwo:0'
+    pokes:
+      aggron:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:波士可多拉
+      dragonite:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:快龙
+      electivire:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:电击魔兽
+      gengar:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:耿鬼
+      golurk:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:泥偶巨人
+      haxorus:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:双斧战龙
+      lugia:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:洛奇亚
+      magmortar:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:鸭嘴炎兽
+      sharpedo:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:巨牙鲨
+      yveltal:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:伊裴尔塔尔
+      zygarde:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:1:基格尔德
+  crimson:
+    customname: §c血夜
+    item: 'mewtwo:0'
+    pokes:
+      absol:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:阿勃梭鲁
+      aegislash:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:坚盾剑怪
+      drifblim:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:随风球
+      drifloon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:飘飘球
+      galvantula:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:电蜘蛛
+      gengar:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:耿鬼
+      glalie:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:冰鬼护
+      gliscor:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:天蝎王
+      greninja:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:甲贺忍蛙
+      lunatone:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:月石
+  cyber:
+    customname: §b未来数码
+    item: 'mewtwo:0'
+    pokes:
+      aegislash:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:坚盾剑怪
+      dragonite:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:快龙
+      dunsparce:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:土龙弟弟
+      emolga:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:电飞鼠
+      flygon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:沙漠蜻蜓
+      gallade:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:艾路雷朵
+      groudon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:固拉多
+      melmetal:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:美录梅塔
+      metagross:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:巨金怪
+      pachirisu:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:帕奇利兹
+      scizor:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:巨钳螳螂
+      scolipede:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:蜈蚣王
+      skarmory:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:盔甲鸟
+      tyranitar:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:班基拉斯
+      yanmega:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:远古巨蜓
+      zygarde:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:基格尔德
+  dark:
+    customname: §8黑夜星空
+    item: 'mewtwo:0'
+    pokes:
+      aerodactyl:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:化石翼龙
+      aggron:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:波士可多拉
+      arcanine:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:风速狗
+      buneary:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:卷卷耳
+      delphox:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:妖火红狐
+      feebas:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:丑丑鱼
+      gastly:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:鬼斯
+      gengar:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:耿鬼
+      golisopod:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:具甲武者
+      goodra:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:黏美龙
+      haunter:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:鬼斯通
+      kartana:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:纸御剑
+      lopunny:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:长耳兔
+      meloetta:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:美洛耶塔
+      milotic:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:美纳斯
+      nidoking:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:尼多王
+      purugly:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:东施喵
+      skarmory:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:盔甲鸟
+      volcarona:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:火神蛾
+  deepsea:
+    customname: §b深渊之海
+    item: 'mewtwo:0'
+    pokes:
+      arcanine:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:风速狗
+      barraskewda:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:戽斗尖梭
+      camerupt:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:喷火驼
+      charizard:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:喷火龙
+      charmander:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:小火龙
+      charmeleon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:火恐龙
+      cradily:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:摇篮百合
+      drednaw:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:暴噬龟
+      eelektross:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:麻麻鳗鱼王
+      gastrodon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:海兔兽
+      heatran:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:席多蓝恩
+      hydreigon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:三首恶龙
+      lapras:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:拉普拉斯
+      latias:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:拉帝亚斯
+      latios:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:拉帝欧斯
+      luvdisc:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:爱心鱼
+      magearna:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:玛机雅娜
+      magmortar:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:鸭嘴炎兽
+      magnezone:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:自爆磁怪
+      mew:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:梦幻
+      octillery:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:章鱼桶
+      pyukumuku:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:拳海参
+      regieleki:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雷吉艾勒奇
+      regigigas:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雷吉奇卡斯
+      relicanth:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:古空棘鱼
+      serperior:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:君主蛇
+      sharpedo:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:巨牙鲨
+      shiftry:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:狡猾天狗
+      swampert:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:巨沼怪
+      toxapex:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:超坏星
+      tyranitar:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:班基拉斯
+  demonic:
+    customname: §c恶魔
+    item: 'mewtwo:0'
+    pokes:
+      arcanine:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:风速狗
+      charizard:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:喷火龙
+      clefable:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:皮可西
+      cloyster:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:刺甲贝
+      corviknight:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:钢铠鸦
+      crawdaunt:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:铁螯龙虾
+      darkrai:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:达克莱伊
+      dialga:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:帝牙卢卡
+      dragapult:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:多龙巴鲁托
+      dragonite:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:快龙
+      eternatus:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:无极汰那
+      feraligatr:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:大力鳄
+      garchomp:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:烈咬陆鲨
+      goodra:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:黏美龙
+      greninja:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:甲贺忍蛙
+      groudon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:固拉多
+      gyarados:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:暴鲤龙
+      hatterene:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:布莉姆温
+      ho-oh:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:凤王
+      houndoom:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:黑鲁加
+      hydreigon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:三首恶龙
+      jirachi:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:基拉祈
+      kartana:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:纸御剑
+      kommo-o:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:杖尾鳞甲龙
+      kubfu:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:熊徒弟
+      kyurem:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:酋雷姆
+      landorus:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:土地云
+      latias:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:拉帝亚斯
+      latios:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:拉帝欧斯
+      luxray:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:1:伦琴猫
+      magneton:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:三合一磁怪
+      magnezone:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:自爆磁怪
+      metagross:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:巨金怪
+      mewtwo:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:超梦
+      minior:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:小陨星
+      necrozma:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:奈克洛兹玛
+      pheromosa:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:费洛美螂
+      rapidash:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:烈焰马
+      rayquaza:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:烈空坐
+      reshiram:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:莱希拉姆
+      rillaboom:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:轰擂金刚猩
+      scolipede:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:蜈蚣王
+      seismitoad:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:蟾蜍王
+      serperior:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:君主蛇
+      stakataka:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:垒磊石
+      tapukoko:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:卡璞·鸣鸣
+      thundurus:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:雷电云
+      toxtricity:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:1:颤弦蝾螈
+      tyranitar:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:班基拉斯
+      urshifu:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:武道熊师
+      xurkitree:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:电束木
+      zacian:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:苍响
+      zekrom:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:捷克罗姆
+      zygarde:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:1:基格尔德
+  draconic:
+    customname: §b海妖
+    item: 'mewtwo:0'
+    pokes:
+      archeops:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:始祖大鸟
+      charizard:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:喷火龙
+      garchomp:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:烈咬陆鲨
+      giratina:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:骑拉帝纳
+      hydreigon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:三首恶龙
+      rayquaza:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:烈空坐
+  dragon-ball:
+    customname: §a龙珠
+    item: 'mewtwo:0'
+    pokes:
+      ampharos:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:电龙
+      blastoise:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:水箭龟
+      cinderace:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:闪焰王牌
+      gyarados:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:暴鲤龙
+      lopunny:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:长耳兔
+      snorlax:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:卡比兽
+  dynasty:
+    customname: §c剪纸
+    item: 'mewtwo:0'
+    pokes:
+      tauros:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:肯泰罗
+      zeraora:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:捷拉奥拉
+      raticate:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:拉达
+  easter:
+    customname: §b缤纷糖果
+    item: 'mewtwo:0'
+    pokes:
+      alcremie:
+        pokespec: ''
+        shop: vault:0:vault:0:46:霜奶仙
+      altaria:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:七夕青鸟
+      ampharos:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:电龙
+      azumarill:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:玛力露丽
+      blissey:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:幸福蛋
+      chansey:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:吉利蛋
+      cinderace:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:闪焰王牌
+      exeggutor:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:椰蛋树
+      lopunny:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:长耳兔
+      manaphy:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:玛纳霏
+      spinda:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:晃晃斑
+      tapulele:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:卡璞·蝶蝶
+      togekiss:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:波克基斯
+      togepi:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:波克比
+      togetic:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:波克基古
+      zapdos:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:闪电鸟
+  ethereal:
+    customname: §b铸梦星辰
+    item: 'mewtwo:0'
+    pokes:
+      arcanine:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:风速狗
+      articuno:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:急冻鸟
+      flygon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:沙漠蜻蜓
+      glastrier:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雪暴马
+      hoopa:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:胡帕
+      jirachi:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:基拉祈
+      kartana:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:纸御剑
+      nidoking:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:尼多王
+      nihilego:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:虚吾伊德
+      pikachu:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:皮卡丘
+      polteageist:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:1:怖思壶
+      raichu:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:雷丘
+      ribombee:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:蝶结萌虻
+      sinistea:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:来悲茶
+      sylveon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:仙子伊布
+      tapufini:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:卡璞·鳍鳍
+      tapulele:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:卡璞·蝶蝶
+      yveltal:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:伊裴尔塔尔
+  event:
+    customname: §6超级英雄
+    item: 'mewtwo:0'
+    pokes:
+      bewear:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:穿着熊
+      celebi:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:时拉比
+      cinderace:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:闪焰王牌
+      crustle:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:岩殿居蟹
+      dewgong:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:白海狮
+      dragonite:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:快龙
+      drifblim:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:随风球
+      machamp:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:怪力
+      pikachu:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:皮卡丘
+      rapidash:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:烈焰马
+      sawk:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:打击鬼
+      teddiursa:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:熊宝宝
+      ursaring:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:圈圈熊
+      wailord:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:吼鲸王
+  event-black:
+    customname: §7炫彩-黑色
+    item: 'mewtwo:0'
+    pokes:
+      drifblim:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:随风球
+      zapdos:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:闪电鸟
+  event-blue:
+    customname: §e炫彩-蓝色
+    item: 'mewtwo:0'
+    pokes:
+      drifblim:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:随风球
+      spinda:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:晃晃斑
+      zapdos:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:闪电鸟
+  event-gold:
+    customname: §e炫彩-金色
+    item: 'mewtwo:0'
+    pokes:
+      drifblim:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:随风球
+      zapdos:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:闪电鸟
+  event-green:
+    customname: §e炫彩-绿色
+    item: 'mewtwo:0'
+    pokes:
+      drifblim:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:随风球
+      zapdos:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:闪电鸟
+  event-pink:
+    customname: §e炫彩-粉色
+    item: 'mewtwo:0'
+    pokes:
+      drifblim:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:随风球
+      spinda:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:晃晃斑
+      zapdos:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:闪电鸟
+  event-purple:
+    customname: §e炫彩-紫色
+    item: 'mewtwo:0'
+    pokes:
+      drifblim:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:随风球
+  event-red:
+    customname: §e炫彩-红色
+    item: 'mewtwo:0'
+    pokes:
+      drifblim:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:随风球
+      zapdos:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:闪电鸟
+  event-white:
+    customname: §e炫彩-白色
+    item: 'mewtwo:0'
+    pokes:
+      drifblim:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:随风球
+      zapdos:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:闪电鸟
+  event-yellow:
+    customname: §e炫彩-黄色
+    item: 'mewtwo:0'
+    pokes:
+      drifblim:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:随风球
+      zapdos:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:闪电鸟
+  fantasy:
+    customname: §e幽石之铠
+    item: 'mewtwo:0'
+    pokes:
+      arcanine:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:风速狗
+      bisharp:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:劈斩司令
+      escavalier:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:骑士蜗牛
+      falinks:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:列阵兵
+      heracross:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:赫拉克罗斯
+      hydreigon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:三首恶龙
+      lucario:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:路卡利欧
+      ludicolo:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:乐天河童
+      mamoswine:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:象牙猪
+      morpeko:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:莫鲁贝可
+      scolipede:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:蜈蚣王
+      sirfetchd:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:葱游兵
+      terrakion:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:代拉基翁
+      thundurus:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:雷电云
+  festive:
+    customname: §a圣诞节-二代
+    item: 'mewtwo:0'
+    pokes:
+      accelgor:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:敏捷虫
+      aegislash:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:坚盾剑怪
+      beartic:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:冻原熊
+      burmy:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:结草儿
+      chandelure:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:水晶灯火灵
+      chimecho:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:风铃铃
+      cofagrigus:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:死神棺
+      comfey:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:花疗环环
+      delibird:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:信使鸟
+      emboar:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:炎武王
+      froslass:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雪妖女
+      glaceon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:冰伊布
+      golem:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:隆隆岩
+      hatterene:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:布莉姆温
+      meloetta:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:美洛耶塔
+      mew:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:梦幻
+      milotic:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:美纳斯
+      mimikyu:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:谜拟Q
+      mismagius:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:梦妖魔
+      mothim:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:绅士蛾
+      polteageist:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:怖思壶
+      quagsire:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:沼王
+      rayquaza:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:烈空坐
+      ribombee:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:蝶结萌虻
+      sawk:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:打击鬼
+      sawsbuck:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:1:萌芽鹿
+      scolipede:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:蜈蚣王
+      shaymin:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:谢米
+      sinistea:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:来悲茶
+      snorlax:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:卡比兽
+      stantler:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:惊角鹿
+      stonjourner:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:巨石丁
+      sudowoodo:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:树才怪
+      sylveon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:仙子伊布
+      tangrowth:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:巨蔓藤
+      tauros:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:肯泰罗
+      torterra:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:土台龟
+      weavile:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:玛狃拉
+      wooper:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:乌波
+      wormadam:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:结草贵妇
+  floral:
+    customname: §a草原
+    item: 'mewtwo:0'
+    pokes:
+      meganium:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:大竺葵
+      togekiss:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:波克基斯
+  food:
+    customname: §6珍稀美食
+    item: 'mewtwo:0'
+    pokes:
+      aegislash:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:坚盾剑怪
+      avalugg:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:冰岩怪
+      azumarill:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:玛力露丽
+      diglett:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:地鼠
+      dugtrio:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:三地鼠
+      lickitung:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:大舌头
+      mantine:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:巨翅飞鱼
+      scolipede:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:蜈蚣王
+      tangrowth:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:巨蔓藤
+      whirlipede:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:车轮球
+  forest:
+    customname: §6森林之灵
+    item: 'mewtwo:0'
+    pokes:
+      absol:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:阿勃梭鲁
+      arcanine:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:风速狗
+      blastoise:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:水箭龟
+      bouffalant:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:爆炸头水牛
+      camerupt:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:喷火驼
+      celesteela:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:铁火辉夜
+      conkeldurr:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:修建老匠
+      cradily:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:摇篮百合
+      dragapult:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:多龙巴鲁托
+      furret:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:大尾立
+      glalie:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:冰鬼护
+      kartana:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:纸御剑
+      mightyena:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:大狼犬
+      mrrime:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:踏冰人偶
+      nidoking:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:尼多王
+      onix:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:大岩蛇
+      rapidash:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:烈焰马
+      salamence:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:暴飞龙
+      scolipede:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:蜈蚣王
+      squirtle:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:杰尼龟
+      staraptor:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:姆克鹰
+      steelix:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:大钢蛇
+      stonjourner:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:巨石丁
+      talonflame:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:烈箭鹰
+      typhlosion:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:火暴兽
+      umbreon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:月亮伊布
+      wartortle:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:卡咪龟
+      xurkitree:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:电束木
+      zangoose:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:猫鼬斩
+  fusion:
+    customname: §b奇异宝可梦
+    item: 'mewtwo:0'
+    pokes:
+      banette:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:诅咒娃娃
+      blacephalon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:砰头小丑
+      cinderace:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:闪焰王牌
+      dragonite:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:快龙
+      duraludon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:铝钢龙
+      espeon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:太阳伊布
+      garchomp:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:烈咬陆鲨
+      gardevoir:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:沙奈朵
+      gyarados:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:暴鲤龙
+      hydreigon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:三首恶龙
+      mawile:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:大嘴娃
+      medicham:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:恰雷姆
+      ninetales:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:九尾
+      pidgeot:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:大比鸟
+      raichu:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:雷丘
+      scizor:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:巨钳螳螂
+      slowbro:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:呆壳兽
+      umbreon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:月亮伊布
+  galaxy:
+    customname: §b破虚幻影
+    item: 'mewtwo:0'
+    pokes:
+      absol:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:阿勃梭鲁
+      altaria:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:七夕青鸟
+      ampharos:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:电龙
+      aurorus:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:冰雪巨龙
+      celesteela:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:铁火辉夜
+      charizard:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:喷火龙
+      cinccino:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:奇诺栗鼠
+      cinderace:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:闪焰王牌
+      claydol:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:念力土偶
+      cresselia:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:克雷色利亚
+      deoxys:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:代欧奇希斯
+      diancie:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:蒂安希
+      ditto:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:百变怪
+      donphan:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:顿甲
+      dragalge:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:毒藻龙
+      electrode:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:顽皮雷弹
+      eternatus:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:无极汰那
+      flygon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:沙漠蜻蜓
+      froslass:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雪妖女
+      frosmoth:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雪绒蛾
+      glaceon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:冰伊布
+      glalie:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:冰鬼护
+      greninja:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:甲贺忍蛙
+      guzzlord:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:恶食大王
+      incineroar:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:炽焰咆哮虎
+      kommo-o:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:杖尾鳞甲龙
+      lapras:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:拉普拉斯
+      latias:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:拉帝亚斯
+      latios:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:拉帝欧斯
+      lopunny:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:长耳兔
+      lugia:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:洛奇亚
+      manectric:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:雷电兽
+      marshtomp:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:沼跃鱼
+      medicham:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:恰雷姆
+      mimikyu:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:谜拟Q
+      minccino:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:泡沫栗鼠
+      mudkip:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:水跃鱼
+      musharna:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:梦梦蚀
+      ninetales:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:九尾
+      phanpy:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:小小象
+      pheromosa:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:费洛美螂
+      primarina:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:西狮海壬
+      rapidash:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:烈焰马
+      rayquaza:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:烈空坐
+      rillaboom:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:轰擂金刚猩
+      rotom:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:洛托姆
+      sandslash:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:穿山王
+      shaymin:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:谢米
+      shuckle:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:壶壶
+      snom:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雪吞虫
+      spiritomb:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:花岩怪
+      starmie:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:宝石海星
+      suicune:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:水君
+      swampert:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:巨沼怪
+      tapubulu:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:卡璞·哞哞
+      tapufini:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:卡璞·鳍鳍
+      tapukoko:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:卡璞·鸣鸣
+      tapulele:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:卡璞·蝶蝶
+      tauros:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:肯泰罗
+      torkoal:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:煤炭龟
+      toxapex:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:超坏星
+      toxtricity:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:1:颤弦蝾螈
+      tsareena:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:甜冷美后
+      venomoth:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:摩鲁蛾
+      victini:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:比克提尼
+      volcarona:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:火神蛾
+      vulpix:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:六尾
+      zacian:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:苍响
+      zamazenta:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:藏玛然特
+      zapdos:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:闪电鸟
+      zeraora:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:捷拉奥拉
+  gembound:
+    customname: §b黯幽晶石
+    item: 'mewtwo:0'
+    pokes:
+      aggron:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:波士可多拉
+      arcanine:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:风速狗
+      buzzwole:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:爆肌蚊
+      celesteela:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:铁火辉夜
+      charizard:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:喷火龙
+      charmander:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:小火龙
+      charmeleon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:火恐龙
+      dragonite:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:快龙
+      genesect:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:盖诺赛克特
+      gigalith:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:庞岩怪
+      growlithe:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:卡蒂狗
+      jirachi:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:基拉祈
+      lugia:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:洛奇亚
+      magcargo:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:熔岩蜗牛
+      milotic:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:美纳斯
+      omastar:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:多刺菊石兽
+      onix:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:大岩蛇
+      regice:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雷吉艾斯
+      regigigas:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雷吉奇卡斯
+      regirock:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雷吉洛克
+      reshiram:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:莱希拉姆
+      rhyperior:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:超甲狂犀
+      steelix:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:大钢蛇
+      zekrom:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:捷克罗姆
+  gold:
+    customname: §e黄金之风
+    item: 'mewtwo:0'
+    pokes:
+      aggron:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:波士可多拉
+      bidoof:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:大牙狸
+      blaziken:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:火焰鸡
+      chimchar:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:小火焰猴
+      crustle:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:岩殿居蟹
+      delibird:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:信使鸟
+      eevee:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:伊布
+      espeon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:太阳伊布
+      flareon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:火伊布
+      gigalith:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:庞岩怪
+      glaceon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:冰伊布
+      golisopod:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:具甲武者
+      goodra:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:黏美龙
+      gyarados:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:暴鲤龙
+      infernape:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:烈焰猴
+      jolteon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雷伊布
+      leafeon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:叶伊布
+      melmetal:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:美录梅塔
+      meltan:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:美录坦
+      meowth:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:喵喵
+      monferno:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:猛火猴
+      mrrime:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:踏冰人偶
+      nidoking:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:尼多王
+      sylveon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:仙子伊布
+      tentacruel:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:毒刺水母
+      tyrantrum:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:怪颚龙
+      umbreon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:月亮伊布
+      vaporeon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:水伊布
+      zoroark:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:索罗亚克
+  hallowedspirit:
+    customname: §e幻境之门
+    item: 'mewtwo:0'
+    pokes:
+      aegislash:
+        pokespec: ''
+        shop: vault:500:playerpoint:1000:0:坚盾剑怪
+      amoonguss:
+        pokespec: ''
+        shop: vault:50:playerpoint:1000:0:败露球菇
+      arcanine:
+        pokespec: ''
+        shop: vault:60:playerpoint:1000:-1:风速狗
+      azelf:
+        pokespec: ''
+        shop: vault:522:playerpoint:1000:-1:亚克诺姆
+      blacephalon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:砰头小丑
+      braviary:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:勇士雄鹰
+      buzzwole:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:爆肌蚊
+      celesteela:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:铁火辉夜
+      chatot:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:聒噪鸟
+      crawdaunt:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:铁螯龙虾
+      crobat:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:叉字蝠
+      darkrai:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:达克莱伊
+      decidueye:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:狙射树枭
+      dedenne:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:咚咚鼠
+      dialga:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:帝牙卢卡
+      diancie:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:蒂安希
+      dodrio:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:嘟嘟利
+      dragapult:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:多龙巴鲁托
+      dragonite:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:快龙
+      drednaw:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:暴噬龟
+      dugtrio:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:三地鼠
+      dusclops:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:彷徨夜灵
+      dusknoir:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:黑夜魔灵
+      electivire:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:电击魔兽
+      electrode:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:顽皮雷弹
+      empoleon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:帝王拿波
+      falinks:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:列阵兵
+      ferrothorn:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:坚果哑铃
+      flareon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:火伊布
+      floette:
+        pokespec: ''
+        shop: vault:0:vault:0:4:花叶蒂
+      florges:
+        pokespec: ''
+        shop: vault:0:vault:0:2:花洁夫人
+      garchomp:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:烈咬陆鲨
+      gardevoir:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:沙奈朵
+      gastrodon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:海兔兽
+      gengar:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:耿鬼
+      golurk:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:泥偶巨人
+      goodra:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:黏美龙
+      greninja:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:甲贺忍蛙
+      gyarados:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:暴鲤龙
+      hitmonchan:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:快拳郎
+      infernape:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:烈焰猴
+      keldeo:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:凯路迪欧
+      kingdra:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:刺龙王
+      kingler:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:巨钳蟹
+      lilligant:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:裙儿小姐
+      lopunny:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:长耳兔
+      lucario:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:路卡利欧
+      ludicolo:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:乐天河童
+      luxray:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:伦琴猫
+      magearna:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:玛机雅娜
+      magikarp:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:鲤鱼王
+      manaphy:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:玛纳霏
+      medicham:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:恰雷姆
+      mesprit:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:艾姆利多
+      mew:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:梦幻
+      mightyena:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:大狼犬
+      milotic:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:美纳斯
+      mimikyu:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:谜拟Q
+      necrozma:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:奈克洛兹玛
+      nidoking:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:尼多王
+      nidoqueen:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:尼多后
+      nihilego:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:虚吾伊德
+      ninetales:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:九尾
+      omastar:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:多刺菊石兽
+      polteageist:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:1:怖思壶
+      porygon-z:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:多边兽Z
+      primarina:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:西狮海壬
+      pyukumuku:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:拳海参
+      rapidash:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:烈焰马
+      rayquaza:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:烈空坐
+      relicanth:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:古空棘鱼
+      reshiram:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:莱希拉姆
+      roserade:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:罗丝雷朵
+      sableye:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:勾魂眼
+      scizor:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:巨钳螳螂
+      snorlax:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:卡比兽
+      stakataka:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:垒磊石
+      staraptor:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:姆克鹰
+      steelix:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:大钢蛇
+      stonjourner:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:巨石丁
+      stoutland:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:长毛狗
+      talonflame:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:烈箭鹰
+      tapubulu:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:卡璞·哞哞
+      tapufini:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:卡璞·鳍鳍
+      tapukoko:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:卡璞·鸣鸣
+      tapulele:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:卡璞·蝶蝶
+      typhlosion:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:火暴兽
+      tyranitar:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:班基拉斯
+      tyrantrum:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:怪颚龙
+      uxie:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:由克希
+      vanilluxe:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:双倍多多冰
+      venusaur:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:妙蛙花
+      vespiquen:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:蜂女王
+      victini:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:比克提尼
+      volcanion:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:波尔凯尼恩
+      vulpix:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:六尾
+      weavile:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:玛狃拉
+      weezing:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:双弹瓦斯
+      xerneas:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:哲尔尼亚斯
+      zekrom:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:捷克罗姆
+      zeraora:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:捷拉奥拉
+      zoroark:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:索罗亚克
+      zorua:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:索罗亚
+      zygarde:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:基格尔德
+  halloween:
+    customname: §e万圣§b幽魂
+    item: 'mewtwo:0'
+    pokes:
+      araquanid:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:滴蛛霸
+      bewear:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:穿着熊
+      blacephalon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:砰头小丑
+      blissey:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:幸福蛋
+      cacturne:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:梦歌仙人掌
+      chansey:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:吉利蛋
+      ditto:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:百变怪
+      dracovish:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:鳃鱼龙
+      dubwool:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:毛毛角羊
+      gallade:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:艾路雷朵
+      galvantula:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:电蜘蛛
+      gengar:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:耿鬼
+      hatterene:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:布莉姆温
+      honchkrow:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:乌鸦头头
+      jellicent:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:1:胖嘟嘟
+      lickilicky:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:大舌舔
+      meowth:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:喵喵
+      kyogre:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:盖欧卡
+      milotic:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:美纳斯
+      mimikyu:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:谜拟Q
+      mrmime:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:魔墙人偶
+      mrrime:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:踏冰人偶
+      murkrow:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:黑暗鸦
+      pangoro:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:流氓熊猫
+      persian:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:猫老大
+      shuppet:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:怨影娃娃
+      snorlax:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:卡比兽
+      solgaleo:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:索尔迦雷欧
+      spinda:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:晃晃斑
+      suicune:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:水君
+      togekiss:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:波克基斯
+      togepi:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:波克比
+      togetic:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:波克基古
+      torterra:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:土台龟
+      toxtricity:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:1:颤弦蝾螈
+      tsareena:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:甜冷美后
+      uxie:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:由克希
+      weavile:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:玛狃拉
+      wooloo:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:毛辫羊
+      zarude:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:萨戮德
+  hunter:
+    customname: §4邪神血祭
+    item: 'mewtwo:0'
+    pokes:
+      dragalge:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:毒藻龙
+      garchomp:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:烈咬陆鲨
+      gardevoir:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:沙奈朵
+      gliscor:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:天蝎王
+      greninja:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:甲贺忍蛙
+      kommo-o:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:杖尾鳞甲龙
+      pidgeot:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:大比鸟
+  infernal:
+    customname: §c炽赤巨焰
+    item: 'mewtwo:0'
+    pokes:
+      aggron:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:波士可多拉
+      barraskewda:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:戽斗尖梭
+      bayleef:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:月桂叶
+      bulbasaur:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:妙蛙种子
+      chikorita:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:菊草叶
+      dragonite:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:快龙
+      druddigon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:赤面龙
+      escavalier:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:骑士蜗牛
+      froslass:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雪妖女
+      glalie:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:冰鬼护
+      glastrier:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雪暴马
+      greninja:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:甲贺忍蛙
+      hippowdon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:河马兽
+      ivysaur:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:妙蛙草
+      kingdra:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:刺龙王
+      larvitar:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:幼基拉斯
+      lucario:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:路卡利欧
+      meganium:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:大竺葵
+      miltank:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:大奶罐
+      naganadel:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:四颚针龙
+      pupitar:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:沙基拉斯
+      ribombee:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:蝶结萌虻
+      riolu:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:利欧路
+      snorunt:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雪童子
+      staraptor:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:姆克鹰
+      tapubulu:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:卡璞·哞哞
+      tyranitar:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:班基拉斯
+      venusaur:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:妙蛙花
+  insectoid:
+    customname: §e异类灾虫
+    item: 'mewtwo:0'
+    pokes:
+      delcatty:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:优雅猫
+      dragonite:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:快龙
+      metagross:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:巨金怪
+      skitty:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:向尾喵
+  invisible:
+    customname: §f闹鬼
+    item: 'mewtwo:0'
+    pokes:
+      chandelure:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:水晶灯火灵
+      gengar:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:耿鬼
+      mimikyu:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:谜拟Q
+  irradiated:
+    customname: §2瘟疫之源
+    item: 'mewtwo:0'
+    pokes:
+      blacephalon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:砰头小丑
+      buzzwole:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:爆肌蚊
+      camerupt:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:喷火驼
+      charizard:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:喷火龙
+      darmanitan:
+        pokespec: ''
+        shop: vault:0:vault:0:2:达摩狒狒
+      ditto:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:百变怪
+      donphan:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:顿甲
+      hitmonchan:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:快拳郎
+      infernape:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:烈焰猴
+      leafeon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:叶伊布
+      lugia:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:洛奇亚
+      onix:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:大岩蛇
+      rapidash:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:烈焰马
+      regieleki:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雷吉艾勒奇
+      regigigas:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雷吉奇卡斯
+      salamence:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:暴飞龙
+      steelix:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:大钢蛇
+      torkoal:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:煤炭龟
+      volcarona:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:火神蛾
+  jurassic:
+    customname: §f化石
+    item: 'mewtwo:0'
+    pokes:
+      crustle:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:岩殿居蟹
+      aurorus:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:冰雪巨龙
+  legend:
+    customname: §b幻界幽冥
+    item: 'mewtwo:0'
+    pokes:
+      bidoof:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:大牙狸
+      darkrai:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:达克莱伊
+      entei:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:炎帝
+      hoopa:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:胡帕
+      marshadow:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:玛夏多
+      mew:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:梦幻
+      raikou:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雷公
+      regigigas:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雷吉奇卡斯
+      suicune:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:水君
+  malice:
+    customname: §a原始恶意
+    item: 'mewtwo:0'
+    pokes:
+      banette:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:诅咒娃娃
+      barbaracle:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:龟足巨铠
+      chandelure:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:水晶灯火灵
+      druddigon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:赤面龙
+      gengar:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:耿鬼
+      lampent:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:灯火幽灵
+      litwick:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:烛光灵
+      mimikyu:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:谜拟Q
+      toxicroak:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:毒骷蛙
+  master:
+    customname: §b梦遗之灵
+    item: 'mewtwo:0'
+    pokes:
+      cinderace:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:闪焰王牌
+      corviknight:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:钢铠鸦
+      jolteon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雷伊布
+      lucario:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:路卡利欧
+      ponyta:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:小火马
+      rapidash:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:烈焰马
+      regigigas:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雷吉奇卡斯
+      thievul:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:狐大盗
+      weavile:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:玛狃拉
+      wooloo:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:毛辫羊
+      zoroark:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:索罗亚克
+  mecha:
+    customname: §b未来魔灵
+    item: 'mewtwo:0'
+    pokes:
+      araquanid:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:滴蛛霸
+      beedrill:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:大针蜂
+      celesteela:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:铁火辉夜
+      dragapult:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:多龙巴鲁托
+      eelektross:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:麻麻鳗鱼王
+      electivire:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:电击魔兽
+      excadrill:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:龙头地鼠
+      genesect:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:盖诺赛克特
+      golisopod:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:具甲武者
+      haxorus:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:双斧战龙
+      heatran:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:席多蓝恩
+      kakuna:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:铁壳蛹
+      kartana:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:纸御剑
+      kyurem:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:酋雷姆
+      mewtwo:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:超梦
+      naganadel:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:四颚针龙
+      noivern:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:音波龙
+      regice:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雷吉艾斯
+      regigigas:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雷吉奇卡斯
+      regirock:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雷吉洛克
+      registeel:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雷吉斯奇鲁
+      sableye:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:勾魂眼
+      scizor:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:巨钳螳螂
+      silvally:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:银伴战兽
+      skarmory:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:盔甲鸟
+      slowbro:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:呆壳兽
+      toxtricity:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:颤弦蝾螈
+      typenull:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:属性：空
+      tyranitar:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:班基拉斯
+      weedle:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:独角虫
+  metal:
+    customname: §c混沌岩铠
+    item: 'mewtwo:0'
+    pokes:
+      arcanine:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:风速狗
+      buzzwole:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:爆肌蚊
+      clauncher:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:铁臂枪虾
+      clawitzer:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:钢炮臂虾
+      dragonite:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:快龙
+      dunsparce:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:土龙弟弟
+      ho-oh:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:凤王
+      kingler:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:巨钳蟹
+      noivern:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:音波龙
+      qwilfish:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:千针鱼
+      salamence:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:暴飞龙
+      scizor:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:巨钳螳螂
+      scolipede:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:蜈蚣王
+      slaking:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:请假王
+      vespiquen:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:蜂女王
+      victini:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:比克提尼
+  midnight:
+    customname: §b昼夜星神
+    item: 'mewtwo:0'
+    pokes:
+      accelgor:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:敏捷虫
+      aerodactyl:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:化石翼龙
+      aggron:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:波士可多拉
+      alakazam:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:胡地
+      altaria:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:七夕青鸟
+      articuno:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:急冻鸟
+      arcanine:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:风速狗
+      beedrill:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:大针蜂
+      blacephalon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:砰头小丑
+      blastoise:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:水箭龟
+      bronzong:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:青铜钟
+      butterfree:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:巴大蝶
+      celebi:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:时拉比
+      clefable:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:皮可西
+      cloyster:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:刺甲贝
+      cobalion:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:勾帕路翁
+      cofagrigus:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:死神棺
+      cresselia:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:克雷色利亚
+      darkrai:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:达克莱伊
+      dialga:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:帝牙卢卡
+      eevee:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:伊布
+      entei:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:炎帝
+      espeon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:太阳伊布
+      excadrill:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:龙头地鼠
+      flareon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:火伊布
+      flygon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:沙漠蜻蜓
+      furret:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:大尾立
+      garchomp:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:烈咬陆鲨
+      gengar:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:耿鬼
+      glaceon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:冰伊布
+      gliscor:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:天蝎王
+      groudon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:固拉多
+      gyarados:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:暴鲤龙
+      hatenna:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:迷布莉姆
+      hatterene:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:布莉姆温
+      hattrem:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:提布莉姆
+      heatran:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:席多蓝恩
+      heracross:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:赫拉克罗斯
+      hitmonlee:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:飞腿郎
+      ho-oh:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:凤王
+      hoopa:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:胡帕
+      hydreigon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:三首恶龙
+      hypno:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:引梦貘人
+      infernape:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:烈焰猴
+      jellicent:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:胖嘟嘟
+      jirachi:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:基拉祈
+      jolteon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雷伊布
+      jumpluff:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:毽子棉
+      kartana:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:纸御剑
+      kyogre:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:盖欧卡
+      lapras:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:拉普拉斯
+      latias:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:拉帝亚斯
+      latios:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:拉帝欧斯
+      leafeon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:叶伊布
+      lugia:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:洛奇亚
+      lunala:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:露奈雅拉
+      lunatone:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:月石
+      magearna:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:玛机雅娜
+      magikarp:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:鲤鱼王
+      manaphy:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:玛纳霏
+      mandibuzz:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:秃鹰娜
+      marshadow:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:玛夏多
+      meloetta:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:美洛耶塔
+      metagross:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:巨金怪
+      mew:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:梦幻
+      mewtwo:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:超梦
+      mightyena:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:大狼犬
+      milotic:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:美纳斯
+      moltres:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:火焰鸟
+      morpeko:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:莫鲁贝可
+      mrmime:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:魔墙人偶
+      musharna:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:梦梦蚀
+      necrozma:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:奈克洛兹玛
+      orbeetle:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:以欧路普
+      palkia:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:帕路奇亚
+      pheromosa:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:费洛美螂
+      pichu:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:皮丘
+      pidgeot:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:大比鸟
+      pinsir:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:凯罗斯
+      ponyta:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:小火马
+      primeape:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:火暴猴
+      quagsire:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:沼王
+      raichu:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:雷丘
+      raikou:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雷公
+      rapidash:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:烈焰马
+      regice:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雷吉艾斯
+      regirock:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雷吉洛克
+      registeel:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雷吉斯奇鲁
+      rhyperior:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:超甲狂犀
+      roserade:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:罗丝雷朵
+      sableye:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:勾魂眼
+      serperior:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:君主蛇
+      skarmory:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:盔甲鸟
+      slowbro:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:呆壳兽
+      solgaleo:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:索尔迦雷欧
+      stakataka:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:垒磊石
+      starmie:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:宝石海星
+      suicune:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:水君
+      sylveon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:仙子伊布
+      tangrowth:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:巨蔓藤
+      tentacruel:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:毒刺水母
+      togekiss:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:波克基斯
+      togepi:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:波克比
+      togetic:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:波克基古
+      toxicroak:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:毒骷蛙
+      toxtricity:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:1:颤弦蝾螈
+      trapinch:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:大颚蚁
+      tsareena:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:甜冷美后
+      umbreon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:月亮伊布
+      ursaring:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:圈圈熊
+      vaporeon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:水伊布
+      vibrava:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:超音波幼虫
+      vivillon:
+        pokespec: ''
+        shop: vault:0:vault:0:7:彩粉蝶
+      weavile:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:玛狃拉
+      wooper:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:乌波
+      xerneas:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:哲尔尼亚斯
+      zapdos:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:闪电鸟
+      zygarde:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:基格尔德
+  molten:
+    customname: §c狱火熔岩
+    item: 'mewtwo:0'
+    pokes:
+      aerodactyl:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:化石翼龙
+      araquanid:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:滴蛛霸
+      bouffalant:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:爆炸头水牛
+      dunsparce:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:土龙弟弟
+      gastrodon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:海兔兽
+      golem:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:隆隆岩
+      heatran:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:席多蓝恩
+      infernape:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:烈焰猴
+      lapras:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:拉普拉斯
+      mankey:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:猴怪
+      marowak:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:嘎啦嘎啦
+      melmetal:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:美录梅塔
+      metagross:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:巨金怪
+      muk:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:臭臭泥
+      polteageist:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:怖思壶
+      primeape:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:火暴猴
+      regirock:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雷吉洛克
+      sableye:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:勾魂眼
+      salamence:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:暴飞龙
+      stakataka:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:垒磊石
+      yveltal:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:伊裴尔塔尔
+  musical:
+    customname: §6偶像歌手
+    item: 'mewtwo:0'
+    pokes:
+      gardevoir:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:沙奈朵
+      lopunny:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:长耳兔
+      meloetta:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:美洛耶塔
+  neon:
+    customname: §b旋流彩动
+    item: 'mewtwo:0'
+    pokes:
+      aegislash:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:坚盾剑怪
+      araquanid:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:滴蛛霸
+      blacephalon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:砰头小丑
+      espeon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:太阳伊布
+      gardevoir:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:沙奈朵
+      glaceon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:冰伊布
+      hoopa:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:胡帕
+      inteleon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:千面避役
+      lapras:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:拉普拉斯
+      milotic:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:美纳斯
+      nihilego:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:虚吾伊德
+      noivern:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:音波龙
+      rayquaza:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:烈空坐
+      sandslash:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:穿山王
+      scizor:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:巨钳螳螂
+      skarmory:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:盔甲鸟
+      toxtricity:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:1:颤弦蝾螈
+      typhlosion:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:火暴兽
+      umbreon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:月亮伊布
+      zapdos:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:闪电鸟
+  newyear:
+    customname: §c新年限定
+    item: 'mewtwo:0'
+    pokes:
+      chimecho:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:风铃铃
+      drampa:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:老翁龙
+      drifblim:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:随风球
+      kommo-o:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:杖尾鳞甲龙
+      lapras:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:拉普拉斯
+      magearna:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:玛机雅娜
+      raikou:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雷公
+      raticate:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:拉达
+      tauros:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:肯泰罗
+  nihon:
+    customname: §c妖兽
+    item: 'mewtwo:0'
+    pokes:
+      arcanine:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:风速狗
+      celebi:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:时拉比
+      froslass:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雪妖女
+      keldeo:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:凯路迪欧
+      ninetales:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:九尾
+      pyukumuku:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:拳海参
+      rayquaza:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:烈空坐
+      roserade:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:罗丝雷朵
+      venomoth:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:摩鲁蛾
+      vulpix:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:六尾
+      zacian:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:苍响
+      zoroark:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:索罗亚克
+      zorua:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:索罗亚
+  nintendo:
+    customname: §a马里奥
+    item: 'mewtwo:0'
+    pokes:
+      aegislash:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:坚盾剑怪
+      aipom:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:长尾怪手
+      ambipom:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:双尾怪手
+      bewear:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:穿着熊
+      blastoise:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:水箭龟
+      bonsly:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:盆才怪
+      breloom:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:斗笠菇
+      drifblim:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:随风球
+      feraligatr:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:大力鳄
+      gulpin:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:溶食兽
+      hawlucha:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:摔角鹰人
+      hitmonchan:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:快拳郎
+      koffing:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:瓦斯弹
+      krookodile:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:流氓鳄
+      lycanroc:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:1:鬃岩狼人
+      mimejr:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:魔尼尼
+      politoed:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:蚊香蛙皇
+      rapidash:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:烈焰马
+      rillaboom:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:轰擂金刚猩
+      sudowoodo:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:树才怪
+      weezing:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:双弹瓦斯
+      zacian:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:苍响
+  nippon:
+    customname: §d樱花
+    item: 'mewtwo:0'
+    pokes:
+      articuno:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:急冻鸟
+      bellossom:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:美丽花
+      bibarel:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:大尾狸
+      camerupt:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:喷火驼
+      celebi:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:时拉比
+      celesteela:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:铁火辉夜
+      corviknight:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:钢铠鸦
+      darkrai:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:达克莱伊
+      delibird:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:信使鸟
+      flareon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:火伊布
+      floette:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:花叶蒂
+      giratina:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:骑拉帝纳
+      gliscor:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:天蝎王
+      golisopod:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:具甲武者
+      gyarados:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:暴鲤龙
+      kubfu:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:熊徒弟
+      kyogre:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:盖欧卡
+      kyurem:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:酋雷姆
+      landorus:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:土地云
+      latias:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:拉帝亚斯
+      latios:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:拉帝欧斯
+      leafeon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:叶伊布
+      magikarp:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:鲤鱼王
+      meloetta:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:美洛耶塔
+      mienshao:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:师父鼬
+      nidoqueen:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:尼多后
+      ninetales:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:九尾
+      ninjask:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:铁面忍者
+      primarina:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:西狮海壬
+      rayquaza:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:烈空坐
+      reshiram:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:莱希拉姆
+      rhyperior:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:超甲狂犀
+      serperior:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:君主蛇
+      shiftry:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:狡猾天狗
+      snorlax:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:卡比兽
+      tapufini:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:卡璞·鳍鳍
+      tapukoko:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:卡璞·鸣鸣
+      torterra:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:土台龟
+      typhlosion:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:火暴兽
+      urshifu:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:武道熊师
+      victini:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:比克提尼
+      vivillon:
+        pokespec: ''
+        shop: vault:0:vault:0:18:彩粉蝶
+      volcarona:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:火神蛾
+      xerneas:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:哲尔尼亚斯
+      yveltal:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:伊裴尔塔尔
+      zapdos:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:闪电鸟
+      zarude:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:萨戮德
+      zekrom:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:捷克罗姆
+  norse:
+    customname: §b魂铭冰魄
+    item: 'mewtwo:0'
+    pokes:
+      aegislash:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:坚盾剑怪
+      bisharp:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:劈斩司令
+      claydol:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:念力土偶
+      corviknight:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:钢铠鸦
+      doublade:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:双剑鞘
+      falinks:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:列阵兵
+      froslass:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雪妖女
+      groudon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:固拉多
+      honedge:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:独剑鞘
+      hoopa:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:胡帕
+      kyogre:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:盖欧卡
+      landorus:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:土地云
+      lunala:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:露奈雅拉
+      magnezone:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:自爆磁怪
+      marshadow:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:玛夏多
+      metagross:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:巨金怪
+      nosepass:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:朝北鼻
+      probopass:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:大朝北鼻
+      rayquaza:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:烈空坐
+      regigigas:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雷吉奇卡斯
+      rhyperior:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:超甲狂犀
+      runerigus:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:死神板
+      stakataka:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:垒磊石
+      tapufini:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:卡璞·鳍鳍
+      torterra:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:土台龟
+      volcarona:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:火神蛾
+      xerneas:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:哲尔尼亚斯
+      zacian:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:苍响
+  oblivion:
+    customname: §b吞噬星空
+    item: 'mewtwo:0'
+    pokes:
+      articuno:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:急冻鸟
+      bronzong:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:青铜钟
+      cobalion:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:勾帕路翁
+      dialga:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:帝牙卢卡
+      frosmoth:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雪绒蛾
+      gastrodon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:1:海兔兽
+      gengar:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:耿鬼
+      glastrier:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雪暴马
+      guzzlord:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:恶食大王
+      hatterene:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:布莉姆温
+      heracross:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:赫拉克罗斯
+      hydreigon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:三首恶龙
+      lunala:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:露奈雅拉
+      mew:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:梦幻
+      mimikyu:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:谜拟Q
+      phione:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:霏欧纳
+      rapidash:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:烈焰马
+      regidrago:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雷吉铎拉戈
+      salamence:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:暴飞龙
+      thundurus:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:雷电云
+      venusaur:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:妙蛙花
+      yveltal:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:伊裴尔塔尔
+  obscuros:
+    customname: §b万物星空
+    item: 'mewtwo:0'
+    pokes:
+      arceus:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:阿尔宙斯
+      banette:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:诅咒娃娃
+      blastoise:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:水箭龟
+      darkrai:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:达克莱伊
+      gengar:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:耿鬼
+      giratina:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:骑拉帝纳
+      groudon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:固拉多
+      heatran:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:席多蓝恩
+      houndoom:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:黑鲁加
+      houndour:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:戴鲁比
+      kyogre:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:盖欧卡
+      melmetal:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:美录梅塔
+      oranguru:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:智挥猩
+      rayquaza:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:烈空坐
+      sableye:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:勾魂眼
+      sylveon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:仙子伊布
+      torterra:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:土台龟
+      tyranitar:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:班基拉斯
+      vivillon:
+        pokespec: ''
+        shop: vault:0:vault:0:13:彩粉蝶
+      zangoose:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:猫鼬斩
+  oni:
+    customname: §c冥界恶鬼
+    item: 'mewtwo:0'
+    pokes:
+      aegislash:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:坚盾剑怪
+      celesteela:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:铁火辉夜
+      gengar:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:耿鬼
+      greninja:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:甲贺忍蛙
+      guzzlord:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:恶食大王
+      mimikyu:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:谜拟Q
+      tornadus:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:龙卷云
+  orchid:
+    customname: §b兰花
+    item: 'mewtwo:0'
+    pokes:
+      celebi:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:时拉比
+      eldegoss:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:白蓬蓬
+      golurk:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:泥偶巨人
+      grotle:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:树林龟
+      shiftry:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:狡猾天狗
+      torterra:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:土台龟
+      turtwig:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:草苗龟
+  otaku:
+    customname: §b动漫cos
+    item: 'mewtwo:0'
+    pokes:
+      ambipom:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:双尾怪手
+      ariados:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:阿利多斯
+      buzzwole:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:爆肌蚊
+      dedenne:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:咚咚鼠
+      delibird:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:信使鸟
+      druddigon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:赤面龙
+      glaceon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:冰伊布
+      lopunny:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:长耳兔
+      mawile:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:大嘴娃
+      rayquaza:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:烈空坐
+      sawk:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:打击鬼
+      snorlax:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:卡比兽
+      ninetales:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:九尾
+  patchwork:
+    customname: §f布偶宝可梦
+    item: 'mewtwo:0'
+    pokes:
+      audino:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:差不多娃娃
+      hatterene:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:布莉姆温
+      leafeon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:叶伊布
+      lycanroc:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:鬃岩狼人
+      mimikyu:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:谜拟Q
+      pichu:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:皮丘
+      pikachu:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:皮卡丘
+      raichu:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:雷丘
+  pirate:
+    customname: §f海盗
+    item: 'mewtwo:0'
+    pokes:
+      aurorus:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:冰雪巨龙
+      haxorus:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:双斧战龙
+      inteleon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:千面避役
+      pelipper:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:大嘴鸥
+      sharpedo:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:巨牙鲨
+      torterra:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:土台龟
+  player:
+    customname: §b星梦
+    item: 'mewtwo:0'
+    pokes:
+      tapukoko:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:卡璞·鸣鸣
+  primal:
+    customname: §b机械重构
+    item: 'mewtwo:0'
+    pokes:
+      arcanine:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:风速狗
+      dialga:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:帝牙卢卡
+      kyurem:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:酋雷姆
+  psychedelic:
+    customname: §b感染
+    item: 'mewtwo:0'
+    pokes:
+      alakazam:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:胡地
+      chandelure:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:水晶灯火灵
+      grimer:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:臭泥
+      muk:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:臭臭泥
+      parasect:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:派拉斯特
+  pumpkin:
+    customname: §7灰烬
+    item: 'mewtwo:0'
+    pokes:
+      arbok:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:阿柏怪
+      ariados:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:阿利多斯
+      beheeyem:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:大宇怪
+      blissey:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:幸福蛋
+      breloom:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:斗笠菇
+      bulbasaur:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:妙蛙种子
+      cacnea:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:刺球仙人掌
+      cacturne:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:梦歌仙人掌
+      chansey:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:吉利蛋
+      crobat:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:叉字蝠
+      dragonite:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:快龙
+      garbodor:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:灰尘山
+      golurk:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:泥偶巨人
+      houndoom:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:黑鲁加
+      ivysaur:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:妙蛙草
+      jirachi:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:基拉祈
+      lopunny:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:长耳兔
+      lycanroc:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:1:鬃岩狼人
+      marowak:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:嘎啦嘎啦
+      mawile:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:大嘴娃
+      mew:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:梦幻
+      mimikyu:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:谜拟Q
+      mismagius:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:梦妖魔
+      persian:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:猫老大
+      rayquaza:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:烈空坐
+      regigigas:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雷吉奇卡斯
+      slowbro:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:呆壳兽
+      slowking:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:呆呆王
+      slowpoke:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:呆呆兽
+      toxapex:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:超坏星
+      trevenant:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:朽木妖
+      trubbish:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:破破袋
+      venusaur:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:妙蛙花
+      vivillon:
+        pokespec: ''
+        shop: vault:0:vault:0:15:彩粉蝶
+      volcarona:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:火神蛾
+      xerneas:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:哲尔尼亚斯
+  pureshadow:
+    customname: §b陨灭
+    item: 'mewtwo:0'
+    pokes:
+      aggron:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:波士可多拉
+      arcanine:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:风速狗
+      aron:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:可可多拉
+      articuno:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:急冻鸟
+      axew:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:牙牙
+      beldum:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:铁哑铃
+      blastoise:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:水箭龟
+      blaziken:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:火焰鸡
+      bulbasaur:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:妙蛙种子
+      charizard:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:喷火龙
+      charmander:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:小火龙
+      charmeleon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:火恐龙
+      combusken:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:力壮鸡
+      cosmoem:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:科斯莫姆
+      cosmog:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:科斯莫古
+      deino:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:单首龙
+      dialga:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:帝牙卢卡
+      dragonair:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:哈克龙
+      dragonite:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:快龙
+      dratini:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:迷你龙
+      eevee:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:伊布
+      espeon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:太阳伊布
+      flareon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:火伊布
+      fraxure:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:斧牙龙
+      gabite:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:尖牙陆鲨
+      garchomp:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:烈咬陆鲨
+      gastly:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:鬼斯
+      gengar:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:耿鬼
+      gible:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:圆陆鲨
+      giratina:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:骑拉帝纳
+      glaceon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:冰伊布
+      growlithe:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:卡蒂狗
+      gyarados:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:暴鲤龙
+      haunter:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:鬼斯通
+      haxorus:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:双斧战龙
+      hydreigon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:三首恶龙
+      ivysaur:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:妙蛙草
+      jolteon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雷伊布
+      lairon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:可多拉
+      lapras:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:拉普拉斯
+      larvitar:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:幼基拉斯
+      leafeon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:叶伊布
+      lugia:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:洛奇亚
+      lunala:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:露奈雅拉
+      magikarp:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:鲤鱼王
+      metagross:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:巨金怪
+      metang:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:金属怪
+      mew:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:梦幻
+      mewtwo:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:超梦
+      moltres:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:火焰鸟
+      ninetales:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:九尾
+      onix:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:大岩蛇
+      palkia:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:帕路奇亚
+      pupitar:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:沙基拉斯
+      rayquaza:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:烈空坐
+      reshiram:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:莱希拉姆
+      scizor:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:巨钳螳螂
+      scyther:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:飞天螳螂
+      solgaleo:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:索尔迦雷欧
+      squirtle:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:杰尼龟
+      steelix:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:大钢蛇
+      sylveon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:仙子伊布
+      torchic:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:火稚鸡
+      tyranitar:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:班基拉斯
+      umbreon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:月亮伊布
+      vaporeon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:水伊布
+      venusaur:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:妙蛙花
+      vulpix:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:六尾
+      wartortle:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:卡咪龟
+      yveltal:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:伊裴尔塔尔
+      zapdos:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:闪电鸟
+      zekrom:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:捷克罗姆
+      zoroark:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:索罗亚克
+      zorua:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:索罗亚
+      zweilous:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:双首暴龙
+  rainbow:
+    customname: §b琉璃彩虹
+    item: 'mewtwo:0'
+    pokes:
+      carbink:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:小碎钻
+      chesnaught:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:布里卡隆
+      cloyster:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:刺甲贝
+      cresselia:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:克雷色利亚
+      diancie:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:蒂安希
+      floette:
+        pokespec: ''
+        shop: vault:0:vault:0:4:花叶蒂
+      furret:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:大尾立
+      heatran:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:席多蓝恩
+      ho-oh:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:凤王
+      hydreigon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:三首恶龙
+      kecleon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:变隐龙
+      kyogre:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:盖欧卡
+      lumineon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:霓虹鱼
+      meganium:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:大竺葵
+      meloetta:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:美洛耶塔
+      mew:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:梦幻
+      nidoqueen:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:尼多后
+      pidgeot:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:大比鸟
+      regice:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雷吉艾斯
+      salamence:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:暴飞龙
+      shiinotic:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:灯罩夜菇
+      spectrier:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:灵幽马
+      starmie:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:宝石海星
+      staryu:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:海星星
+      sylveon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:仙子伊布
+      tentacruel:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:毒刺水母
+      togekiss:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:波克基斯
+      vanilluxe:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:双倍多多冰
+      volcarona:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:火神蛾
+      wailord:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:吼鲸王
+      weavile:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:玛狃拉
+      xerneas:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:哲尔尼亚斯
+  relic-castle:
+    customname: §6岩石流沙
+    item: 'mewtwo:0'
+    pokes:
+      camerupt:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:喷火驼
+      claydol:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:念力土偶
+      conkeldurr:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:修建老匠
+      goodra:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:黏美龙
+      hippowdon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:河马兽
+      landorus:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:土地云
+      muk:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:臭臭泥
+      nidoking:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:尼多王
+      omastar:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:多刺菊石兽
+      pyukumuku:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:拳海参
+  retro:
+    customname: §6源代码
+    item: 'mewtwo:0'
+    pokes:
+      blacephalon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:砰头小丑
+      bronzong:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:青铜钟
+      celebi:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:时拉比
+      porygon2:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:多边兽Ⅱ
+      starmie:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:宝石海星
+      tapulele:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:卡璞·蝶蝶
+      typhlosion:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:火暴兽
+  river:
+    customname: §b幻海之灵
+    item: 'mewtwo:0'
+    pokes:
+      arctovish:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:鳃鱼海兽
+      cloyster:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:刺甲贝
+      corsola:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:太阳珊瑚
+      croconaw:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:蓝鳄
+      feraligatr:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:大力鳄
+      keldeo:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:凯路迪欧
+      kubfu:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:熊徒弟
+      lapras:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:拉普拉斯
+      luvdisc:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:爱心鱼
+      milotic:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:美纳斯
+      pyukumuku:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:拳海参
+      relicanth:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:古空棘鱼
+      shellder:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:大舌贝
+      spectrier:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:灵幽马
+      starmie:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:宝石海星
+      tapufini:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:卡璞·鳍鳍
+      torkoal:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:煤炭龟
+      totodile:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:小锯鳄
+      urshifu:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:武道熊师
+  shadow:
+    customname: §d紫渊邪星
+    item: 'mewtwo:0'
+    pokes:
+      abra:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:凯西
+      accelgor:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:敏捷虫
+      alakazam:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:胡地
+      amoonguss:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:败露球菇
+      ampharos:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:电龙
+      bewear:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:穿着熊
+      charizard:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:喷火龙
+      darmanitan:
+        pokespec: ''
+        shop: vault:0:vault:0:2:达摩狒狒
+      donphan:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:顿甲
+      garchomp:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:烈咬陆鲨
+      giratina:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:骑拉帝纳
+      gogoat:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:坐骑山羊
+      goodra:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:黏美龙
+      gyarados:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:暴鲤龙
+      honchkrow:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:乌鸦头头
+      ho-oh:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:凤王
+      hydreigon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:三首恶龙
+      jellicent:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:胖嘟嘟
+      kadabra:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:勇基拉
+      kingdra:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:刺龙王
+      lapras:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:拉普拉斯
+      latias:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:拉帝亚斯
+      lucario:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:路卡利欧
+      lugia:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:洛奇亚
+      mamoswine:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:象牙猪
+      mew:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:梦幻
+      mewtwo:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:超梦
+      mudsdale:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:重泥挽马
+      naganadel:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:四颚针龙
+      phantump:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:小木灵
+      piloswine:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:长毛猪
+      raichu:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:雷丘
+      rayquaza:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:烈空坐
+      salamence:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:暴飞龙
+      scizor:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:巨钳螳螂
+      sharpedo:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:巨牙鲨
+      slaking:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:请假王
+      starmie:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:宝石海星
+      swampert:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:巨沼怪
+      swinub:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:小山猪
+      toxicroak:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:毒骷蛙
+      trevenant:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:朽木妖
+      tyranitar:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:班基拉斯
+      yveltal:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:伊裴尔塔尔
+      zoroark:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:索罗亚克
+  skeletal:
+    customname: §6雾灵白骨
+    item: 'mewtwo:0'
+    pokes:
+      bisharp:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:劈斩司令
+      blastoise:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:水箭龟
+      charizard:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:喷火龙
+      charmander:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:小火龙
+      charmeleon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:火恐龙
+      chewtle:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:咬咬龟
+      drednaw:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:暴噬龟
+      eternatus:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:无极汰那
+      farfetchd:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:大葱鸭
+      gengar:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:耿鬼
+      gyarados:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:暴鲤龙
+      hippowdon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:河马兽
+      kabutops:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:镰刀盔
+      mandibuzz:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:秃鹰娜
+      mew:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:梦幻
+      milotic:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:美纳斯
+      quagsire:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:沼王
+      rapidash:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:烈焰马
+      rayquaza:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:烈空坐
+      regidrago:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雷吉铎拉戈
+      throh:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:投摔鬼
+  slime:
+    customname: §a绿泡泡
+    item: 'mewtwo:0'
+    pokes:
+      gulpin:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:溶食兽
+      magcargo:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:熔岩蜗牛
+      muk:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:臭臭泥
+      swalot:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:吞食兽
+  snowfall:
+    customname: §a寒冰绿星
+    item: 'mewtwo:0'
+    pokes:
+      aurorus:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:冰雪巨龙
+      forretress:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:佛烈托斯
+      torterra:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:土台龟
+  soulfire:
+    customname: §b冰魂战意
+    item: 'mewtwo:0'
+    pokes:
+      aggron:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:波士可多拉
+      blacephalon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:砰头小丑
+      charizard:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:喷火龙
+      crobat:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:叉字蝠
+      darkrai:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:达克莱伊
+      emboar:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:炎武王
+      eternatus:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:无极汰那
+      excadrill:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:龙头地鼠
+      feraligatr:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:大力鳄
+      flareon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:火伊布
+      flygon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:沙漠蜻蜓
+      garchomp:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:烈咬陆鲨
+      gardevoir:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:沙奈朵
+      giratina:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:骑拉帝纳
+      gliscor:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:天蝎王
+      greninja:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:甲贺忍蛙
+      groudon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:固拉多
+      hippowdon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:河马兽
+      ho-oh:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:凤王
+      jirachi:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:基拉祈
+      kyogre:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:盖欧卡
+      lickilicky:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:大舌舔
+      mamoswine:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:象牙猪
+      misdreavus:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:梦妖
+      mismagius:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:梦妖魔
+      moltres:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:火焰鸟
+      nidoking:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:尼多王
+      ninetales:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:九尾
+      pidgeot:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:大比鸟
+      rapidash:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:烈焰马
+      rayquaza:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:烈空坐
+      reshiram:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:莱希拉姆
+      salamence:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:暴飞龙
+      sandslash:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:穿山王
+      skarmory:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:盔甲鸟
+      swampert:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:巨沼怪
+      sylveon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:仙子伊布
+      talonflame:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:烈箭鹰
+      tapubulu:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:卡璞·哞哞
+      tapufini:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:卡璞·鳍鳍
+      tapukoko:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:卡璞·鸣鸣
+      tapulele:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:卡璞·蝶蝶
+      toxapex:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:超坏星
+      typhlosion:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:火暴兽
+      tyranitar:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:班基拉斯
+      victini:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:比克提尼
+      yveltal:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:伊裴尔塔尔
+  squad:
+    customname: §f特别版
+    item: 'mewtwo:0'
+    pokes:
+      squirtle:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:杰尼龟
+      wartortle:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:卡咪龟
+      blastoise:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:水箭龟
+      shuckle:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:壶壶
+  special:
+    customname: §f战铠
+    item: 'mewtwo:0'
+    pokes:
+      aegislash:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:坚盾剑怪
+      cinderace:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:闪焰王牌
+      landorus:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:土地云
+      pikachu:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:皮卡丘
+      raichu:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:雷丘
+      wobbuffet:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:果然翁
+  starter:
+    customname: §b梦恋幻星
+    item: 'mewtwo:0'
+    pokes:
+      arcanine:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:风速狗
+      bayleef:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:月桂叶
+      blastoise:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:水箭龟
+      blaziken:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:火焰鸡
+      braixen:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:长尾火狐
+      budew:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:含羞苞
+      bulbasaur:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:妙蛙种子
+      buneary:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:卷卷耳
+      charizard:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:喷火龙
+      charmander:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:小火龙
+      charmeleon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:火恐龙
+      chesnaught:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:布里卡隆
+      chespin:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:哈力栗
+      chikorita:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:菊草叶
+      chimchar:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:小火焰猴
+      cinderace:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:闪焰王牌
+      combusken:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:力壮鸡
+      croconaw:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:蓝鳄
+      cyndaquil:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:火球鼠
+      dartrix:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:投羽枭
+      decidueye:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:狙射树枭
+      delphox:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:妖火红狐
+      dewott:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:双刃丸
+      drizzile:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:变涩蜥
+      emboar:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:炎武王
+      empoleon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:帝王拿波
+      fennekin:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:火狐狸
+      feraligatr:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:大力鳄
+      froakie:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:呱呱泡蛙
+      frogadier:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:呱头蛙
+      gallade:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:艾路雷朵
+      gardevoir:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:沙奈朵
+      greninja:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:甲贺忍蛙
+      grookey:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:敲音猴
+      grotle:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:树林龟
+      grovyle:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:森林蜥蜴
+      growlithe:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:卡蒂狗
+      incineroar:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:炽焰咆哮虎
+      infernape:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:烈焰猴
+      inteleon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:千面避役
+      ivysaur:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:妙蛙草
+      kirlia:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:奇鲁莉安
+      litten:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:火斑喵
+      lucario:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:路卡利欧
+      marshtomp:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:沼跃鱼
+      meganium:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:大竺葵
+      monferno:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:猛火猴
+      mudkip:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:水跃鱼
+      oshawott:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:水水獭
+      pignite:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:炒炒猪
+      piplup:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:波加曼
+      popplio:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:球球海狮
+      primarina:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:西狮海壬
+      prinplup:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:波皇子
+      quilava:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:火岩鼠
+      quilladin:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:胖胖哈力
+      raboot:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:腾蹴小将
+      ralts:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:拉鲁拉丝
+      rillaboom:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:轰擂金刚猩
+      riolu:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:利欧路
+      roselia:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:毒蔷薇
+      roserade:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:罗丝雷朵
+      rowlet:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:木木枭
+      samurott:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:大剑鬼
+      sceptile:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:蜥蜴王
+      scorbunny:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:炎兔儿
+      serperior:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:君主蛇
+      servine:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:青藤蛇
+      snivy:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:藤藤蛇
+      sobble:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:泪眼蜥
+      squirtle:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:杰尼龟
+      swampert:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:巨沼怪
+      tepig:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:暖暖猪
+      thwackey:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:啪咚猴
+      torchic:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:火稚鸡
+      torracat:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:炎热喵
+      torterra:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:土台龟
+      totodile:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:小锯鳄
+      treecko:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:木守宫
+      turtwig:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:草苗龟
+      typhlosion:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:火暴兽
+      venusaur:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:妙蛙花
+      wartortle:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:卡咪龟
+  steampunk:
+    customname: §6机械迷城
+    item: 'mewtwo:0'
+    pokes:
+      buizel:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:泳圈鼬
+      dragonite:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:快龙
+      ferrothorn:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:坚果哑铃
+      floatzel:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:浮潜鼬
+      froslass:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雪妖女
+      glalie:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:冰鬼护
+      golem:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:隆隆岩
+      hippowdon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:河马兽
+      lapras:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:拉普拉斯
+      magnezone:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:自爆磁怪
+      noivern:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:音波龙
+      orbeetle:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:以欧路普
+      rapidash:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:烈焰马
+      registeel:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雷吉斯奇鲁
+      salamence:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:暴飞龙
+      skarmory:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:盔甲鸟
+      terrakion:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:代拉基翁
+      torkoal:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:煤炭龟
+      zangoose:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:猫鼬斩
+  sunset:
+    customname: §d霓虹星空
+    item: 'mewtwo:0'
+    pokes:
+      azumarill:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:玛力露丽
+      blastoise:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:水箭龟
+      carracosta:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:肋骨海龟
+      eiscue:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:冰砌鹅
+      floatzel:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:浮潜鼬
+      kingdra:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:刺龙王
+      lapras:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:拉普拉斯
+      lugia:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:洛奇亚
+      milotic:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:美纳斯
+      mimikyu:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:谜拟Q
+      pelipper:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:大嘴鸥
+      primarina:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:西狮海壬
+      raikou:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雷公
+      serperior:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:君主蛇
+      starmie:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:宝石海星
+      suicune:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:水君
+      tapufini:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:卡璞·鳍鳍
+      torterra:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:土台龟
+      toxicroak:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:毒骷蛙
+      victini:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:比克提尼
+  superhero:
+    customname: §b超级英雄
+    item: 'mewtwo:0'
+    pokes:
+      blastoise:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:水箭龟
+      galvantula:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:电蜘蛛
+      grimmsnarl:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:长毛巨魔
+      incineroar:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:炽焰咆哮虎
+      lopunny:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:长耳兔
+      machamp:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:怪力
+      pikachu:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:皮卡丘
+      scizor:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:巨钳螳螂
+      wartortle:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:卡咪龟
+      zoroark:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:索罗亚克
+  sweetshop:
+    customname: §d恋爱巧克力
+    item: 'mewtwo:0'
+    pokes:
+      altaria:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:七夕青鸟
+      appletun:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:丰蜜龙
+      arctozolt:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雷鸟海兽
+      azumarill:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:玛力露丽
+      blacephalon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:砰头小丑
+      clefable:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:皮可西
+      dracozolt:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雷鸟龙
+      goodra:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:黏美龙
+      gourgeist:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:南瓜怪人
+      lapras:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:拉普拉斯
+      luvdisc:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:爱心鱼
+      miltank:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:大奶罐
+      muk:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:臭臭泥
+      primarina:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:西狮海壬
+      regieleki:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雷吉艾勒奇
+      roserade:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:罗丝雷朵
+      sableye:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:勾魂眼
+      sylveon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:仙子伊布
+      tapulele:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:卡璞·蝶蝶
+      tyranitar:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:班基拉斯
+      ursaring:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:圈圈熊
+      vanilluxe:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:双倍多多冰
+      weezing:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:双弹瓦斯
+  temple:
+    customname: §a绿灵岩渊
+    item: 'mewtwo:0'
+    pokes:
+      coalossal:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:巨炭山
+      druddigon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:赤面龙
+      groudon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:固拉多
+      guzzlord:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:恶食大王
+      haxorus:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:双斧战龙
+      kyogre:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:盖欧卡
+      lucario:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:路卡利欧
+      melmetal:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:美录梅塔
+      metagross:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:巨金怪
+      rayquaza:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:烈空坐
+      regieleki:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雷吉艾勒奇
+      regigigas:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雷吉奇卡斯
+      salamence:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:暴飞龙
+      tauros:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:肯泰罗
+      yveltal:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:伊裴尔塔尔
+  terra:
+    customname: §a破岩浑土
+    item: 'mewtwo:0'
+    pokes:
+      breloom:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:斗笠菇
+      garchomp:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:烈咬陆鲨
+      golem:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:隆隆岩
+      lucario:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:路卡利欧
+      metagross:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:巨金怪
+      mightyena:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:大狼犬
+      nidoking:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:尼多王
+      onix:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:大岩蛇
+      sableye:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:勾魂眼
+      steelix:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:大钢蛇
+      swampert:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:巨沼怪
+  thanksgiving:
+    customname: §c枫叶
+    item: 'mewtwo:0'
+    pokes:
+      appletun:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:丰蜜龙
+      dunsparce:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:土龙弟弟
+      gourgeist:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:南瓜怪人
+      guzzlord:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:恶食大王
+      ho-oh:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:凤王
+      torterra:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:土台龟
+  toon:
+    customname: §d卡通
+    item: 'mewtwo:0'
+    pokes:
+      charjabug:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:虫电宝
+      mew:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:梦幻
+      nidoking:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:尼多王
+      polteageist:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:1:怖思壶
+  toy:
+    customname: §d玩具
+    item: 'mewtwo:0'
+    pokes:
+      mimikyu:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:谜拟Q
+      raichu:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:雷丘
+      stakataka:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:垒磊石
+      ursaring:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:圈圈熊
+  tribal:
+    customname: §6远古图腾
+    item: 'mewtwo:0'
+    pokes:
+      gyarados:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:暴鲤龙
+      hitmonchan:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:快拳郎
+      mimikyu:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:谜拟Q
+      tapubulu:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:卡璞·哞哞
+      tapulele:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:卡璞·蝶蝶
+      ursaring:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:圈圈熊
+  valentine:
+    customname: §6甜蜜少女
+    item: 'mewtwo:0'
+    pokes:
+      appletun:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:丰蜜龙
+      banette:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:诅咒娃娃
+      bellossom:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:美丽花
+      cinccino:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:奇诺栗鼠
+      flapple:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:苹裹龙
+      furfrou:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:多丽米亚
+      giratina:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:骑拉帝纳
+      gliscor:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:天蝎王
+      greninja:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:甲贺忍蛙
+      jirachi:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:基拉祈
+      marshadow:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:玛夏多
+      pheromosa:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:费洛美螂
+      ribombee:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:蝶结萌虻
+  vampire:
+    customname: §c血夜之临
+    item: 'mewtwo:0'
+    pokes:
+      flapple:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:苹裹龙
+      flygon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:沙漠蜻蜓
+      gliscor:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:天蝎王
+      lunala:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:露奈雅拉
+      marshadow:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:玛夏多
+      mawile:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:大嘴娃
+      naganadel:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:四颚针龙
+      noivern:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:音波龙
+      seviper:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:饭匙蛇
+  venomous:
+    customname: §a永森之灵
+    item: 'mewtwo:0'
+    pokes:
+      blaziken:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:火焰鸡
+      breloom:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:斗笠菇
+      electivire:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:电击魔兽
+      flygon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:沙漠蜻蜓
+      landorus:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:土地云
+      muk:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:臭臭泥
+      nihilego:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:虚吾伊德
+      venusaur:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:妙蛙花
+  videogame:
+    customname: §a游戏cos
+    item: 'mewtwo:0'
+    pokes:
+      ambipom:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:双尾怪手
+      bewear:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:穿着熊
+      blacephalon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:砰头小丑
+      cacturne:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:梦歌仙人掌
+      chesnaught:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:布里卡隆
+      dragonite:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:快龙
+      fearow:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:大嘴雀
+      gallade:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:艾路雷朵
+      lycanroc:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:1:鬃岩狼人
+      melmetal:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:美录梅塔
+      noivern:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:音波龙
+      sharpedo:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:巨牙鲨
+      ursaring:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:圈圈熊
+      zacian:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:苍响
+  withered:
+    customname: §a荒野亡魂
+    item: 'mewtwo:0'
+    pokes:
+      breloom:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:斗笠菇
+      celebi:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:时拉比
+      drifblim:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:随风球
+      hydreigon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:三首恶龙
+      meloetta:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:美洛耶塔
+      mrmime:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:魔墙人偶
+  wild:
+    customname: §a其他
+    item: 'mewtwo:0'
+    pokes:
+      ampharos:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:电龙
+      arcanine:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:风速狗
+      ariados:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:阿利多斯
+      aurorus:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:冰雪巨龙
+      bewear:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:穿着熊
+      butterfree:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:巴大蝶
+      carracosta:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:肋骨海龟
+      comfey:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:花疗环环
+      copperajah:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:大王铜象
+      cufant:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:铜象
+      darmanitan:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:达摩狒狒
+      delcatty:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:优雅猫
+      delibird:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:信使鸟
+      doublade:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:双剑鞘
+      dragalge:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:毒藻龙
+      dustox:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:毒粉蝶
+      emolga:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:电飞鼠
+      flaaffy:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:茸茸羊
+      furret:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:大尾立
+      gigalith:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:庞岩怪
+      glalie:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:冰鬼护
+      golem:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:隆隆岩
+      goodra:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:黏美龙
+      hydreigon:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:三首恶龙
+      kabutops:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:镰刀盔
+      kingdra:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:刺龙王
+      lapras:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:拉普拉斯
+      liepard:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:酷豹
+      lurantis:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:兰螳花
+      magcargo:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:熔岩蜗牛
+      mareep:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:咩利羊
+      mimikyu:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:谜拟Q
+      ninetales:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:九尾
+      onix:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:大岩蛇
+      palossand:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:噬沙堡爷
+      pyukumuku:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:拳海参
+      qwilfish:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:千针鱼
+      rapidash:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:烈焰马
+      reuniclus:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:人造细胞卵
+      sandaconda:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:沙螺蟒
+      sandygast:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:沙丘娃
+      sawsbuck:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:1:萌芽鹿
+      sceptile:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:蜥蜴王
+      sentret:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:尾立
+      sharpedo:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:巨牙鲨
+      slaking:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:请假王
+      spinda:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:晃晃斑
+      steelix:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:0:大钢蛇
+      swellow:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:大王燕
+      talonflame:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:烈箭鹰
+      toxapex:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:超坏星
+      trevenant:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:朽木妖
+      victreebel:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:大食花
+      volcarona:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:火神蛾
+      wailord:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:吼鲸王
+      zebstrika:
+        pokespec: ''
+        shop: vault:0:playerpoint:1000:-1:雷电斑马

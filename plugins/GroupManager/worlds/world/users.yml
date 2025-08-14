@@ -1,0 +1,22 @@
+users:
+  5c408705-0984-303a-8b5e-17abee48d805:
+    lastname: LJXXX
+    group: Builder
+    subgroups: []
+    permissions:
+    - essentials.fly
+  beb8821e-9fd5-368e-9971-9362111ce7b4:
+    lastname: SHTXD
+    group: Builder
+    subgroups: []
+    permissions: []
+  db09681e-56cb-3da5-af71-81b38446e994:
+    lastname: 78ya
+    group: Builder
+    subgroups: []
+    permissions: []
+  example:
+    group: Builder
+    subgroups: []
+    permissions:
+    - example

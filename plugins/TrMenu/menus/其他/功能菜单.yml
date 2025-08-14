@@ -1,0 +1,137 @@
+
+Title:
+  - '&e♦&c&l快捷功能'
+
+Layout:
+    - '#########'
+    - '#`治疗` `PC` `孵化` `技能`#' 
+    - ''
+    - '#`传点` `查询` `图鉴`  #' 
+    - '####+####'
+    
+Events:
+  Open:
+    - 'sound: BLOCK_CHEST_OPEN-0.1-0'
+  Close:
+    - 'sound: BLOCK_CHEST_CLOSE-0.1-0'
+
+Button:
+  '#':
+    update: 1
+    display:
+      material: '160:1'
+      shiny: true
+      name: '&c&l我是分隔板呀！'
+      lore:
+      - '欢迎 %player_name% 欢迎回来'
+  '+':
+    update: 20
+    display:
+      material: 'FEATHER'
+      name:
+        - '&f「&a返回菜单&f」'
+    actions:
+      all: 
+        - 'op: pi' 
+  治疗:
+    update: 1
+    display:
+      material: '4096'
+      name: '&f「&d&l远程治疗&f」'
+      lore:
+        - '&7&m        &7「&f介绍&7」&m        '
+        - ''
+        - '&b▣ &6治疗您的精灵 &b▣ '
+        - ''
+        - '&b▣ &c每次扣除300金币 &b▣ '
+    actions:
+      all:
+        - 'op: pokeheal' 
+        - 'op: eco take %player_name% 300'
+  PC:
+    update: 1
+    display:
+      material: '4102'
+      name: '&f「&d&l远程PC&f」'
+      lore:
+        - '&7&m        &7「&f介绍&7」&m        '
+        - ''
+        - '&b▣ &6打开您的精灵电脑 &b▣ '
+        - ''
+        - '&b▣ &cVIP权限 &b▣ '
+    actions:
+     all:
+        - 'command: pc' 
+        - 'close'
+  孵化:
+    update: 1
+    display:
+      material: '383'
+      name: '&f「&d&l孵化/繁殖屋&f」'
+      lore:
+        - '&7&m        &7「&f介绍&7」&m        '
+        - ''
+        - '&b▣ &6可进行线上繁殖/孵化 &b▣ '
+        - ''
+        - '&b▣ &eVIP玩家有特殊加成 &b▣ '
+        - ''
+        - '&b▣ &c会有较大概率继承特殊形态/闪光(非VIP) &b▣ '
+    actions:
+      all:
+        - 'op: trmenu open 繁殖系统' 
+  技能:
+    update: 1
+    display:
+      material: '5357'
+      name: '&f「&d&l技能学习&f」'
+      lore:
+        - '&7&m        &7「&f介绍&7」&m        '
+        - ''
+        - '&b▣ &6可进行技能回忆/学习 &b▣ '
+        - ''
+        - '&b▣ &e左/右键 每次学习/回忆技能消耗2000金币 &b▣ '
+    actions:
+      all:
+        - 'op: pcr open'
+        - 'close'
+  传点:
+    update: 1
+    display:
+      material: '355:3'
+      name: '&f「&d&l传送点设置&f」'
+      lore:
+        - '&7&m        &7「&f介绍&7」&m        '
+        - ''
+        - '&b▣ &6普通玩家可设置3个传送点 &b▣ '
+        - ''
+        - '&b▣ &eVIP玩家可设置9个 &b▣ '
+    actions:
+      all:
+        - 'open: 家'
+  查询:
+    update: 1
+    display:
+      material: '4597'
+      name: '&f「&d&l精灵查询&f」'
+      lore:
+        - '&7&m        &7「&f介绍&7」&m        '
+        - ''
+        - '&b▣ &6查询精灵/Mega/神兽刷新 &b▣ '
+        - ''
+        - '&b▣ &e在不同的地方会刷新不同的精灵 &b▣ '
+    actions:
+      all:
+        - 'open: 查询'
+  图鉴:
+    update: 1
+    display:
+      material: '5354'
+      name: '&f「&d&l便捷图鉴&f」'
+      lore:
+        - '&7&m        &7「&f介绍&7」&m        '
+        - ''
+        - '&b▣ &6查询精灵星级图鉴 &b▣ '
+        - ''
+    actions:
+      all:
+        - 'op: tj'

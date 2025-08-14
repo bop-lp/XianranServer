@@ -1,0 +1,5 @@
+permission: "&c权限不足,无法点击此按钮"
+# 是否启用 papi 变量
+papi:
+  # 是否在 UI 文本上启用papi变量 | 启用以后可以直接在 UI文本 上使用papi变量
+  text: true

@@ -1,0 +1,137 @@
+# Here you can change all the messages to your wishes
+Messages:
+  Commands:
+    NoPlayer: '%PREFIX% &c只有玩家才能执行此命令!'
+    NoPermission: '%PREFIX% &c您没有执行此命令的权限!'
+    UnknownCommand: '%PREFIX% &c未知命令 请输入指令查看帮助! --> /friends help'
+    WrongUsage: '%PREFIX% &cWrong usage! --> %USAGE%'
+    Help:
+      PageError: '%PREFIX% &c此页面不存在!'
+      Page1:
+        '0': '%PREFIX% &c[&6Page1&c]------------------------------------'
+        '1': '%PREFIX% &3/f add <Player> &f| 添加某玩家为好友'
+        '2': '%PREFIX% &3/f remove <Player> &f| 删除某个好友'
+        '3': '%PREFIX% &3/f block <Player> &f| 屏蔽某个玩家'
+        '4': '%PREFIX% &3/f accept <Player> &f|同意某个请求'
+        '5': '%PREFIX% &3/f deny <Player> &f| 拒绝某个请求'
+        '6': '%PREFIX% &3/f acceptall &f| 同意所有请求'
+        '7': '%PREFIX% &c-------------------------------------------'
+        '8': '%PREFIX% &3More Commands --> /f help 2'
+        '9': '%PREFIX% &c-------------------------------------------'
+      Page2:
+        '0': '%PREFIX% &c[&6Page2&c]------------------------------------'
+        '1': '%PREFIX% &3/f unblock <Player> &f| 解除玩家的屏蔽'
+        '2': '%PREFIX% &3/f toggle requests &f| 切换请求'
+        '3': '%PREFIX% &3/f toggle <chat|msg> &f| 切换聊天或消息'
+        '4': '%PREFIX% &3/f toggle jumping &f| 切换传送'
+        '5': '%PREFIX% &3/f toggle spychat &f| 切换开关'
+        '6': '%PREFIX% &3/f list &f| 朋友列表'
+        '7': '%PREFIX% &c-------------------------------------------'
+        '8': '%PREFIX% &3More Commands --> /f help 3'
+        '9': '%PREFIX% &c-------------------------------------------'
+      Page3:
+        '0': '%PREFIX% &c[&6Page3&c]------------------------------------'
+        '1': '%PREFIX% &3/f jump <Player> &f| 传送到朋友面前'
+        '2': '%PREFIX% &3/f info &f| 查看一些信息'
+        '3': '%PREFIX% &3/msg <Player> <Message> &f| 发送一个信息'
+        '4': '%PREFIX% &c-------------------------------------------'
+    Reload: '%PREFIX% &a插件已成功重新加载!'
+    PlayerUnknown: '%PREFIX% &c此玩家不存在!'
+    MSG:
+      NoFriend: '%PREFIX% &c%NAME% 必须是您的朋友才能给他发私人信息!'
+      PlayerOffline: '%PREFIX% &c%NAME% 所选玩家不在线!'
+      NoMSG: '%PREFIX% &c%NAME% 不允许朋友给他发信息!'
+      Send: '%PREFIX%&f &6你: &f-> &6%NAME%: &f%MESSAGE%'
+      Format: '%PREFIX%&f &6%NAME% &f-> &6你: &f%MESSAGE%'
+    Chat:
+      Enter: '%PREFIX% &a您进入了朋友聊天!'
+      Leave: '%PREFIX% &c您退出了朋友聊天!'
+    Add:
+      SendSelf: '%PREFIX% &c您无法向自己发送请求!'
+      PlayerUnknown: '%PREFIX% &c这个玩家不存在!'
+      AlreadyFriends: '%PREFIX% &c%NAME% 已经是您的好友!'
+      AlreadyRequested: '%PREFIX% &c您已经发送了一个请求给 %NAME%!'
+      Blocked:
+        Self: '%PREFIX% &c你屏蔽了 %NAME%!'
+        Other: '%PREFIX% &c您无法将请求发送到 %NAME%!'
+      LimitReached:
+        Self: '%PREFIX% &c你已经达到了朋友的最大数量!'
+        Other: '%PREFIX% &c%NAME% 已经达到了朋友的最大数量!'
+      DisabledRequests: '%PREFIX% &c%NAME% 不希望你给他发请求!'
+      Add:
+        Requester: '%PREFIX% &a您将好友请求发送到 &3%NAME%&a!'
+        ToAdd:
+          '0': '%PREFIX% &c---------------------------------------------'
+          '1': '%PREFIX% &a您收到来自 &3%NAME%&a 的好友请求!'
+          '2': '%PREFIX% &2%接受按钮% &c%拒绝按钮%'
+          '3': '%PREFIX% &c---------------------------------------------'
+        AcceptButton: '&2[接受]'
+        AcceptHover: '&2单击此处接受请求!'
+        DenyButton: '&c[拒绝]'
+        DenyHover: '&c单击此处拒绝请求!'
+    Deny:
+      NoRequest: '%PREFIX% &c您没有来自的请求 %NAME%!'
+      Deny:
+        Denier: '%PREFIX% &7您拒绝了来自的请求 %NAME%!'
+        Requester: '%PREFIX% &c%NAME% 拒绝你的请求!'
+    Accept:
+      NoRequest: '%PREFIX% &c您没有来自的请求 %NAME%!'
+      NoRequests: '%PREFIX% &c您没有任何请求!'
+      LimitReached:
+        Self: '%PREFIX% &c你已经达到了朋友的最大数量!'
+        Other: '%PREFIX% &c%NAME% 已经达到了朋友的最大数量!'
+      Accept: '%PREFIX% &a%NAME% 现在是你的朋友!'
+    Remove:
+      NoFriends: '%PREFIX% &c%NAME% 不是你的朋友!'
+      Remove: '%PREFIX% &c%NAME% 不再是你的朋友了!'
+    Block:
+      AlreadyBlocked: '%PREFIX% &c%NAME% 已经被屏蔽了!'
+      UnknownPlayer: '%PREFIX% &c%NAME% 不存在!'
+      BlockSelf: '%PREFIX% &c你不能屏蔽你自己!'
+      Block:
+        Self: '%PREFIX% &7你成功屏蔽了 %NAME% ，已删除玩家!'
+    Unblock:
+      NotBlocked: '%PREFIX% &c%NAME% 没有被屏蔽!'
+      Unblock: '%PREFIX% &7你取消了对 %NAME% 的屏蔽!'
+    Toggle:
+      NoOption: '%PREFIX% &c未知选项! -> <requests|chat|jumping>'
+      ToggleRequests: '%PREFIX% &a您切换了请求!'
+      ToggleChat: '%PREFIX% &a您切换了好友聊天!'
+      ToggleJumping: '%PREFIX% &a您切换了传送!'
+      ToggleMsg: '%PREFIX% &a您切换了私人信息!'
+      ToggleSpyChat:
+        Toggle: '%PREFIX% &aspychat现在已启用!'
+        Disabled: '%PREFIX% &cspychat现在已禁用!'
+    Jump:
+      Denied: '%PREFIX% &c此服务器上已禁用传送!'
+      PlayerOffline: '%PREFIX% &c%NAME% 似乎离线了!'
+      NoFriends: '%PREFIX% &c%NAME% 必须是你的朋友才能传送到他的位置!'
+      Disabled: '%PREFIX% &c%NAME% 不想让朋友传送到他的位置!'
+      Jump:
+        Jumper: '%PREFIX% &a你传送到了 %NAME% 的位置!'
+        ToJump: '%PREFIX% &a%NAME% 传送到你的位置!'
+    List:
+      '0': '%PREFIX% &3Online &7(&c%ONLINE_COUNT%&7): &a%ONLINE%'
+      '1': '%PREFIX% &3Offline &7(&c%OFFLINE_COUNT%&7): &7%OFFLINE%'
+  Favorites:
+    Add: '%PREFIX% &a您已成功添加 %NAME% 你的关注!'
+    Remove: '%PREFIX% &7你删除了 %NAME% 从你的关注!'
+  GUI:
+    NoMorePages: '%PREFIX% &c没有更多的页面了!'
+    FirstPage: '%PREFIX% &c你已经在第一页了!'
+  Status:
+    TooFast: '%PREFIX% &c您只能每10分钟更改一次状态!'
+    ChangeStatus: '%PREFIX% &a您已成功更改状态!'
+    Clear:
+      UnknownPlayer: '%PREFIX% &c这个玩家有''''nt 选择状态!'
+      Clear: '%PREFIX% &3%PLAYER%&a''''s 状态已清除!'
+  Nickname:
+    Remove: '%PREFIX% &7您已成功从中删除昵称 &3%NAME%&7!'
+    NoNick: '%PREFIX% &c您还没有给 &3%NAME% &c设置昵称!'
+    SetNick: '%PREFIX% &a您已经给 &3%NAME%&a''s 设置昵称为 &3%NICK%&a!'
+  FriendQuit: '%PREFIX% &3%PLAYER% &c现在离线了!'
+  FriendJoin: '%PREFIX% &3%PLAYER% &a现在在线了!'
+  FriendChatFormat: '%PREFIX% &3%PLAYER% &c>> &f%MESSAGE%'
+  FriendChatDisabled: '%PREFIX% &c您禁用了好友聊天!'
+  RequestNotification: '%PREFIX% &a您打开了 &7(&3%REQUESTS%&7) &a 朋友请求!'
+  SendPartyInvite: '%PREFIX% &a您已将邀请发送到 &3%NAME%&a!'

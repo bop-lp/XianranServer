@@ -1,0 +1,18 @@
+#精灵重铸需要消耗的金钱
+Money: 50000
+name: "&a%name%"
+Message:
+  Title: "&a阿木博士"
+  Air: "&c空气或蛋无法重铸"
+  Reforged: "§6ル提示 §f>>  &c已重铸您的精灵个体"
+  NotMoney: "§6ル提示 §f>>  &c你的金币不足！"
+  open: ""
+  reload: "§6ル提示 §f>>  &c已完成重载"
+info:
+  - "&a ▶ &b个体信息&f(&e进度: &f%IVS_SUM%&f)"
+  - "&f  ▪ &a血量:&f %IVS_HP% &a攻击:&f %IVS_Attack%"
+  - "&f  ▪ &a速度:&f %IVS_Speed% &a防御:&f %IVS_Defence%"
+  - "&f  ▪ &a特攻:&f %IVS_SpecialAttack% &a特防:&f %IVS_SpecialDefence%"
+  - ""
+  - "&b重铸价格: &650000金币"
+  - "&a点击重铸个体"

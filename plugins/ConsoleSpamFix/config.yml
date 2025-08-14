@@ -1,0 +1,57 @@
+#所有含有关键字/句的信息都将不会出现在控制台和日志文件里
+#每行对应一个关键字/句，多个关键词/句请分多行输入
+#注意：不必将需要屏蔽的句子整句输入
+#插件会屏蔽所有含有关键词的控制台信息
+# 举个例子:
+#
+# Messages-To-Hide-Filter:
+# - 'WARNING: unlocalizedName'
+#
+# 所有含有WARNING: unlocalizedName的信息都不会出现在控制台和日志文件里
+# 不必将想屏蔽的信息整句打上去，但是输入的部分越多，插件就能过滤得越准确
+
+Messages-To-Hide-Filter:
+- 'WARNING: unlocalizedName'
+- 'moved wrongly'
+- 'at'
+- 'ERROR'
+- 'java'
+- 'unknown'
+- 'failed'
+- 'Null'
+- 'WARN'
+- 'invalid' 
+- 'Ambiguity'
+- 'mojiang'
+- 'noppes'
+- 'mojang'
+- 'undefined option'
+- '操作成功'
+- 'You changed player'
+- '命令格式错误'
+- 'Please repotr this'
+- 'error in Gym NPC'
+- 'null'
+- 'Missing NPC'
+- 'Could not pass event'
+- 'Bad TileEntity'
+- 'Possible name conflict'
+- 'the name of the tool'
+- 'There are no aliases'
+- 'CustomNPCs'
+- 'Registry Block'
+- 'Registry'
+- 'Welcome'
+- 'This server'
+- '警告'
+- '无'
+- 'HolographicDisplays'
+- 'Please check the stacktrace in debug.log and report the author.'
+- 'A Mod/Plugin try to async update block, it will be executed safely on the main server thread until return!'
+
+#支持颜色和格式代码
+#Minecraft颜色和格式代码参考: [url=http://minecraft.gamepedia.com/Formatting_codes]http://minecraft.gamepedia.com/Formatting_codes[/url] 
+ChatMessages:
+NoPermission: '&4[系统] &c你没有这个权限哦!'
+CmdHelp: '&4[系统] &c你可以使用：&6 /csf reload'
+CmdReload: '&2[系统] &a成功载入配置文件!'

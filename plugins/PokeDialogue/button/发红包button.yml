@@ -1,0 +1,5 @@
+name: 发红包button
+text: 打开
+commands:
+- op:core opengui %player% 红包界面
+permission: ''

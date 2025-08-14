@@ -1,0 +1,6 @@
+help:
+  list:
+    - text: "&7[&b系统&7]&eEsc键打开菜单" 
+      type: 0 
+      lore: "" 
+      content: ""

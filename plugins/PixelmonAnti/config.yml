@@ -1,0 +1,7 @@
+AntiSendPokemonWorldName:
+  - game
+AntiRidePokemonWorldName:
+  - f1
+  - spawn
+AntiSendMessage: §6ル提示 §f>> 你不可以在这个世界放出宝可梦哦！！
+AntiRideMessage: §6ル提示 §f>> 你不可以在这个世界骑宝可梦哦！！

@@ -1,0 +1,16 @@
+## ColorMOTD v1.5.3 Config
+# http://www.mcbbs.net/thread-448326-1-1.html
+Motd:
+- '&b欢迎来到仙染宝可梦技术Q:2134377916'
+OnlineMsg: '&a在线人数 &6%ONLINE%&7/&6%MAXPLAYER%'
+Players:
+- '&b团队制作中'
+- '&a打造属于你的冒险者之遗'
+ServiceModeMOTD: '&c服务器维护中,请等待维护完成...'
+ServiceModeKickCause: '&c服务器维护中,请等待维护完成再进入服务器!'
+useBungeeCord: false
+redisBungee: false
+AttributionServer: taobao
+TPSFormat: '0.0'
+showDelay: false
+UpdateChecker: true

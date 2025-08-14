@@ -1,0 +1,59 @@
+# 检测间隔
+CheckDelay: 10
+# 提示内容
+Message:
+  prefix: "ル&b图鉴系统 &f// "
+  wrong-player: "ル&c玩家不在线!"
+  args-player: "ル&c请输入玩家名!"
+  args-pokemon: "ル&c请输入精灵名!"
+  wrong-pokemon: "ル&c精灵不存在, 请确认精灵名正确!"
+  reload: "ル&a插件配置重置完成!"
+  success: "ル&a图鉴操作成功!"
+  delay: "ル&c正在检测冷却中, 请稍等再试试!"
+  check: "ル&a成功解锁 &f%amount% &a个图鉴!"
+# 某个星级图鉴奖励
+Stars:
+  1s:
+    - "points give %player% 1000"
+  2s: 
+    - "points give %player% 2000"
+  3s:
+    - "points give %player% 2000"
+  4s:
+    - "points give %player% 2000"
+  5s:
+    - "points give %player% 3000"
+  6s:
+    - "points give %player% 3000"
+  7s:
+    - "points give %player% 5000"
+  8s:
+    - "points give %player% 3000"
+# 星级图鉴奖励 Lore 中显示的内容
+Info:
+  1s:
+    - " &f  - &b钻石 &7x&f&l1000 "
+  2s:
+    - " &f  - &b钻石 &7x&f&l2000 "
+  3s:
+    - " &f  - &b钻石 &7x&f&l2000 "
+  4s:
+    - " &f  - &b钻石 &7x&f&l2000 "
+  5s:
+    - " &f  - &b钻石 &7x&f&l3000 "
+  6s:
+    - " &f  - &b钻石 &7x&f&l3000 "
+  7s:
+    - " &f  - &b钻石 &7x&f&l5000"
+  8s:
+    - " &f  - &b钻石 &7x&f&l3000 "
+# 星级图鉴奖励所显示的 Lore
+Lore:
+  - "&f"
+  - " &f▶ 图鉴介绍:"
+  - " &f  - &a图鉴附魔那就是已达成的 "
+  - " &b▶ &f图鉴奖励: &f%reward% "
+  - " &b▶ &f奖励状态: &f%stats% "
+  - " &d"
+  - " &e 点击领取奖励 &a✔ "
+  - "&b"

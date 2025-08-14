@@ -1,0 +1,12 @@
+UID34:
+  commands:
+  - eco give %player% 2000
+  use: false
+  GetTime: 1642219381543
+  UseTime: 0
+UID28:
+  commands:
+  - eco give %player% 2000
+  use: false
+  GetTime: 1641009780355
+  UseTime: 0

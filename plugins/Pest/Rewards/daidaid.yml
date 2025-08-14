@@ -1,0 +1,13 @@
+UID36:
+  commands:
+  - eco give %player% 2000
+  use: false
+  GetTime: 1642219381544
+  UseTime: 0
+UID40:
+  commands:
+  - pokegive %player% Butterfree s
+  - eco give %player% 5000
+  use: false
+  GetTime: 1643688180143
+  UseTime: 0

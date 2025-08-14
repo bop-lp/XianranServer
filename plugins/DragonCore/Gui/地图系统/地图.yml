@@ -1,0 +1,158 @@
+match: "地图"
+allowEscClose: false
+Functions:
+  keyPress: "(方法.取当前按下键=='E' || 方法.取当前按下键=='ESCAPE')?{方法.异步执行方法('关闭界面');}:10"
+  open: |-
+    方法.异步执行方法('每秒重新计算绘制起始点和更新变量');
+
+  关闭界面: |-
+    界面变量.关闭时间=方法.取当前时间;
+    方法.延时(100);
+    方法.关闭界面;
+    
+
+  每秒重新计算绘制起始点和更新变量: |-
+    界面变量.x=(方法.取屏幕宽度-方法.取组件值('背景_texture','width'))/2;
+    界面变量.y=(方法.取屏幕高度-方法.取组件值('背景_texture','height'))/2;
+    方法.更新变量值('vault_eco_balance_fixed');
+    方法.更新变量值('playerpoints_points');
+    方法.更新变量值('localtime_time');
+    方法.更新变量值('pokepapi_ndexfindpercent','vault_prefix','renamecard_name','vault_suffix','combatpower_me','combatpower_玩家排名','UserPrefix_prefix','deluxetags_tag','localtime','doomsdayverify_verified_是_不','ap_frozen:max','ap_frozen_intensity:max','ap_lightning:max','ap_lightning_damage','ap_sunder_armor:max','ap_see_through:max','ap_break_shield:max','ap_armor:max','ap_defense','ap_pvp_defense','ap_pve_defense','ap_crit_resist:max','ap_vampire_resist:max','ap_reflection:max','ap_reflection_rate:max','ap_dodge:max','ap_shield_block:max','ap_remote_immune:max','ap_health:max','ap_restore','ap_restore_ratio:max','ap_accumulate_addition:max','ap_accumulate_disturb:max','ap_moving:max','ap_exp_addition:max','ap_summon_intensity:max','ap_shoot_speed:max','ap_shoot_spread:max','ap_shoot_through:max','ap_combatpower');
+    方法.延时(1000);
+    方法.异步执行方法('每秒重新计算绘制起始点和更新变量');
+
+
+背景_texture:
+  x: "界面变量.x-1"
+  y: "界面变量.y-1"
+  alpha: "方法.取界面存活时间/00"
+  width: "500"
+  height: "265"
+  texture: "传送/ui_10.png"
+  actions:
+    preRender: "(界面变量.关闭时间>0) ? {界面变量.y = 界面变量.x+方法.取当前时间-界面变量.关闭时间;}:0;"
+
+  
+钻石_label:
+  x: "界面变量.x+400"
+  y: "界面变量.y+22"
+  texts: "方法.合并文本('§f',方法.取变量('playerpoints_points'))"
+  alpha: "方法.取界面存活时间/700"
+  tip:
+    - "钻石"
+  scale: 1.2
+充值_texture:
+  x: "界面变量.x+450"
+  y: "界面变量.y+20"
+  width: "15"
+  height: "15"
+  texture: "菜单/cz.png"
+  textureHovered: "菜单/czc.png"
+  actions:
+    click: "方法.关闭界面;方法.执行按键指令('充值')"
+  tip:
+    - "充值"
+
+金币_label:
+  x: "界面变量.x+290"
+  y: "界面变量.y+22"
+  texts: "方法.合并文本('§f',方法.取变量('vault_eco_balance_fixed'))"
+  alpha: "方法.取界面存活时间/700"
+  tip:
+    - "金币"
+  scale: 1.2
+返回按钮_texture:
+  x: "界面变量.x+466"
+  y: "界面变量.y+16"
+  texture: "商城/fh.png"
+  textureHovered: "商城/fhc.png"
+  width: "20"
+  height: "20"
+  tip:
+    - "&7返回菜单"
+  actions:
+    click_left: "方法.执行按键指令('菜单')"
+    
+星光大陆_texture:
+  x: "界面变量.x+380"
+  y: "界面变量.y+120"
+  width: "80"
+  height: "32"
+  texture: "传送/1.png"
+  textureHovered: "传送/1c.png"
+  actions:
+    click: "方法.关闭界面;方法.聊天('/spawn')"
+  tip:
+    - "星光大陆"
+    
+精灵世界_texture:
+  x: "界面变量.x+90"
+  y: "界面变量.y+80"
+  width: "80"
+  height: "32"
+  texture: "传送/2.png"
+  textureHovered: "传送/2c.png"
+  actions:
+    click: "方法.关闭界面;方法.执行按键指令('精灵世界')"
+  tip:
+    - "精灵世界"
+    
+地狱_texture:
+  x: "界面变量.x+280"
+  y: "界面变量.y+60"
+  width: "50"
+  height: "20"
+  texture: "传送/3.png"
+  textureHovered: "传送/3c.png"
+  actions:
+    click: "方法.关闭界面;方法.执行按键指令('地狱')"
+  tip:
+    - "地狱空间"
+    
+下届_texture:
+  x: "界面变量.x+368"
+  y: "界面变量.y+60"
+  width: "50"
+  height: "20"
+  texture: "传送/4.png"
+  textureHovered: "传送/4c.png"
+  actions:
+    click: "方法.关闭界面;方法.执行按键指令('下届')"
+  tip:
+    - "下届空间"
+
+虫洞_texture:
+  x: "界面变量.x+320"
+  y: "界面变量.y+90"
+  width: "50"
+  height: "20"
+  texture: "传送/5.png"
+  textureHovered: "传送/5c.png"
+  actions:
+    click: "方法.关闭界面;方法.执行按键指令('虫洞')"
+  tip:
+    - "虫洞空间"
+
+锻炼岛_texture:
+  x: "界面变量.x+260"
+  y: "界面变量.y+180"
+  width: "50"
+  height: "20"
+  texture: "传送/6.png"
+  textureHovered: "传送/6c.png"
+  actions:
+    click: "方法.关闭界面;方法.执行按键指令('锻炼岛')"
+  tip:
+    - "锻炼岛"
+
+家园_texture:
+  x: "界面变量.x+320"
+  y: "界面变量.y+160"
+  width: "50"
+  height: "20"
+  texture: "传送/7.png"
+  textureHovered: "传送/7c.png"
+  actions:
+    click: "方法.关闭界面;方法.执行按键指令('家园')"
+  tip:
+    - "家园世界"

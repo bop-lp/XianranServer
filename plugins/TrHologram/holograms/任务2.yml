@@ -1,0 +1,10 @@
+viewDistance: '30'
+viewCondition: 'null'
+location: spawn,56.4,73.4,207.0
+contents:
+- '&a提示:'
+- '&m                    '
+- '&b新手任务做到这将没有导航'
+- '&m                    '
+- '&b请按&f<&eL键&f>&b查看&c任务坐标'
+- '&m                    '

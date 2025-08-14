@@ -1,0 +1,5 @@
+name: 每日任务button
+text: 打开
+commands:
+- op:trmenu open 任务
+permission: ''

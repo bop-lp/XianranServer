@@ -1,0 +1,83 @@
+Title:
+  - '&f<&c&l活跃度商店&f>'
+
+Layout:
+  - - '*********'
+    - '* 5 3 1 *'
+    - '*xxxxxxx*'
+    - '****+****'
+
+Bindings:
+  Commands:
+    - 'pbeat'
+    
+Events:
+  Close:
+    - 'sound: BLOCK_CHEST_CLOSE-0.1-0'
+
+Button:
+  '*':
+    update: 1
+    display:
+      mats: '160:15'
+      name: '&a余额信息'
+      lore:
+      - ''
+      - ' &b剩余钻石: &f%playerpoints_points%  '
+      - ' &e剩余活跃度: &f%NyEconomy_活跃度%  '
+      - ''
+  +:
+    update: 1
+    display:
+      mats: 'FEATHER'
+      name: '&7关闭'
+      lore: []
+    actions:
+      all:
+        - 'close'
+  1:
+    update: 1
+    display:
+      mats: 'PIXELMON_N_SOLARIZER'
+      name: '&b神兽携带物道具'
+      lore:
+      - '&F&m         &F&m        &F&m         &F&m        '
+      - ' &b▣ &f<&c神兽道具&f> &a可用活跃度购买 &b▣  '
+      - ''
+      - ' &b▣ &f<&d在线/签到/任务&f> &e即可获得活跃度 &b▣  ' 
+      - '&F&m         &F&m        &F&m         &F&m        '
+    actions:
+      left:
+          actions:
+            - 'open: 活跃度神兽'
+  3:
+    update: 1
+    display:
+      mats: 'PIXELMON_EXP_SHARE'
+      name: '&b普通携带物道具'
+      lore:
+      - '&F&m         &F&m        &F&m         &F&m        '
+      - ' &b▣ &f<&c携带道具&f> &a可用活跃度购买 &b▣  '
+      - ''
+      - ' &b▣ &f<&d在线/签到/任务&f> &e即可获得活跃度 &b▣  ' 
+      - '&F&m         &F&m        &F&m         &F&m        '
+    actions:
+      left:
+          actions:
+            - 'open: 活跃度普通'
+  5:
+    update: 1
+    display:
+      mats: '4628'
+      name: '&b使用/强化道具'
+      lore:
+      - '&F&m         &F&m        &F&m         &F&m        '
+      - ' &b▣ &f<&c强化精灵道具&f> &a可用活跃度购买 &b▣  '
+      - ''
+      - ' &b▣ &f<&d在线/签到/任务&f> &e即可获得活跃度 &b▣  ' 
+      - '&F&m         &F&m        &F&m         &F&m        '
+    actions:
+      left:
+          actions:
+            - 'open: 活跃度其他'
+  

@@ -1,0 +1,5 @@
+#这里可以设置全服ActionBar通报
+#这个ActionBar消息将
+GolbalActionBar:
+     use: false
+     text: '有玩家进入了服务器！'

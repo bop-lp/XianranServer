@@ -1,0 +1,18 @@
+{
+    "cols": [
+        [
+            {
+                "field": "id", 
+                "hide": true 
+            },
+            {
+                "field": "code", 
+                "title": "角色编号" 
+            },
+            {
+                "field": "name", 
+                "title": "角色名称" 
+            }
+        ]
+    ]
+}

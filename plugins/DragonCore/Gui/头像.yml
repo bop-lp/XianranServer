@@ -1,0 +1,139 @@
+match: "头像"
+allowEscClose: false
+Functions:
+  keyPress: "(方法.取当前按下键=='E' || 方法.取当前按下键=='ESCAPE')?{方法.异步执行方法('关闭界面');}:10"
+  open: |-
+    方法.异步执行方法('每秒重新计算绘制起始点和更新变量');
+
+
+  关闭界面: |-
+    界面变量.关闭时间=方法.取当前时间;
+    方法.延时(100);
+    方法.关闭界面;
+    
+
+  每秒重新计算绘制起始点和更新变量: |-
+    界面变量.x=(方法.取屏幕宽度-方法.取组件值('背景_texture','width'))/2;
+    界面变量.y=(方法.取屏幕高度-方法.取组件值('背景_texture','height'))/2;
+    方法.更新变量值('vault_eco_balance_fixed');
+    方法.更新变量值('playerpoints_points');
+    方法.更新变量值('localtime_time');
+    方法.更新变量值('pokepapi_ndexfindpercent','vault_prefix','renamecard_name','vault_suffix','combatpower_me','combatpower_玩家排名','ap_crit_rate:max','ap_vampire:max','ap_vampire_rate:max','ap_hit:max','ap_frozen:max','ap_frozen_intensity:max','ap_lightning:max','ap_lightning_damage','ap_sunder_armor:max','ap_see_through:max','ap_break_shield:max','ap_armor:max','ap_defense','ap_pvp_defense','ap_pve_defense','ap_crit_resist:max','ap_vampire_resist:max','ap_reflection:max','ap_reflection_rate:max','ap_dodge:max','ap_shield_block:max','ap_remote_immune:max','ap_health:max','ap_restore','ap_restore_ratio:max','ap_accumulate_addition:max','ap_accumulate_disturb:max','ap_moving:max','ap_exp_addition:max','ap_summon_intensity:max','ap_shoot_speed:max','ap_shoot_spread:max','ap_shoot_through:max','ap_combatpower');
+    方法.延时(1000);
+    方法.异步执行方法('每秒重新计算绘制起始点和更新变量');
+
+
+背景_texture:
+  x: "界面变量.x-1"
+  y: "界面变量.y-1"
+  alpha: "方法.取界面存活时间/300"
+  width: "500"
+  height: "265"
+  texture: "商城/ui_5.png"
+  actions:
+    preRender: "(界面变量.关闭时间>0) ? {界面变量.y = 界面变量.x+方法.取当前时间-界面变量.关闭时间;}:0;"
+  
+钻石_label:
+  x: "界面变量.x+400"
+  y: "界面变量.y+22"
+  texts: "方法.合并文本('§f',方法.取变量('playerpoints_points'))"
+  alpha: "方法.取界面存活时间/700"
+  tip:
+    - "钻石"
+  scale: 1.2
+充值_texture:
+  x: "界面变量.x+450"
+  y: "界面变量.y+20"
+  width: "15"
+  height: "15"
+  texture: "菜单/cz.png"
+  textureHovered: "菜单/czc.png"
+  actions:
+    click: "方法.关闭界面;方法.执行按键指令('充值')"
+  tip:
+    - "充值"
+
+金币_label:
+  x: "界面变量.x+290"
+  y: "界面变量.y+22"
+  texts: "方法.合并文本('§f',方法.取变量('vault_eco_balance_fixed'))"
+  alpha: "方法.取界面存活时间/700"
+  tip:
+    - "金币"
+  scale: 1.2
+    
+
+
+1-1_slot:
+  x: "界面变量.x+30.5"
+  y: "界面变量.y+50.5"
+  identifier: "container_0"
+  alpha: "方法.取界面存活时间/700"
+  scale: 4.4
+1-2_slot:
+  x: "界面变量.x+120.5"
+  y: "界面变量.y+50.5"
+  identifier: "container_1"
+  alpha: "方法.取界面存活时间/700"
+  scale: 4.4
+1-3_slot:
+  x: "界面变量.x+210.5"
+  y: "界面变量.y+50.5"
+  identifier: "container_2"
+  alpha: "方法.取界面存活时间/700"
+  scale: 4.4
+1-4_slot:
+  x: "界面变量.x+300.5"
+  y: "界面变量.y+50.5"
+  identifier: "container_3"
+  alpha: "方法.取界面存活时间/700"
+  scale: 4.4
+1-5_slot:
+  x: "界面变量.x+390.5"
+  y: "界面变量.y+50.5"
+  identifier: "container_4"
+  alpha: "方法.取界面存活时间/700"
+  scale: 4.4
+1-6_slot:
+  x: "界面变量.x+30.5"
+  y: "界面变量.y+140.5"
+  identifier: "container_5"
+  alpha: "方法.取界面存活时间/700"
+  scale: 4.4
+1-7_slot:
+  x: "界面变量.x+120.5"
+  y: "界面变量.y+140.5"
+  identifier: "container_6"
+  alpha: "方法.取界面存活时间/700"
+  scale: 4.4
+1-8_slot:
+  x: "界面变量.x+210.5"
+  y: "界面变量.y+140.5"
+  identifier: "container_7"
+  alpha: "方法.取界面存活时间/700"
+  scale: 4.4
+1-9_slot:
+  x: "界面变量.x+300.5"
+  y: "界面变量.y+140.5"
+  identifier: "container_8"
+  alpha: "方法.取界面存活时间/700"
+  scale: 4.4
+1-10_slot:
+  x: "界面变量.x+390.5"
+  y: "界面变量.y+140.5"
+  identifier: "container_9"
+  alpha: "方法.取界面存活时间/700"
+  scale: 4.4
+
+    
+返回按钮_texture:
+  x: "界面变量.x+466"
+  y: "界面变量.y+16"
+  texture: "商城/fh.png"
+  textureHovered: "商城/fhc.png"
+  width: "20"
+  height: "20"
+  tip:
+    - "&7返回菜单"
+  actions:
+    click_left: "方法.执行按键指令('菜单')"

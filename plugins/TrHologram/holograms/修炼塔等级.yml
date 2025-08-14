@@ -1,0 +1,12 @@
+viewDistance: '30'
+viewCondition: 'null'
+location: t2,10.474,92.7,11.265
+contents:
+- '&a修炼塔等级'
+- '&m                    '
+- §b▣ &d1层 5级-20级 §b▣
+- §b▣ &d2层 20级-40级 §b▣
+- §b▣ &d3层 40级-60级 §b▣
+- §b▣ &d4层 60级-80级 §b▣
+- §b▣ &d5层 80级-100级 §b▣
+- '&m                    '

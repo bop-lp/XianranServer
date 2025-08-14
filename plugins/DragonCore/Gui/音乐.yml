@@ -1,0 +1,655 @@
+match: ""
+allowEscClose: false
+
+Functions:
+  keyPress: |-
+    (方法.取当前按下键=='ESCAPE')?{方法.异步执行方法('关闭界面');}:0;
+    方法.取当前按下键 == "RETURN" ? {
+        方法.播放声音('1.ogg');
+        方法.聊天(方法.合并文本('/zm play 163 ',方法.取组件值('搜索文本框_textbox','text')));
+    } : 0;
+  open: |-
+    方法.异步执行方法('每秒重新计算绘制起始点和更新变量',方法.播放声音('2.ogg'));
+    方法.异步执行方法('每秒更新变量');
+    方法.播放声音('openBox.ogg');
+    界面变量.轮播图1 = 'icon/奖励模板2.jpg';
+    界面变量.当前轮播 = 1;
+    界面变量.轮播时间 = 3000;  
+    方法.异步执行方法('轮播记时');
+  # 轮播记时: |-
+    # 方法.执行方法('轮播');
+    # (界面变量.当前轮播>=5)?{界面变量.当前轮播=1;}:{界面变量.当前轮播=界面变量.当前轮播+1;};
+    # 方法.延时(界面变量.轮播时间);
+    # 方法.异步执行方法('轮播记时');
+  # 轮播: |-
+    # (界面变量.当前轮播==1)?{
+    # 界面变量.轮播公告 = '&c&l典藏&8&l| &6&lXXXXXXX';
+    # 轮播图.texture = 界面变量.轮播图1;
+    # 轮播图.actions.click = "方法.执行按键指令('活动1指令')";
+    # 选中框.actions.click = "方法.执行按键指令('活动1指令')";
+    # 选中框.x = 图片缩略图1.x;
+    # 选中框.tip = "方法.合并文本('&6点击跳转： &f',方法.取yaml值('活动1名称'))";
+    # 展示文本左边.texts = "方法.取yaml值('公告1内容')";
+    # }:0;
+    # (界面变量.当前轮播==2)?{
+    # 界面变量.轮播公告 = '第2张轮播图';
+    # 轮播图.texture = 界面变量.轮播图2;
+    # 轮播图.actions.click = "方法.执行按键指令('活动2指令')";
+    # 选中框.actions.click = "方法.执行按键指令('活动2指令')";
+    # 选中框.x = 图片缩略图2.x;
+    # 选中框.tip = "方法.合并文本('&6点击跳转： &f',方法.取yaml值('活动2名称'))";
+    # 展示文本左边.texts = "方法.取yaml值('公告2内容')";
+    # }:0;
+    # (界面变量.当前轮播==3)?{
+    # 界面变量.轮播公告 = '第3张轮播图';
+    # 轮播图.texture = 界面变量.轮播图3;
+    # 轮播图.actions.click = "方法.执行按键指令('活动3指令')";
+    # 选中框.actions.click = "方法.执行按键指令('活动3指令')";
+    # 选中框.x = 图片缩略图3.x;
+    # 选中框.tip = "方法.合并文本('&6点击跳转： &f',方法.取yaml值('活动3名称'))";
+    # 展示文本左边.texts = "方法.取yaml值('公告3内容')";
+    # }:0;
+    # (界面变量.当前轮播==4)?{
+    # 界面变量.轮播公告 = '第4张轮播图';
+    # 轮播图.texture = 界面变量.轮播图4;
+    # 轮播图.actions.click = "方法.执行按键指令('活动4指令')";
+    # 选中框.actions.click = "方法.执行按键指令('活动4指令')";
+    # 选中框.tip = "方法.合并文本('&6点击跳转： &f',方法.取yaml值('活动4名称'))";
+    # 展示文本左边.texts = "方法.取yaml值('公告4内容')";
+    # 选中框.x = 图片缩略图4.x;
+    # }:0;
+    # (界面变量.当前轮播==5)?{
+    # 界面变量.轮播公告 = '第5张轮播图';
+    # 轮播图.texture = 界面变量.轮播图5;
+    # 轮播图.actions.click = "方法.执行按键指令('活动5指令')";
+    # 选中框.actions.click = "方法.执行按键指令('活动5指令')";
+    # 选中框.tip = "方法.合并文本('&6点击跳转： &f',方法.取yaml值('活动5名称'))";
+    # 展示文本左边.texts = "方法.取yaml值('公告5内容')";
+    # 选中框.x = 图片缩略图5.x;
+    # 方法.异步执行方法('每秒更新变量');
+    
+  wheel: "滚动条_texture.distanceY=滚动条_texture.distanceY-滚动条_texture.maxDistanceY*0.03*方法.取滚轮值"
+    
+  每秒更新变量: |-
+    方法.更新变量值('zmusic_playing_name','zmusic_playing_singer','zmusic_playing_lyric','zmusic_time_current','zmusic_time_max','zmusic_playing_platform','zmusic_playing_source');
+    方法.延时(100);
+    方法.异步执行方法('每秒更新变量');
+    
+  关闭界面: |-
+    界面变量.关闭时间=方法.取当前时间;
+    方法.延时(200);
+    方法.关闭界面;
+  获取透明度: "(界面变量.关闭时间==0)?{return 方法.取界面存活时间/700;}:{return 1-(方法.取当前时间-界面变量.关闭时间)/7000;}"  
+
+总背景:
+  type: texture
+  x: "0"
+  y: "0"
+  width: "方法.取屏幕宽度"
+  height: "方法.取屏幕高度"
+  alpha: 0.8
+  texture: "background/background.png"
+菜单背景:
+  type: texture
+  x: "(方法.取屏幕宽度 - (方法.取屏幕高度*1.1*1.22))/2"
+  y: "(方法.取屏幕高度 - 方法.取屏幕高度*0.80)/3"
+  width: "方法.取屏幕高度*1.324"
+  height: "方法.取屏幕高度*0.85"
+  texture: "Amusic/bg.png"
+  actions:
+    preRender: |-
+      variable.scroll = 0-方法.取组件值('滚动条_texture','distanceY')*1.5;
+
+轮播图:
+  type: texture
+  x: "(方法.取屏幕宽度 - (方法.取屏幕高度*0.6))/2"
+  y: "(方法.取屏幕高度 - 方法.取屏幕高度*-0.05)/4"
+  width: "方法.取屏幕高度*0.9"
+  height: "方法.取屏幕高度*0.497"
+  texture: "界面变量.轮播图1"
+  alpha: "方法.执行方法('获取透明度')"
+  tip: 
+    - '&e欢迎点歌'
+    
+当前歌名:
+  type: label
+  x: "(方法.取屏幕宽度 - (方法.取屏幕高度*1.12))/2"
+  y: "(方法.取屏幕高度 - 方法.取屏幕高度*-2.35)/4"
+  scale: "方法.取屏幕高度*0.003"
+  alpha: "方法.执行方法('获取透明度')"
+  shadow: true    # 文字阴影
+  texts:
+    - "&7%zmusic_playing_name%"
+    - "&7%zmusic_playing_singer%"
+当前歌词:
+  type: label
+  x: "(方法.取屏幕宽度 - (方法.取屏幕高度*1.1*0.02))/2"
+  y: "(方法.取屏幕高度 - 方法.取屏幕高度*-2.5)/4"
+  center: true
+  scale: "方法.取屏幕高度*0.0025"
+  alpha: "方法.执行方法('获取透明度')"
+  shadow: true    # 文字阴影
+  texts:
+    - "&9&l[ %zmusic_playing_lyric% ]"
+    
+搜索文本框_textbox: #文本框，
+  x: "(方法.取屏幕宽度 - (方法.取屏幕高度*-0.32))/2.93"
+  y: "(方法.取屏幕高度 - 方法.取屏幕高度*0.633)/3.5"
+  height: "方法.取屏幕高度*0.03"
+  width: "方法.取屏幕高度*0.38"
+  drawBackground: false 
+  scale: "方法.取屏幕高度*0.0025"
+  text: "点此搜索想听的歌曲" 
+  focused: false
+  length: 40
+  actions:
+    click_left: |-   
+        方法.设置组件值('搜索文本框_textbox','text','');
+搜索按钮:
+  type: texture
+  x: "(方法.取屏幕宽度 - (方法.取屏幕高度*-0.28))/2"
+  y: "(方法.取屏幕高度 - 方法.取屏幕高度*0.63)/4"
+  width: "方法.取屏幕高度*0.047"
+  height: "方法.取屏幕高度*0.047"
+  texture: "Amusic/search.png"
+  textureHovered: "Amusic/searchHover.png" 
+  alpha: "方法.执行方法('获取透明度')"
+  tip: 
+    - " §a§l搜索并播放"
+    - "&7[支持会员歌曲]"
+    - "&7(仅为自己点歌)"
+  actions:
+    click_left: |-
+        方法.播放声音('1.ogg');
+        方法.聊天(方法.合并文本('/zm play 163 ',方法.取组件值('搜索文本框_textbox','text')))
+关闭按钮:
+  type: texture
+  x: "(方法.取屏幕宽度 - (方法.取屏幕高度*-1.15))/2"
+  y: "(方法.取屏幕高度 - 方法.取屏幕高度*0.6)/4"
+  width: "方法.取屏幕高度*0.03"
+  height: "方法.取屏幕高度*0.03"
+  texture: "Amusic/exit.png"
+  textureHovered: "Amusic/exitHover.png" 
+  alpha: "方法.执行方法('获取透明度')"
+  actions:
+    click_left: |-
+        方法.关闭界面;
+上一首:
+  type: texture
+  x: "(方法.取屏幕宽度 - (方法.取屏幕高度*1.1*0.19))/2"
+  y: "(方法.取屏幕高度 - 方法.取屏幕高度*-2.32)/4"
+  width: "方法.取屏幕高度*0.03"
+  height: "方法.取屏幕高度*0.03"
+  texture: "Amusic/上一首.png"
+  textureHovered: "Amusic/上一首hover.png" 
+  # texture: "音乐播放器/停止音乐.png" 
+  alpha: "方法.执行方法('获取透明度')"
+  tip: 
+    - "§c§l§o上一首"
+  actions:
+    click_left: |-                        
+        方法.播放声音('1.ogg');
+        方法.聊天('/zm playlist prev');
+    enter: "方法.播放声音('3.ogg')"       # 鼠标接触后执行的事件
+停止播放:
+  type: texture
+  x: "(方法.取屏幕宽度 - (方法.取屏幕高度*1.1*0.06))/2"
+  y: "(方法.取屏幕高度 - 方法.取屏幕高度*-2.3)/4"
+  width: "方法.取屏幕高度*0.04"
+  height: "方法.取屏幕高度*0.04"
+  texture: "Amusic/停止播放.png"
+  textureHovered: "Amusic/停止hover.png" 
+  # texture: "音乐播放器/停止音乐.png" 
+  alpha: "方法.执行方法('获取透明度')"
+  tip: 
+    - "§c§l§o停止播放"
+  actions:
+    click_left: |-                        
+        方法.播放声音('1.ogg');
+        方法.聊天('/zm stop');
+    enter: "方法.播放声音('3.ogg')"       # 鼠标接触后执行的事件
+下一首:
+  type: texture
+  x: "(方法.取屏幕宽度 - (方法.取屏幕高度*1.1*-0.09))/2"
+  y: "(方法.取屏幕高度 - 方法.取屏幕高度*-2.32)/4"
+  width: "方法.取屏幕高度*0.03"
+  height: "方法.取屏幕高度*0.03"
+  texture: "Amusic/下一首.png"
+  textureHovered: "Amusic/下一首hover.png" 
+  # texture: "音乐播放器/停止音乐.png" 
+  alpha: "方法.执行方法('获取透明度')"
+  tip: 
+    - "§c§l§o下一首"
+  actions:
+    click_left: |-                        
+        方法.播放声音('1.ogg');
+        方法.聊天('/zm playlist next');
+    enter: "方法.播放声音('3.ogg')"       # 鼠标接触后执行的事件
+单曲循环:
+  type: texture
+  x: "(方法.取屏幕宽度 - (方法.取屏幕高度*1.1*-0.83))/2"
+  y: "(方法.取屏幕高度 - 方法.取屏幕高度*-2.45)/4"
+  width: "方法.取屏幕高度*0.03"
+  height: "方法.取屏幕高度*0.03"
+  texture: "Amusic/单曲循环.png"
+  textureHovered: "Amusic/单曲循环hover.png" 
+  alpha: "方法.执行方法('获取透明度')"
+  tip: 
+    - "§b§l单曲循环"
+  actions:
+    click_left: |-                        
+        方法.播放声音('1.ogg');
+        方法.聊天('/zm loop');
+    enter: "方法.播放声音('3.ogg')"       # 鼠标接触后执行的事件
+随机播放:
+  type: texture
+  x: "(方法.取屏幕宽度 - (方法.取屏幕高度*1.1*-0.93))/2"
+  y: "(方法.取屏幕高度 - 方法.取屏幕高度*-2.45)/4"
+  width: "方法.取屏幕高度*0.03"
+  height: "方法.取屏幕高度*0.03"
+  texture: "Amusic/开启随机播放.png"
+  textureHovered: "Amusic/随机播放hover.png" 
+  alpha: "方法.执行方法('获取透明度')"
+  tip: 
+    - "§b§l歌单随机播放"
+  actions:
+    click_left: |-                        
+        方法.播放声音('1.ogg');
+        方法.聊天('/zm playlist type random');
+    enter: "方法.播放声音('3.ogg')"       # 鼠标接触后执行的事件
+顺序播放:
+  type: texture
+  x: "(方法.取屏幕宽度 - (方法.取屏幕高度*1.1*-1.03))/2"
+  y: "(方法.取屏幕高度 - 方法.取屏幕高度*-2.45)/4"
+  width: "方法.取屏幕高度*0.03"
+  height: "方法.取屏幕高度*0.03"
+  texture: "Amusic/顺序播放.png"
+  textureHovered: "Amusic/顺序播放hover.png"
+  alpha: "方法.执行方法('获取透明度')"
+  tip: 
+    - "§b§l歌单顺序播放"
+  actions:
+    click_left: |-                        
+        方法.播放声音('1.ogg');
+        方法.聊天('/zm playlist type normal');
+    enter: "方法.播放声音('3.ogg')"       # 鼠标接触后执行的事件
+ 
+进度条:
+  type: label
+  x: "(方法.取屏幕宽度 - (方法.取屏幕高度*1.1*-0.95))/2"
+  y: "(方法.取屏幕高度 - 方法.取屏幕高度*-2.32)/4"
+  scale: "方法.取屏幕高度*0.0025"
+  center: true
+  alpha: "方法.执行方法('获取透明度')"
+  shadow: true    # 文字阴影
+  texts:
+    - "&a&l%zmusic_time_current% &b&l/ %zmusic_time_max%"
+歌单:
+  type: label
+  x: "(方法.取屏幕宽度 - (方法.取屏幕高度*1.3))/2"
+  y: "(方法.取屏幕高度 - 方法.取屏幕高度*0.35)/4"
+  scale: "方法.取屏幕高度*0.0035"
+  alpha: "方法.执行方法('获取透明度')"
+  texts:
+    - "&7歌单列表"
+滚动条_texture:
+  x: "(方法.取屏幕宽度 - (方法.取屏幕高度*0.73))/2"
+  y: "(方法.取屏幕高度 - 方法.取屏幕高度*0.39)/4"
+  width: "方法.取屏幕高度*0.008"
+  height: "方法.取屏幕高度*0.11"
+  texture: "Amusic/wheel.png"
+  maxDistanceY: "方法.取屏幕高度*0.553"
+服主推荐背景:
+  type: texture
+  x: "(方法.取屏幕宽度 - (方法.取屏幕高度*1.3))/2"
+  y: "variable.scroll+(方法.取屏幕高度 - 方法.取屏幕高度*0.2)/4"
+  width: "方法.取屏幕高度*0.28"
+  height: "方法.取屏幕高度*0.055"
+  limitX: "0"
+  limitY: "(方法.取屏幕高度 - 方法.取屏幕高度*0.2)/4"
+  limitWidth: "1000"
+  limitHeight: "(方法.取屏幕高度 - 方法.取屏幕高度*-0.45)/4"
+  texture: "Amusic/歌单背景.png" 
+  textureHovered: "Amusic/歌单背景hover.png" 
+  alpha: "方法.执行方法('获取透明度')"
+  actions:
+    click_left: |-
+        方法.播放声音('1.ogg');
+        方法.聊天(方法.合并文本('/zm playlist global 163 play 7452167601')) 
+服主推荐:
+  type: label
+  x: "(方法.取屏幕宽度 - (方法.取屏幕高度*1.27))/2"
+  y: "variable.scroll+(方法.取屏幕高度 - 方法.取屏幕高度*0.145)/4"
+  limitX: "0"
+  limitY: "(方法.取屏幕高度 - 方法.取屏幕高度*0.2)/4"
+  limitWidth: "1000"
+  limitHeight: "(方法.取屏幕高度 - 方法.取屏幕高度*-0.45)/4"
+  scale: "方法.取屏幕高度*0.003"
+  alpha: "方法.执行方法('获取透明度')"
+  shadow: true    # 文字阴影
+  texts:
+    - "&7服主推荐"
+  actions:
+    click_left: |-                        
+        方法.播放声音('1.ogg');
+        方法.聊天(方法.合并文本('/zm playlist global 163 play 7452167601'));
+余佳运背景:
+  type: texture
+  x: "(方法.取屏幕宽度 - (方法.取屏幕高度*1.3))/2"
+  y: "variable.scroll+(方法.取屏幕高度 - 方法.取屏幕高度*-0.05)/4"
+  width: "方法.取屏幕高度*0.28"
+  height: "方法.取屏幕高度*0.055"
+  limitX: "0"
+  limitY: "(方法.取屏幕高度 - 方法.取屏幕高度*0.2)/4"
+  limitWidth: "1000"
+  limitHeight: "(方法.取屏幕高度 - 方法.取屏幕高度*-0.45)/4"
+  texture: "Amusic/歌单背景.png" 
+  textureHovered: "Amusic/歌单背景hover.png" 
+  alpha: "方法.执行方法('获取透明度')"
+  actions:
+    click_left: |-
+        方法.播放声音('1.ogg');
+        方法.聊天(方法.合并文本('/zm playlist global 163 play 7452343347')) 
+余佳运:
+  type: label
+  x: "(方法.取屏幕宽度 - (方法.取屏幕高度*1.27))/2"
+  y: "variable.scroll+(方法.取屏幕高度 - 方法.取屏幕高度*-0.11)/4"
+  limitX: "0"
+  limitY: "(方法.取屏幕高度 - 方法.取屏幕高度*0.2)/4"
+  limitWidth: "1000"
+  limitHeight: "(方法.取屏幕高度 - 方法.取屏幕高度*-0.45)/4"
+  scale: "方法.取屏幕高度*0.003"
+  alpha: "方法.执行方法('获取透明度')"
+  shadow: true
+  texts:
+    - "&7余佳运 - 合集"
+  actions:
+    click_left: |-
+        方法.播放声音('1.ogg');
+        方法.聊天(方法.合并文本('/zm playlist global 163 play 7452343347'));
+周杰伦背景:
+  type: texture
+  x: "(方法.取屏幕宽度 - (方法.取屏幕高度*1.3))/2"
+  y: "variable.scroll+(方法.取屏幕高度 - 方法.取屏幕高度*-0.30)/4" # y = 0.25
+  width: "方法.取屏幕高度*0.28"
+  height: "方法.取屏幕高度*0.055"
+  limitX: "0"
+  limitY: "(方法.取屏幕高度 - 方法.取屏幕高度*0.2)/4"
+  limitWidth: "1000"
+  limitHeight: "(方法.取屏幕高度 - 方法.取屏幕高度*-0.45)/4"
+  texture: "Amusic/歌单背景.png" 
+  textureHovered: "Amusic/歌单背景hover.png" 
+  alpha: "方法.执行方法('获取透明度')"
+  actions:
+    click_left: |-
+        方法.播放声音('1.ogg');
+        方法.聊天(方法.合并文本('/zm playlist global 163 play 11860849')) 
+周杰伦:
+  type: label
+  x: "(方法.取屏幕宽度 - (方法.取屏幕高度*1.27))/2"
+  y: "variable.scroll+(方法.取屏幕高度 - 方法.取屏幕高度*-0.365)/4" # y = 0.255
+  limitX: "0"
+  limitY: "(方法.取屏幕高度 - 方法.取屏幕高度*0.2)/4"
+  limitWidth: "1000"
+  limitHeight: "(方法.取屏幕高度 - 方法.取屏幕高度*-0.45)/4"
+  scale: "方法.取屏幕高度*0.003"
+  alpha: "方法.执行方法('获取透明度')"
+  shadow: true
+  texts:
+    - "&7周杰伦 - 合集"
+  actions:
+    click_left: |-
+        方法.播放声音('1.ogg');
+        方法.聊天(方法.合并文本('/zm playlist global 163 play 11860849'));
+林俊杰背景:
+  type: texture
+  x: "(方法.取屏幕宽度 - (方法.取屏幕高度*1.3))/2"
+  y: "variable.scroll+(方法.取屏幕高度 - 方法.取屏幕高度*-0.55)/4" # y = 0.25
+  width: "方法.取屏幕高度*0.28"
+  height: "方法.取屏幕高度*0.055"
+  limitX: "0"
+  limitY: "(方法.取屏幕高度 - 方法.取屏幕高度*0.2)/4"
+  limitWidth: "1000"
+  limitHeight: "(方法.取屏幕高度 - 方法.取屏幕高度*-0.45)/4"
+  texture: "Amusic/歌单背景.png" 
+  textureHovered: "Amusic/歌单背景hover.png" 
+  alpha: "方法.执行方法('获取透明度')"
+  actions:
+    click_left: |-
+        方法.播放声音('1.ogg');
+        方法.聊天(方法.合并文本('/zm playlist global 163 play 7452328535')) 
+林俊杰:
+  type: label
+  x: "(方法.取屏幕宽度 - (方法.取屏幕高度*1.27))/2"
+  y: "variable.scroll+(方法.取屏幕高度 - 方法.取屏幕高度*-0.620)/4" # y = 0.255
+  limitX: "0"
+  limitY: "(方法.取屏幕高度 - 方法.取屏幕高度*0.2)/4"
+  limitWidth: "1000"
+  limitHeight: "(方法.取屏幕高度 - 方法.取屏幕高度*-0.45)/4"
+  scale: "方法.取屏幕高度*0.003"
+  alpha: "方法.执行方法('获取透明度')"
+  shadow: true
+  texts:
+    - "&7林俊杰 - 合集"
+  actions:
+    click_left: |-
+        方法.播放声音('1.ogg');
+        方法.聊天(方法.合并文本('/zm playlist global 163 play 7452328535'));
+陈奕迅背景:
+  type: texture
+  x: "(方法.取屏幕宽度 - (方法.取屏幕高度*1.3))/2"
+  y: "variable.scroll+(方法.取屏幕高度 - 方法.取屏幕高度*-0.80)/4" # y = 0.25
+  width: "方法.取屏幕高度*0.28"
+  height: "方法.取屏幕高度*0.055"
+  limitX: "0"
+  limitY: "(方法.取屏幕高度 - 方法.取屏幕高度*0.2)/4"
+  limitWidth: "1000"
+  limitHeight: "(方法.取屏幕高度 - 方法.取屏幕高度*-0.45)/4"
+  texture: "Amusic/歌单背景.png" 
+  textureHovered: "Amusic/歌单背景hover.png" 
+  alpha: "方法.执行方法('获取透明度')"
+  actions:
+    click_left: |-
+        方法.播放声音('1.ogg');
+        方法.聊天(方法.合并文本('/zm playlist global 163 play 7452308889')) 
+陈奕迅:
+  type: label
+  x: "(方法.取屏幕宽度 - (方法.取屏幕高度*1.27))/2"
+  y: "variable.scroll+(方法.取屏幕高度 - 方法.取屏幕高度*-0.87)/4" # y = 0.255
+  limitX: "0"
+  limitY: "(方法.取屏幕高度 - 方法.取屏幕高度*0.2)/4"
+  limitWidth: "1000"
+  limitHeight: "(方法.取屏幕高度 - 方法.取屏幕高度*-0.45)/4"
+  scale: "方法.取屏幕高度*0.003"
+  alpha: "方法.执行方法('获取透明度')"
+  shadow: true
+  texts:
+    - "&7陈奕迅 - 合集"
+  actions:
+    click_left: |-
+        方法.播放声音('1.ogg');
+        方法.聊天(方法.合并文本('/zm playlist global 163 play 7452308889'));
+古巨基背景:
+  type: texture
+  x: "(方法.取屏幕宽度 - (方法.取屏幕高度*1.3))/2"
+  y: "variable.scroll+(方法.取屏幕高度 - 方法.取屏幕高度*-1.05)/4" # y = 0.25
+  width: "方法.取屏幕高度*0.28"
+  height: "方法.取屏幕高度*0.055"
+  limitX: "0"
+  limitY: "(方法.取屏幕高度 - 方法.取屏幕高度*0.2)/4"
+  limitWidth: "1000"
+  limitHeight: "(方法.取屏幕高度 - 方法.取屏幕高度*-0.8)/4"
+  texture: "Amusic/歌单背景.png" 
+  textureHovered: "Amusic/歌单背景hover.png" 
+  alpha: "方法.执行方法('获取透明度')"
+  actions:
+    click_left: |-
+        方法.播放声音('1.ogg');
+        方法.聊天(方法.合并文本('/zm playlist global 163 play 7452269549')) 
+古巨基:
+  type: label
+  x: "(方法.取屏幕宽度 - (方法.取屏幕高度*1.27))/2"
+  y: "variable.scroll+(方法.取屏幕高度 - 方法.取屏幕高度*-1.115)/4" # y = 0.255
+  limitX: "0"
+  limitY: "(方法.取屏幕高度 - 方法.取屏幕高度*0.2)/4"
+  limitWidth: "1000"
+  limitHeight: "(方法.取屏幕高度 - 方法.取屏幕高度*-0.8)/4"
+  scale: "方法.取屏幕高度*0.003"
+  alpha: "方法.执行方法('获取透明度')"
+  shadow: true
+  texts:
+    - "&7古巨基 - 合集"
+  actions:
+    click_left: |-
+        方法.播放声音('1.ogg');
+        方法.聊天(方法.合并文本('/zm playlist global 163 play 7452269549'));
+电音背景:
+  type: texture
+  x: "(方法.取屏幕宽度 - (方法.取屏幕高度*1.3))/2"
+  y: "variable.scroll+(方法.取屏幕高度 - 方法.取屏幕高度*-1.30)/4" # y = 0.25
+  width: "方法.取屏幕高度*0.28"
+  height: "方法.取屏幕高度*0.055"
+  limitX: "0"
+  limitY: "(方法.取屏幕高度 - 方法.取屏幕高度*0.2)/4"
+  limitWidth: "1000"
+  limitHeight: "(方法.取屏幕高度 - 方法.取屏幕高度*-0.8)/4"
+  texture: "Amusic/歌单背景.png" 
+  textureHovered: "Amusic/歌单背景hover.png" 
+  alpha: "方法.执行方法('获取透明度')"
+  actions:
+    click_left: |-
+        方法.播放声音('1.ogg');
+        方法.聊天(方法.合并文本('/zm playlist global 163 play 7452279221')) 
+电音:
+  type: label
+  x: "(方法.取屏幕宽度 - (方法.取屏幕高度*1.27))/2"
+  y: "variable.scroll+(方法.取屏幕高度 - 方法.取屏幕高度*-1.370)/4" # y = 0.255
+  limitX: "0"
+  limitY: "(方法.取屏幕高度 - 方法.取屏幕高度*0.2)/4"
+  limitWidth: "1000"
+  limitHeight: "(方法.取屏幕高度 - 方法.取屏幕高度*-0.8)/4"
+  scale: "方法.取屏幕高度*0.003"
+  alpha: "方法.执行方法('获取透明度')"
+  shadow: true
+  texts:
+    - "&7电音 - 一种浪漫"
+  actions:
+    click_left: |-
+        方法.播放声音('1.ogg');
+        方法.聊天(方法.合并文本('/zm playlist global 163 play 7452279221'));
+更多背景:
+  type: texture
+  x: "(方法.取屏幕宽度 - (方法.取屏幕高度*1.3))/2"
+  y: "variable.scroll+(方法.取屏幕高度 - 方法.取屏幕高度*-1.55)/4" # y = 0.25
+  width: "方法.取屏幕高度*0.28"
+  height: "方法.取屏幕高度*0.055"
+  limitX: "0"
+  limitY: "(方法.取屏幕高度 - 方法.取屏幕高度*0.2)/4"
+  limitWidth: "1000"
+  limitHeight: "(方法.取屏幕高度 - 方法.取屏幕高度*-1.5)/4"
+  texture: "Amusic/歌单背景.png" 
+  textureHovered: "Amusic/歌单背景hover.png" 
+  alpha: "方法.执行方法('获取透明度')"
+更多:
+  type: label
+  x: "(方法.取屏幕宽度 - (方法.取屏幕高度*1.27))/2"
+  y: "variable.scroll+(方法.取屏幕高度 - 方法.取屏幕高度*-1.625)/4" # y = 0.255
+  limitX: "0"
+  limitY: "(方法.取屏幕高度 - 方法.取屏幕高度*0.2)/4"
+  limitWidth: "1000"
+  limitHeight: "(方法.取屏幕高度 - 方法.取屏幕高度*-1.5)/4"
+  scale: "方法.取屏幕高度*0.003"
+  alpha: "方法.执行方法('获取透明度')"
+  shadow: true
+  texts:
+    - "&7更多歌单敬请期待.."
+最新活动背景:
+  type: texture
+  x: "(方法.取屏幕宽度 - (方法.取屏幕高度*0.65))/2"
+  y: "(方法.取屏幕高度 - 方法.取屏幕高度*0.35)/4"
+  width: "方法.取屏幕高度*0.15"
+  height: "方法.取屏幕高度*0.055"
+  texture: "Amusic/nowSelect.png" 
+  # textureHovered: "Amusic/歌单背景.png" 
+  alpha: "方法.执行方法('获取透明度')"
+  actions:
+    click_left: |-
+        方法.设置组件值('最新活动背景','texture','Amusic/nowSelect.png');
+        方法.设置组件值('公告栏背景','texture','Amusic/tm.png');
+        方法.设置组件值('最新活动','texts','&7&l最新活动');
+        方法.设置组件值('公告栏','texts','&7公告栏');
+        方法.设置组件值('轮播图','visible','true');
+        方法.设置组件值('公告内容','visible','false');
+        方法.设置组件值('公告栏背景图','visible','false');
+最新活动:
+  type: label
+  x: "(方法.取屏幕宽度 - (方法.取屏幕高度*0.5))/2"
+  y: "(方法.取屏幕高度 - 方法.取屏幕高度*0.3)/4"
+  scale: "方法.取屏幕高度*0.0035"
+  alpha: "方法.执行方法('获取透明度')"
+  center: true
+  texts:
+    - "&7&l最新活动"
+  actions:
+    click_left: |-
+        方法.设置组件值('最新活动背景','texture','Amusic/nowSelect.png');
+        方法.设置组件值('公告栏背景','texture','Amusic/tm.png');
+        方法.设置组件值('最新活动','texts','&7&l最新活动');
+        方法.设置组件值('公告栏','texts','&7公告栏');
+        方法.设置组件值('轮播图','visible','true');
+        方法.设置组件值('公告内容','visible','false');
+        方法.设置组件值('公告栏背景图','visible','false');
+公告栏背景:
+  type: texture
+  x: "(方法.取屏幕宽度 - (方法.取屏幕高度*0.35))/2"
+  y: "(方法.取屏幕高度 - 方法.取屏幕高度*0.35)/4"
+  width: "方法.取屏幕高度*0.15"
+  height: "方法.取屏幕高度*0.055"
+  texture: "Amusic/tm.png" 
+  textureHovered: "Amusic/nowSelect.png" 
+  alpha: "方法.执行方法('获取透明度')"
+  actions:
+    click_left: |-
+        方法.设置组件值('最新活动背景','texture','Amusic/tm.png');
+        方法.设置组件值('公告栏背景','texture','Amusic/nowSelect.png');
+        方法.设置组件值('最新活动','texts','&7最新活动');
+        方法.设置组件值('公告栏','texts','&7&l公告栏');
+        方法.设置组件值('轮播图','visible','false');
+        方法.设置组件值('公告内容','visible','true');
+        方法.设置组件值('公告栏背景图','visible','true');
+公告栏:
+  type: label
+  x: "(方法.取屏幕宽度 - (方法.取屏幕高度*0.2))/2"
+  y: "(方法.取屏幕高度 - 方法.取屏幕高度*0.3)/4"
+  scale: "方法.取屏幕高度*0.0035"
+  alpha: "方法.执行方法('获取透明度')"
+  center: true
+  texts:
+    - "&7公告栏"
+  actions:
+    click_left: |-
+        方法.设置组件值('最新活动背景','texture','Amusic/tm.png');
+        方法.设置组件值('公告栏背景','texture','Amusic/nowSelect.png');
+        方法.设置组件值('最新活动','texts','&7最新活动');
+        方法.设置组件值('公告栏','texts','&7&l公告栏');
+        方法.设置组件值('轮播图','visible','false');
+        方法.设置组件值('公告内容','visible','true');
+        方法.设置组件值('公告栏背景图','visible','true');
+公告栏背景图:
+  type: texture
+  x: "(方法.取屏幕宽度 - (方法.取屏幕高度*0.68))/2"
+  y: "(方法.取屏幕高度 - 方法.取屏幕高度*-0.05)/4"
+  width: "方法.取屏幕高度*0.965"
+  height: "方法.取屏幕高度*0.52"
+  visible: false
+  texture: "Amusic/announcementBackground.png" 
+公告内容:
+  type: label
+  x: "(方法.取屏幕宽度 - (方法.取屏幕高度*0.65))/2"
+  y: "(方法.取屏幕高度 - 方法.取屏幕高度*-0.12)/4"
+  scale: "方法.取屏幕高度*0.0035"
+  visible: false
+  texts:
+    - "&a【2022 年 10 月05 日】"
+    - ""
+    - "&7       网易云功能更新完毕."

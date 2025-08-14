@@ -1,0 +1,33 @@
+# 在这写入你的授权码
+code: "fkceaa9rm2to10w0qqya"
+
+# DragonArmourers.zip压缩包的密码
+ZipPassword: "unknow"
+
+##临时时装展示时间(秒)
+ShowTime: 60
+
+##使用其他时装目录，不使用 插件内的skin-library文件夹作为时装存放点
+##不需要使用则注释或删除该节点
+#skin-library: "D:\\skin"
+
+GiveItem:
+  material: "LEATHER"
+  name: "&d&l[时装]&e %skin%"
+  lore:
+    # - "&6主人:&7 %player%"
+    - "&7按 &aP &7键打开 &a衣柜"
+
+# 使用物品设置 头颅/刷怪笼 时装时，是否消耗物品
+BlockSkinConsume: true
+# 是否开启时装右键可设置头颅时装
+BlockSkin: false
+
+
+Log:
+  # 玩家时装更新时在后台输出
+  PlayerUpdate: true
+  # 实体时装更新时在后台输出
+  EntityUpdate: true
+  # 是否在时装载入时提示重复文件
+  DuplicateSkin: false

@@ -1,0 +1,21 @@
+{
+  "location": {
+    "world": "world",
+    "x": -16.0,
+    "y": 64.0,
+    "z": 9.0,
+    "yaw": 0.0,
+    "pitch": 0.0
+  },
+  "groups": [
+    "Default",
+    "g:groupmanager_default",
+    "g:bukkit_default",
+    "g:essentials_default",
+    "g:towny_default"
+  ],
+  "operator": false,
+  "can-fly": false,
+  "walk-speed": 0.2,
+  "fly-speed": 0.1
+}

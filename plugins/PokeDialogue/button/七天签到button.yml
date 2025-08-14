@@ -1,0 +1,5 @@
+name: 七天签到button
+text: 打开
+commands:
+- op:sds open %player%
+permission: ''

@@ -1,0 +1,116 @@
+Title:
+  - '&e♦&c&l饲育中心'
+  
+Layout:
+  - - '#*******#'
+    - '*       *'
+    - '~A B C D~'
+    - '*       *'
+    - '#***+***#'
+
+Bindings:
+  Commands:
+    - ''
+
+Icons:
+  '#':
+    display:
+      material: '160:15'
+      name: '&7'
+    actions:
+      all: 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+  '+':
+    update: 20
+    display:
+      material: 'FEATHER'
+      name:
+        - '&f「&a返回菜单&f」'
+    actions:
+      all: 
+        - 'op: PI' 
+  '*':
+    display:
+      material: '160:14'
+      name: '&7'
+    actions:
+      all: 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+  '~':
+    display:
+      material: '160:1'
+      name: '&7'
+    actions:
+      all: 'sound: BLOCK_NOTE_BLOCK_PLING-1-2'
+  A:
+    update: 4
+    display:
+      material: '<skull:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTVkNWExMmM5YzY4N2VjOGFiZmFmNzg3ZTZmYmRjNzFlODc1ZjU5YzNkNjE5NWNiYTc4MTFiYmY5NGExMCJ9fX0=======>'
+      name:
+        - '&f▪ &7「&a繁殖屋&7」'
+      lore:
+        - ''
+        - '&7&m        &7「&f介绍&7」&m        '
+        - ''
+        - ' &f♦&a&lVIP繁殖时间:&c120分钟'
+        - ' &f♦&b&l普通玩家繁殖时间:&c360分钟'
+        - ''
+        - ' &f♦&e&lVIP繁殖次数:&c20次'
+        - ' &f♦&b&l普通玩家繁殖次数:&c5次'
+        - ''
+        - ' &f♦&a&l地区形态有大幅概率继承'
+        - ''
+        - '§#E0EEEE&l点击 &7&l[ &6&l左键 &7&l] §#E0EEEE&l查看详情'
+    actions:
+      all: 
+        - 'op: pokebreedg use'
+  B:
+    update: 4
+    display:
+      material: '<skull:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTVkNWExMmM5YzY4N2VjOGFiZmFmNzg3ZTZmYmRjNzFlODc1ZjU5YzNkNjE5NWNiYTc4MTFiYmY5NGExMCJ9fX0=======>'
+      name:
+        - '&f▪ &7「&B观察精灵繁殖&7」'
+      lore:
+        - ''
+        - '&7&m        &7「&f介绍&7」&m        '
+        - ''
+        - ' &f♦&a&l查看精灵繁殖进程'
+        - ''
+        - '§#E0EEEE&l点击 &7&l[ &6&l左键 &7&l] §#E0EEEE&l查看详情'
+    actions:
+      all: 
+        - 'op: pokebreedg get'   
+  C:
+    update: 4
+    display:
+      material: '<skull:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTFmMWVhY2JiZTM3NjU1N2Y1ZDdkM2VjZTU5NGRiMTMzOGY2NjYzNjYyOTgyY2ZjNjU4YzdhN2RjNjM5ZDc3In19fQ==    ======>'
+      name:
+        - '&f▪ &7「&a选择蛋孵化&7」'
+      lore:
+        - ''
+        - ' &f♦&a&lVIP孵化时间:&c120分钟'
+        - ' &f♦&b&l普通玩家孵化时间:&c360分钟'
+        - ''
+        - ' &f♦&e&lVIP孵化次数:&c20次'
+        - ' &f♦&b&l普通玩家孵化次数:&c5次'
+        - ''
+        - ' &f♦&e&lVIP孵化闪光几率:&c20%'
+        - ' &f♦&b&l普通玩家孵化闪光几率:&c5%'
+        - ''
+        - '§#E0EEEE&l点击 &7&l[ &6&l左键 &7&l] §#E0EEEE&l查看详情'
+    actions:
+      all: 
+        - 'op: pokebreedg add'          
+  D:
+    update: 4
+    display:
+      material: '<skull:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTFmMWVhY2JiZTM3NjU1N2Y1ZDdkM2VjZTU5NGRiMTMzOGY2NjYzNjYyOTgyY2ZjNjU4YzdhN2RjNjM5ZDc3In19fQ==    ======>'
+      name:
+        - '&f▪ &7「&a观察蛋孵化&7」'
+      lore:
+        - ''
+        - ' &f♦&a&l查看蛋的孵化进程'
+        - ''
+        - '§#E0EEEE&l点击 &7&l[ &6&l左键 &7&l] §#E0EEEE&l查看详情'
+    actions:
+      all: 
+        - 'op: pokebreedg getegg'          
+          

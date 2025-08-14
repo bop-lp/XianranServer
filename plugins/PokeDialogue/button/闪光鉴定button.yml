@@ -1,0 +1,5 @@
+name: 闪光鉴定button
+text: 打开
+commands:
+- op:pjg
+permission: ''

@@ -1,0 +1,5 @@
+name: 活跃度商店button
+text: 打开
+commands:
+- op:trmenu open 活跃度商店
+permission: ''

@@ -1,0 +1,13 @@
+#启用旧版本虚无世界的死亡不掉落支持
+#感谢@2569115130
+#(自动设置游戏规则KeepAllInventory为true)
+NevermineSupport: false
+
+#启用1.7.10的星际背包死亡不掉落支持
+#实现原理：https://github.com/micdoodle8/Galacticraft/issues/2233#issuecomment-253729191
+GalacticraftSupport: false
+
+#是否持续设置死亡不掉落？
+#当无法正常设置死亡不掉落时才使用
+#此模式会额外增加一个定时任务，每10毫秒设置一次死亡不掉落
+ForceMode: false

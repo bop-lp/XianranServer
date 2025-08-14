@@ -1,0 +1,131 @@
+# 命令: /psbp open 持续时间     ->   持续多长时间(分钟)
+# 命令: /psbp end y     ->   强制结束BOSS对战活动 -> 发放奖励
+# 命令: /psbp end n     ->   强制结束BOSS对战活动 -> 不发放任何奖励
+# 命令: /psb    ->   在开启世界boss的时候 使用此命令对战boss
+# 命令: /psb top   ->   在开启世界boss的时候 查看排行
+# 命令: /psb help   ->   查看玩家可用命令
+# 命令: /psbp help   ->   查看管理员可用命令
+# 命令: /psbp reload     ->   重载插件配置文件
+
+# ----------------------------------------------
+# 插件作者: 7c-老头
+# ----------------------------------------------
+
+# 插件消息前缀
+prefix: "§6ル提示 §f>> &f"
+world: "spawn"
+
+msg:
+  notopen: "&c挑战未开启!"
+  reload: "配置文件重载完成!"
+  damage: "&e成功给Boss造成 %damage% 的伤害!,本场Boss剩余血量 %heal%"
+  notworld: "&c当前世界不允许攻打世界Boss"
+  startBattle: "&b应战成功! 开始与BOSS对战!"
+  banPokemon: "&b你精灵栏内含有禁用精灵 -> %pm_name%"
+  banMoveset: "&b你精灵栏内含有禁用精灵技能 -> %moveset_name%"
+  startMsg:
+    - ""
+    - "&f   世界BOSS已开启! 前往 星辰大陆 世界攻打世界BOSS吧!"
+    - "&f   到达星辰大陆后 前往星光市出生点!"
+    - ""
+
+      #  下面配置的第 %top名 啥的 正数下来 你写了多少行 就显示前多少为排名 比如下面配置了7行就显示前七名%
+  endMsg:
+    - ""
+    - "&f   世界BOSS结束 - 游戏结束排名如下"
+    - "&f   第 %top% 名 - %player% - &c伤害:&7 %damage%"
+    - "&f   第 %top% 名 - %player% - &c伤害:&7 %damage%"
+    - "&f   第 %top% 名 - %player% - &c伤害:&7 %damage%"
+    - "&f   第 %top% 名 - %player% - &c伤害:&7 %damage%"
+    - "&f   第 %top% 名 - %player% - &c伤害:&7 %damage%"
+    - "&f   第 %top% 名 - %player% - &c伤害:&7 %damage%"
+    - "&f   第 %top% 名 - %player% - &c伤害:&7 %damage%"
+    - ""
+  # 查询当前排名命令: /psb top
+  topMsg:
+    - ""
+    - "&e   世界BOSS -> 排名如下"
+    - "&f   第 %top% 名 - %player% - &c伤害:&7 %damage%"
+    - "&f   第 %top% 名 - %player% - &c伤害:&7 %damage%"
+    - "&f   第 %top% 名 - %player% - &c伤害:&7 %damage%"
+    - "&f   第 %top% 名 - %player% - &c伤害:&7 %damage%"
+    - "&f   第 %top% 名 - %player% - &c伤害:&7 %damage%"
+    - "&f   第 %top% 名 - %player% - &c伤害:&7 %damage%"
+    - "&f   第 %top% 名 - %player% - &c伤害:&7 %damage%"
+    - ""
+
+      # 间隔 x时间以后 公布boss血量的公告如下 不带 插件的前缀 就是最上面那个 prefix
+  autoMsgBossHeal:
+    - ""
+    - "&b Boss当前剩余血量为 -> &c %heal% HP"
+    - "&b "
+    - "&b 还有 %time% 分钟结束攻打！"
+    - ""
+     # 每隔几分钟公告一次Boss血量 下面这个单位是分钟
+  autoMsgBossHealTime: 5
+pokemon:
+  # 对战的精灵
+  name: Mewtwo
+  # 世界对战的精灵的名字
+  displayName: "&6&l世界Boss-超梦-SuperBoss"
+  # 世界boss的总血量 - 不是对战精灵的血量
+  heal: 900000
+  # 对战精灵的 四个技能 - 使用技能的英文名 用你的宝可梦编辑器看
+  moveset1: "memento"
+  moveset2: "Aura Sphere"
+  moveset3: "Ice Beam"
+  moveset4: "Thunderbolt"
+  # 此宝可梦可用特性-在宝可梦编辑器中查看-输入特性的英文名
+  Ability: "神奇守护"
+    # 携带道具的物品 id
+  HeldItem: "4731"
+  ivs:
+    hp: 31
+    speed: 31
+    defance: 31
+    attack: 31
+    specialAttack: 31
+    specialDefance: 31
+  evs:
+    hp: 252
+    speed: 252
+    defance: 252
+    attack: 252
+    speciaAttack: 252
+    speciaDefance: 252
+award:
+  endaward:
+    - "eco give %player% 2000"
+  # topsize 的意思是前多少名有奖励 比如说写填入的是3 则 下面top就配置三个 如飞配置的少于3个就会报错 如果多余3个则只记录这三个
+  topsize: 3
+  top:
+    1:
+      - "broadcast &a恭喜 &b%player% &a世界BOSS伤害榜第1名！"
+      - "eco give %player% 10000"
+      - "sx give 神唤石 %player% 1"
+      - "sx give 夺宝卷 %player% 2"
+    2:
+      - "broadcast &a恭喜 &b%player% &a世界BOSS伤害榜第2名！"
+      - "eco give %player% 5000"
+      - "sx give 召唤石 %player% 2"
+      - "sx give 夺宝卷 %player% 1"
+    3:
+      - "broadcast &a恭喜 &b%player% &a世界BOSS伤害榜第3名！"
+      - "eco give %player% 3000"
+      - "sx give 召唤石 %player% 1"
+      - "sx give 夺宝卷 %player% 1"
+ban:
+    # 禁用的精灵
+  pokemon:
+    - "Mewtwo"
+    - "Magikarp"
+    # 禁用的技能
+  moveset:
+    - "memento"
+start:
+  # 格式为:   周几_时:分:秒_持续时长 - 必须重启插件才能生效-直接reload配置文件无效
+        # 周一 周二 周三 周四 周五 周六 周日   持续时长为分钟 开启时间为24小时制
+    # 在周日的 2点25分00秒开启一场长达30分钟的boss对战
+  - "5_18:30:00_30"
+  - "6_18:30:00_30"
+  - "7_18:30:00_30"

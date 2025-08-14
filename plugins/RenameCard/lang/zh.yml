@@ -1,0 +1,27 @@
+RenameCard:
+  DisplayName: "&c改名卡"
+  TypeId: 339
+  Data: 0
+  Lore:
+  - "&e用法: &7输入指令/rename 昵称"
+  - "&e作用: &7修改个性中文昵称"
+  - "&e说明: "
+  - "&7- 最少1个字，最多10个字[&c汉字&7]"
+  - "&7- 支持特殊颜色字符<&d详情请百度查我的世界彩色字&7>"
+  - "&7- 每修改一次将消耗一张改名卡！"
+  Unbreakable: false
+Message:
+  Prefix: "&a&l系统 &f&l> "
+  SenderNotPlayer: "&c执行者必须是玩家."
+  WrongArgs: "&c请输入正确的参数!"
+  LongName: "&c名字过长!"
+  ShortName: "&c名字过短!"
+  PlayerNotOnline: "&c玩家 %name% 不在线!"
+  GetCard: "&a你获得了一个改名卡!"
+  NoHasCard: "&c你没有改名卡!"
+  IllegalCharacter: "&c昵称含有不允许的字符!"
+  Reload: "&a配置重载完成！"
+  ReName: "&a修改名字成功！"
+  exist: "&c该昵称已存在!"
+  getInfo: "&a信息获取完成!"
+  NohasPermission: "&c你没有权限这样子做!"

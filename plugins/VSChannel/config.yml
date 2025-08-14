@@ -1,0 +1,50 @@
+Version: 100
+VSSettingButton:
+  DisplayItem:
+    ==: org.bukkit.inventory.ItemStack
+    type: GRASS
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: §6语音频道
+GobalChannel:
+  DisplayItem:
+    ==: org.bukkit.inventory.ItemStack
+    type: GRASS
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: §a§l全服语音频道
+      lore:
+      - §e全服公共频道
+      - §r任何在频道内的玩家都可以自由语音
+  DefaultInChannel: false
+  Permission: VSChannel.Channel.GobalChannel
+WorldChannel:
+  DisplayItem:
+    ==: org.bukkit.inventory.ItemStack
+    type: SIGN
+    meta:
+      ==: ItemMeta
+      meta-type: TILE_ENTITY
+      display-name: §b§l世界语音频道
+      lore:
+      - §e世界公共频道
+      - §r在频道内的同世界玩家可以自由语音
+      blockMaterial: SIGN
+  DefaultInChannel: true
+NearbyChannel:
+  DisplayItem:
+    ==: org.bukkit.inventory.ItemStack
+    type: NAME_TAG
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: §c§l附近语音频道
+      lore:
+      - §e附近公共频道
+      - §r仅在频道内并且在附近64米的玩家可以语音
+  Distance: 64.0
+  DefaultInChannel: true
+GobalSettings:
+  SelfVoice: false

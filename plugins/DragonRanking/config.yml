@@ -1,0 +1,26 @@
+# 该配置修改需要重启服务器
+SQL:
+  # 是否启用数据库功能
+  enable: false
+  table: "dragonranking"
+  hostname: "127.0.0.1"
+  port: "3306"
+  #数据库名，库需要自己创建，否则连接失败
+  database: "database"
+  username: "root"
+  password: "root"
+  maxconnections: 2
+  properties:
+    - "useSSL=false"
+    - "useUnicode=true"
+    - "characterEncoding=utf8"
+
+# 每隔300秒刷新一次数据,该配置修改需要重启服务器
+UpdateTime: 300
+
+Settings:
+  level: "%player_level%"
+  money: "%vault_eco_balance%"
+  ndexfind: "%pokepapi_ndexfind%"
+  combatpower: "%combatpower_me%"
+  consume: "%7ypay_me_累计充值%"

@@ -1,0 +1,24 @@
+RenameCard:
+  DisplayName: "&dRenameCard"
+  TypeId: 399
+  Data: 0
+  Lore:
+  - "&eUsage: "
+  - "  &b- &aInput Command /rename <new Name>"
+  - "  &b- &aTo change your name!"
+  Unbreakable: false
+Message:
+  Prefix: "&a&lConsole &f&l> "
+  SenderNotPlayer: "&cSender is not a player."
+  WrongArgs: "&cPlease input the correct args!"
+  LongName: "&cName too long!"
+  ShortName: "&cName too short!"
+  PlayerNotOnline: "&cPlayer %name% not online!"
+  GetCard: "&aYou get a rename card!"
+  IllegalCharacter: "&cThis rename is not allowed"
+  NoHasCard: "&cYou not have rename card!"
+  Reload: "&aConfig reloaded!"
+  ReName: "&aRename finish!"
+  exist: "&cThe name already exists!"
+  getInfo: "&aSuccessful access to info!"
+  NohasPermission: "&cYou don't have permission to do this!"
